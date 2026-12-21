@@ -1,0 +1,92 @@
+{
+ "2012": {
+  "state_nyscef": 0,
+  "state_ecourts": 110,
+  "nyc_nyscef": 0,
+  "nyc_ecourts": 110
+ },
+ "2013": {
+  "state_nyscef": 0,
+  "state_ecourts": 102,
+  "nyc_nyscef": 0,
+  "nyc_ecourts": 102
+ },
+ "2014": {
+  "state_nyscef": 1,
+  "state_ecourts": 89,
+  "nyc_nyscef": 1,
+  "nyc_ecourts": 89
+ },
+ "2015": {
+  "state_nyscef": 120,
+  "state_ecourts": 149,
+  "nyc_nyscef": 93,
+  "nyc_ecourts": 149
+ },
+ "2016": {
+  "state_nyscef": 1424,
+  "state_ecourts": 152,
+  "nyc_nyscef": 1112,
+  "nyc_ecourts": 152
+ },
+ "2017": {
+  "state_nyscef": 1605,
+  "state_ecourts": 115,
+  "nyc_nyscef": 1290,
+  "nyc_ecourts": 115
+ },
+ "2018": {
+  "state_nyscef": 2017,
+  "state_ecourts": 184,
+  "nyc_nyscef": 1675,
+  "nyc_ecourts": 184
+ },
+ "2019": {
+  "state_nyscef": 2343,
+  "state_ecourts": 296,
+  "nyc_nyscef": 1944,
+  "nyc_ecourts": 296
+ },
+ "2020": {
+  "state_nyscef": 2458,
+  "state_ecourts": 472,
+  "nyc_nyscef": 2068,
+  "nyc_ecourts": 472
+ },
+ "2021": {
+  "state_nyscef": 2707,
+  "state_ecourts": 735,
+  "nyc_nyscef": 2352,
+  "nyc_ecourts": 735
+ },
+ "2022": {
+  "state_nyscef": 3280,
+  "state_ecourts": 980,
+  "nyc_nyscef": 2899,
+  "nyc_ecourts": 980
+ },
+ "2023": {
+  "state_nyscef": 3968,
+  "state_ecourts": 1526,
+  "nyc_nyscef": 3467,
+  "nyc_ecourts": 1526
+ },
+ "2024": {
+  "state_nyscef": 2748,
+  "state_ecourts": 869,
+  "nyc_nyscef": 2273,
+  "nyc_ecourts": 869
+ },
+ "2025": {
+  "state_nyscef": 2308,
+  "state_ecourts": 696,
+  "nyc_nyscef": 1848,
+  "nyc_ecourts": 696
+ },
+ "2026": {
+  "state_nyscef": 2330,
+  "state_ecourts": 398,
+  "nyc_nyscef": 1894,
+  "nyc_ecourts": 398
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "Judge 1": {
+  "cases": 25,
+  "hand": {
+   "N": 7,
+   "X": 7,
+   "D": 3,
+   "P": 8
+  },
+  "decided": 18,
+  "P": 8,
+  "D": 3,
+  "N": 7,
+  "P_pct": 44.4,
+  "D_pct": 16.7,
+  "N_pct": 38.9,
+  "agree": 17,
+  "agree_pct": 94.4,
+  "model_on_X": {
+   "P": 4,
+   "D": 3
+  },
+  "model_P_pct_same_cases": 44.4,
+  "signed_by_judge_subset": {
+   "decided": 12,
+   "P": 5,
+   "D": 3,
+   "N": 4,
+   "P_pct": 41.7,
+   "agree": 11
+  }
+ },
+ "Judge 2": {
+  "cases": 50,
+  "hand": {
+   "D": 7,
+   "N": 13,
+   "P": 25,
+   "X": 5
+  },
+  "decided": 45,
+  "P": 25,
+  "D": 7,
+  "N": 13,
+  "P_pct": 55.6,
+  "D_pct": 15.6,
+  "N_pct": 28.9,
+  "agree": 41,
+  "agree_pct": 91.1,
+  "model_on_X": {
+   "D": 2,
+   "P": 2,
+   "N": 1
+  },
+  "model_P_pct_same_cases": 48.9
+ },
+ "Judge 3": {
+  "cases": 29,
+  "read": 15,
+  "not_read": 14,
+  "decided": 15,
+  "P": 12,
+  "D": 2,
+  "N": 1,
+  "P_pct": 80.0,
+  "D_pct": 13.3,
+  "N_pct": 6.7,
+  "agree": 13,
+  "agree_pct": 86.7,
+  "source": "verification/judge3-hand-check.csv",
+  "note": "Partial check: 15 of 29 cases had a readable order in the UniCourt copy."
+ },
+ "Judge 5": {
+  "cases": 12,
+  "read": 8,
+  "decided": 8,
+  "P": 4,
+  "D": 2,
+  "N": 2,
+  "P_pct": 50.0,
+  "D_pct": 25.0,
+  "N_pct": 25.0,
+  "agree": 7,
+  "agree_pct": 87.5,
+  "source": "verification/judges-5-6-hand-check.csv"
+ }
+}

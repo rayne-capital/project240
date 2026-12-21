@@ -1,0 +1,10 @@
+court,action_in_verbatim_passage,action_from_disposition,decisions
+appellate_division,affirmed,affirmed,61
+appellate_division,affirmed,modified,7
+appellate_division,modified,modified,29
+appellate_division,modified,reversed,1
+appellate_division,reversed,modified,1
+appellate_division,reversed,reversed,28
+court_of_appeals,affirmed,affirmed,5
+court_of_appeals,modified,modified,2
+court_of_appeals,reversed,reversed,7

@@ -1,0 +1,295 @@
+{
+  "title": "NY Labor Law § 240 statutory versions 1885-present",
+  "prepared": "2026-11-24",
+  "notes": "Verbatim texts come from court opinions, nysenate.gov, or scanned period compilations on archive.org. The bound session laws themselves were not opened.",
+  "versions": [
+    {
+      "year": 1885,
+      "act": "L 1885, ch 314, § 1",
+      "section": "free-standing act ('An Act for the protection of life and limb')",
+      "text": "A person employing or directing another to do or perform any labor in the erection, repairing, altering or painting of any house, building or other structure within this State, who shall knowingly or negligently furnish and erect, or cause to be furnished for erection, for and in the performance of said labor, such unsuitable or improper scaffolding, hoists, stays, ladders, or other mechanical contrivances as will not give proper protection to the life and limb of any person so employed or engaged, shall be deemed guilty of a misdemeanor. And on conviction shall be fined not to exceed five hundred dollars, or imprisoned in a county jail for not less than thirty days or more than six months, or by both such fine and imprisonment, in the discretion of the court.",
+      "text_status": "verbatim (OCR-corrected) from 1887 compilation; operative clause confirmed by Wingert 76 AD at 39 ('for or in'), Connors 4 NY2d at 174, Cooke 174 AD at 150",
+      "changes": "Original enactment. Criminal misdemeanor; scienter/negligence element 'knowingly or negligently'; duty-holder 'person employing or directing another'.",
+      "fault_language": "knowingly or negligently (element of the offense)",
+      "defense_language": null,
+      "sources": [
+        "https://archive.org/stream/lawsrelatingtob00stagoog/lawsrelatingtob00stagoog_djvu.txt",
+        "https://app.midpage.ai/document/wingert-v-krakauer-5192273",
+        "https://app.midpage.ai/document/connors-v-boorstein-5516978",
+        "https://app.midpage.ai/document/cooke-v-maxwell-5242626"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1891,
+      "act": "L 1891, ch 214 (amending L 1885 ch 314)",
+      "section": "same act",
+      "text": null,
+      "text_fragment": "if any such scaffolding or staging swung or suspended from an overhead support or supports shall be more than twenty feet from the ground or floor [safety rail required] (Cooke, 174 AD at 150)",
+      "changes": "Re-enacts § 1 unchanged (Wingert 76 AD at 39-40) and adds safety-rail requirement for suspended scaffolds over 20 ft.",
+      "fault_language": "knowingly or negligently (retained)",
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/cooke-v-maxwell-5242626",
+        "https://app.midpage.ai/document/wingert-v-krakauer-5192273"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "year": 1892,
+      "act": "L 1892, ch 517",
+      "section": "free-standing",
+      "text": null,
+      "changes": "Police inspection of scaffolding in cities; misdemeanor consequences (Wingert 76 AD at 40; Blake 1 NY3d at 285 n 4).",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/wingert-v-krakauer-5192273",
+        "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "year": 1893,
+      "act": "L 1893, ch 692 (Penal Code § 447a), eff Oct 1, 1893",
+      "section": "Penal Code § 447a",
+      "text": "A person or corporation employing or directing another to do or perform any labor in the erection, repairing, altering or painting any house, building or structure within this state, who knowingly or negligently furnishes or erects or causes to be furnished for erection, for and in the performance of such labor, unsuitable or improper scaffolding, hoists, stays, ladders or other mechanical contrivances not giving proper protection to the life and limb of any person so employed or engaged, is guilty of a misdemeanor.",
+      "text_status": "verbatim (OCR-corrected) from 1893 Penal Code compilation",
+      "changes": "Crime codified in Penal Code; adds 'or corporation'; scienter retained.",
+      "fault_language": "knowingly or negligently",
+      "defense_language": null,
+      "sources": [
+        "https://archive.org/stream/codecriminalpro00stagoog/codecriminalpro00stagoog_djvu.txt"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1897,
+      "act": "L 1897, ch 415, § 18 (Labor Law, General Laws ch 32); § 190 repealed 1885/1891/1892 acts (except § 5 of ch 517)",
+      "section": "Labor Law § 18",
+      "text": "A person employing or directing another to perform labor of any kind in the erection, repairing, altering or painting of a house, building or structure shall not furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders or other mechanical contrivances which are unsafe, unsuitable or improper, and which are not so constructed, placed and operated as to give proper protection to the life and limb of a person so employed or engaged. [2d para.] Scaffolding or staging swung or suspended from an overhead support, more than twenty feet from the ground or floor, shall have a safety rail of wood, properly bolted, secured and braced, rising at least thirty-four inches above the floor or main portions of such scaffolding or staging and extending along the entire length of the outside and the ends thereof, and properly attached thereto, and such scaffolding or staging shall be so fastened as to prevent the same from swaying from the building or structure.",
+      "text_status": "1st para verbatim as quoted in Stewart v Ferguson, 164 NY 553, 555-556 (1900) (pages per CourtListener) and Wingert 76 AD at 45 (dissent); 2d para from 1908 compilation (OCR) and Cooke 174 AD at 150",
+      "changes": "STRUCK 'knowingly or negligently' and the misdemeanor clause; recast as flat prohibition 'shall not furnish or erect ... which are unsafe, unsuitable or improper, and which are not so constructed, placed and operated as to give proper protection'; added 'unsafe', 'placed and operated', 'labor of any kind'. Courts: Stewart at 556 ('omits the words knowingly or negligently'); Wingert at 40 ('absolute duty'); Caddy 195 NY at 419 ('regardless of the employer's knowledge or negligence ... absolute and unequivocal'). Contributory negligence still a defense: Wingert at 42; Gombert 201 NY at 31; Blake 1 NY3d at 286.",
+      "fault_language": null,
+      "defense_language": null,
+      "variants": [
+        "1908 compilation OCR reads 'A person employing another' (omits 'or directing'); Stewart and Wingert dissent include it",
+        "Cole v LILCO 24 Misc 2d at 224 omits 'placed and operated' when quoting 1897 text; Stewart includes it"
+      ],
+      "sources": [
+        "https://app.midpage.ai/document/stewart-v-ferguson-3592100",
+        "https://app.midpage.ai/document/wingert-v-krakauer-5192273",
+        "https://app.midpage.ai/document/gombert-v-mckay-3576460",
+        "https://archive.org/stream/laborlawsdecisio00cipp/laborlawsdecisio00cipp_djvu.txt",
+        "https://app.midpage.ai/document/hammond-v-union-bag-paper-5224898",
+        "https://app.midpage.ai/document/smith-v-variety-iron-steel-5413269"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1897,
+      "act": "L 1897, ch 416 (amending Penal Code § 447a); later Penal Law § 1276 (1909)",
+      "section": "Penal Code § 447a",
+      "text": "A person or corporation employing or directing another to perform or to do any labor in the erection, repairing, altering or painting, any house, building or structure within this state, who knowingly or negligently furnishes or erects or causes to be furnished or erected for the performance of such labor, unsafe, unsuitable or improper scaffolding, hoists, stays, ladders or other mechanical contrivances; or who hinders or obstructs any officer detailed to inspect the same, destroys or defaces any notice posted thereon, or permits the use thereof after the same has been declared unsafe by such officer contrary to the provisions of article one of the labor law, is guilty of a misdemeanor.",
+      "text_status": "verbatim (OCR-corrected) from Labor Laws and Decisions of the State of New York (1908) p 69, printed under year 1897",
+      "changes": "Same session as § 18: criminal provision KEEPS 'knowingly or negligently' while § 18 drops it -> omission in § 18 deliberate. Adds 'unsafe' and inspection-obstruction offenses.",
+      "fault_language": "knowingly or negligently",
+      "defense_language": null,
+      "sources": [
+        "https://archive.org/stream/laborlawsdecisio00cipp/laborlawsdecisio00cipp_djvu.txt",
+        "https://app.midpage.ai/document/cooke-v-maxwell-5242626"
+      ],
+      "confidence": "medium-high"
+    },
+    {
+      "year": 1909,
+      "act": "L 1909, ch 36 (Consolidated Laws ch 31), § 18",
+      "section": "Labor Law § 18",
+      "text": "[same as 1897]",
+      "changes": "Recodification; no substantive change (Cooke 174 AD at 150: rail clause 'retained in the revision of 1909').",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/cooke-v-maxwell-5242626",
+        "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1911,
+      "act": "L 1911, ch 693",
+      "section": "Labor Law § 18",
+      "text_fragment": "Scaffolding or staging swung or suspended from an overhead support, or erected with stationary supports, more than twenty feet from the ground or floor, except scaffolding wholly within the interior of a building and which covers the entire floor space of any room therein, shall have a safety rail of suitable material, properly bolted, secured and braced, etc. (Cooke, 174 AD at 150-151)",
+      "text": null,
+      "changes": "Rail duty extended to stationary scaffolds; 'of wood' -> 'of suitable material'; interior full-floor exception. First paragraph unchanged (Murphy v American Ice, 148 AD 867 [1912]; Lester v Graham, 157 AD 651 [1913]).",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/cooke-v-maxwell-5242626"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "year": 1914,
+      "act": "Proposal only: Factory Investigating Commission, Third Report (1914), proposed Labor Law § 170",
+      "section": "proposed § 170",
+      "text": "Every person employing or directing another to perform labor of any kind in the erection, repairing, altering, painting, cleaning or pointing of a building or structure shall furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders, slings, hangers, blocks, pulleys, braces, irons, ropes or other mechanical contrivances which are so constructed, placed and operated as to give proper protection to the life and limb of a person so employed or engaged.",
+      "text_status": "verbatim (OCR) from report p 497",
+      "changes": "First located draft of affirmative 'shall furnish' form; not enacted as such. No intermediate enactment found before 1921.",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://archive.org/stream/thirdreportoffac00newyrich/thirdreportoffac00newyrich_djvu.txt"
+      ],
+      "confidence": "high (as to proposal); low (as to any 1914-1920 enactment)"
+    },
+    {
+      "year": 1921,
+      "act": "L 1921, ch 50, § 240",
+      "section": "Labor Law § 240(1)",
+      "text": "Sec. 240. Safe scaffolding required for use of employees. 1. A person employing or directing another to perform labor of any kind in the erection, repairing, altering, painting, cleaning or pointing of a building or structure shall furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders, slings, hangers, blocks, pulleys, braces, irons, ropes and other mechanical contrivances which shall be so constructed, placed and operated as to give proper protection to a person so employed or directed.",
+      "text_status": "verbatim as quoted in Maleeny v Standard Shipbuilding, 237 NY 250, 252-253 (1923); Stuart v Costello, 204 AD 574, 576-577 (1923); Cole v LILCO, 24 Misc 2d 221, 226 (1959)",
+      "changes": "Renumbered § 18 -> § 240. Prohibition ('shall not furnish ... unsafe') -> mandate ('shall furnish ... which shall be so constructed, placed and operated as to give proper protection'); added 'cleaning or pointing' and slings/hangers/blocks/pulleys/braces/irons/ropes; 'life and limb of a person so employed or engaged' -> 'a person so employed or directed'. Cole at 226: 1921 Act 'no longer merely forbids the supply of a defective facility but mandates the supply of a safe facility'. Contributory negligence still a defense: Stuart at 577-578; Maleeny at 262-263.",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/maleeny-v-standard-shipbuilding-corp-3580689",
+        "https://app.midpage.ai/document/stuart-v-costello-5268209",
+        "https://app.midpage.ai/document/cole-v-long-island-lighting-6174547",
+        "https://app.midpage.ai/document/urgo-v-coles-co-5305911"
+      ],
+      "confidence": "high (text); medium (that 1921 is first enactment of mandate form)"
+    },
+    {
+      "year": 1930,
+      "act": "L 1930, ch 603",
+      "section": "§ 240(1)",
+      "text": null,
+      "changes": "Inserted 'demolition' after 'erection'; also amended §§ 241, 242 and Penal Law §§ 1276, 1277 (Komar 284 AD at 544; Cole 24 Misc 2d at 226; Connors 4 NY2d at 174).",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/komar-v-dun-bradstreet-co-5398617",
+        "https://app.midpage.ai/document/cole-v-long-island-lighting-6174547"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1947,
+      "act": "L 1947, ch 683",
+      "section": "§ 240",
+      "text": "1. A person employing or directing another to perform labor of any kind in the erection, demolition, repairing, altering, painting, cleaning or pointing of a building or structure shall furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders, slings, hangers, blocks, pulleys, braces, irons, ropes, and other devices which shall be so constructed, placed and operated as to give proper protection to a person so employed or directed.",
+      "text_status": "verbatim from Komar v Dun & Bradstreet, 284 AD 538, 541 (1954)",
+      "changes": "'and other mechanical contrivances' -> 'and other devices' (Cole at 226; Blake 286 n 6). Caption change to 'Scaffolding and other devices for use of employees' and present wording of subds 2-3 probably 1947 [not confirmed].",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/komar-v-dun-bradstreet-co-5398617",
+        "https://app.midpage.ai/document/cole-v-long-island-lighting-6174547"
+      ],
+      "confidence": "high (devices change); low (caption/subds)"
+    },
+    {
+      "year": 1948,
+      "act": "JUDICIAL: Koenig v Patrick Constr. Corp., 298 NY 313",
+      "section": "n/a",
+      "text": null,
+      "changes": "Not a statutory change. Court held contributory negligence no defense under § 240 (298 NY at 317-319), relying on the 1921 'shall furnish ... shall be so constructed' language (at 318) and purpose (at 318-319). Blake 1 NY3d at 286: statutory language 'has never explicitly barred contributory negligence as a defense. Our Court, however, did so in 1948'.",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/koenig-v-patrick-construction-corp-3584337",
+        "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1962,
+      "act": "L 1962, ch 450, § 3",
+      "section": "§ 241 (not § 240)",
+      "text": null,
+      "changes": "No amendment to § 240 found; ch 450 amended § 241 (Allen v Cloutier, 44 NY2d 290). Whether § 240 named subcontractors 1962-1969 not confirmed (Haimes 46 NY2d at 137 mentions 'section 240's earlier bracketing of subcontractors').",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/allen-v-cloutier-construction-corp-5477922",
+        "https://app.midpage.ai/document/haimes-v-new-york-telephone-5531903"
+      ],
+      "confidence": "low"
+    },
+    {
+      "year": 1969,
+      "act": "L 1969, ch 1108, § 1",
+      "section": "§ 240(1)",
+      "text": "§ 240. Scaffolding and other devices for use of employees. 1. All contractors and owners and their agents, in the erection, demolition, repairing, altering, painting, cleaning or pointing of a building or structure shall furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders, slings, hangers, blocks, pulleys, braces, irons, ropes, and other devices which shall be so constructed, placed and operated as to give proper protection to a person so employed.",
+      "text_status": "verbatim from Rocha v State, 77 Misc 2d 290, 295-296 (Ct Cl 1974)",
+      "changes": "'A person employing or directing another to perform labor of any kind' -> 'All contractors and owners and their agents' (Blake 286 n 5); 'so employed or directed' -> 'so employed'. Duty clause unchanged. Memo (NY Legis Ann 1969 p 407, quoted Rocha 296-297, Haimes 136-137): places 'ultimate responsibility ... on the owner and general contractor'; 'The courts have consistently held that the owner and general contractor have a non-delegable duty'. Memo silent on contributory negligence/absolute liability. Bill jacket (Monroe 67 AD2d at 106-107): focus on 'who'; insurers opposed on cost grounds.",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/rocha-v-state-6195251",
+        "https://app.midpage.ai/document/haimes-v-new-york-telephone-5531903",
+        "https://app.midpage.ai/document/monroe-v-city-of-new-5831638",
+        "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1975,
+      "act": "L 1975, ch 69 (CPLR 1411), eff Sept 1, 1975",
+      "section": "CPLR 1411",
+      "text": "(a) Except as provided in subsection (b) of this section, in any action to recover damages for personal injury, injury to property, or wrongful death, the culpable conduct attributable to the claimant or to the decedent, including contributory negligence or assumption of risk, shall not bar recovery. The amount of damages otherwise recoverable shall be diminished in the proportion which the culpable conduct attributable to the claimant or decedent bears to the culpable conduct which caused the damages.",
+      "text_status": "current text, nysenate.gov revision 2026-05-29 (subd (b), Insurance Law art 51 actions, is new)",
+      "changes": "Comparative fault for 'any action'. NO textual carve-out for Labor Law § 240. Exception is judicial: Blake 1 NY3d at 287; Bland 66 NY2d at 461; Mullen 86 NY2d at 143. Legislative history re § 240 not located.",
+      "fault_language": null,
+      "defense_language": "culpable conduct ... shall not bar recovery; damages diminished (general rule, no § 240 exception in text)",
+      "sources": [
+        "https://www.nysenate.gov/legislation/laws/CVP/1411",
+        "https://app.midpage.ai/document/yun-jeong-koo-v-carlton-6197951",
+        "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829"
+      ],
+      "confidence": "high"
+    },
+    {
+      "year": 1980,
+      "act": "L 1980, ch 670, § 1",
+      "section": "§ 240(1)",
+      "text": null,
+      "changes": "Inserted 'except owners of one and two-family dwellings who contract for but do not direct or control the work,'. Law Revision Commission rec. (1980 McKinney's Session Laws at 1658, quoted Cannon 76 NY2d at 649): strict liability 'should not apply to owners of one and two family homes who are not in a position to know about, or provide for the responsibilities of absolute liability'. Bartoo 87 NY2d at 367: 'shield homeowners from the harsh consequences of strict liability'.",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://www.courtlistener.com/opinion/5690153/cannon-v-putnam/",
+        "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829"
+      ],
+      "confidence": "high (text); medium-high (LRC quote via Court of Appeals)"
+    },
+    {
+      "year": 1981,
+      "act": "L 1981, ch 241, § 1",
+      "section": "§ 240(1), 2d paragraph",
+      "text": null,
+      "changes": "Added design-professional exception: no liability under the subdivision on professional engineers and architects who do not direct or control the work (Abbatiello, 307 AD2d at 796 [Mazzarelli, J., dissenting]). Only statutory text that mentions 'liability'. Landscape architects added later [date not confirmed].",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://app.midpage.ai/document/abbatiello-v-lancaster-studio-associates-6098083"
+      ],
+      "confidence": "medium"
+    },
+    {
+      "year": "current (revision 2014-09-22)",
+      "act": "Labor Law § 240 as in force",
+      "section": "§ 240(1)-(3)",
+      "text": "All contractors and owners and their agents, except owners of one and two-family dwellings who contract for but do not direct or control the work, in the erection, demolition, repairing, altering, painting, cleaning or pointing of a building or structure shall furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders, slings, hangers, blocks, pulleys, braces, irons, ropes, and other devices which shall be so constructed, placed and operated as to give proper protection to a person so employed. || No liability pursuant to this subdivision for the failure to provide protection to a person so employed shall be imposed on professional engineers as provided for in article one hundred forty-five of the education law, architects as provided for in article one hundred forty-seven of such law or landscape architects as provided for in article one hundred forty-eight of such law who do not direct or control the work for activities other than planning and design. This exception shall not diminish or extinguish any liability of professional engineers or architects or landscape architects arising under the common law or any other provision of law.",
+      "text_ref": "see statutory-versions.md § 16 for full verbatim text (subds 1, 1 2d para, 2, 3)",
+      "changes": "Absent words: nondelegable, absolute, strict, negligence, fault, contributory, defense, comparative.",
+      "fault_language": null,
+      "defense_language": null,
+      "sources": [
+        "https://www.nysenate.gov/legislation/laws/LAB/240"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+year,state,sector,membership_pct,coverage_pct,sample_n,employment_k,members_k,covered_k,source_url
+2009,NY,Private Construction,26.4,27.5,360,416,110,114,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,NJ,Private Construction,25.9,25.9,158,159,41,41,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,CT,Private Construction,17.0,17.6,185,71,12,12,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,PA,Private Construction,20.3,20.3,264,263,53,53,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,IL,Private Construction,37.8,37.8,249,262,99,99,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,TX,Private Construction,3.8,4.4,607,724,27,32,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,CA,Private Construction,17.6,18.0,666,735,129,133,https://unionstats.com/state/htm/state_2009_files/sheet001.htm
+2009,US,Construction industry (CIC 770; all wage & salary incl. public),16.0,16.7,9331,7066,1131,1180,https://unionstats.com/ind/htm/ind_2009_files/sheet001.htm
+2010,NY,Private Construction,27.5,28.6,300,349,96,100,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,NJ,Private Construction,20.1,21.3,167,171,34,37,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,CT,Private Construction,17.3,17.3,151,57,10,10,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,PA,Private Construction,26.5,27.8,218,224,59,62,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,IL,Private Construction,34.5,34.9,186,189,65,66,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,TX,Private Construction,2.0,2.7,580,697,14,19,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,CA,Private Construction,15.7,16.5,643,707,111,116,https://unionstats.com/state/htm/state_2010_files/sheet001.htm
+2010,US,Construction industry (CIC 770; all wage & salary incl. public),14.6,15.3,8551,6550,954,1001,https://unionstats.com/ind/htm/ind_2010_files/sheet001.htm
+2011,NY,Private Construction,23.7,25.9,299,344,82,89,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,NJ,Private Construction,23.1,23.8,165,182,42,43,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,CT,Private Construction,20.3,20.3,164,64,13,13,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,PA,Private Construction,25.4,26.3,240,255,65,67,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,IL,Private Construction,33.7,33.7,196,213,72,72,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,TX,Private Construction,2.5,3.1,596,717,18,22,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,CA,Private Construction,16.9,18.2,623,686,116,125,https://unionstats.com/state/htm/state_2011_files/sheet001.htm
+2011,US,Construction industry (CIC 770; all wage & salary incl. public),15.2,16.1,8591,6659,1013,1075,https://unionstats.com/ind/htm/ind_2011_files/sheet001.htm
+2012,NY,Private Construction,21.1,21.9,307,352,74,77,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,NJ,Private Construction,24.5,24.5,165,181,44,44,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,CT,Private Construction,11.4,12.1,148,58,7,7,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,PA,Private Construction,20.4,20.8,235,242,49,50,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,IL,Private Construction,38.2,39.9,207,220,84,88,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,TX,Private Construction,3.8,4.3,547,666,25,29,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,CA,Private Construction,15.9,16.4,677,747,119,122,https://unionstats.com/state/htm/state_2012_files/sheet001.htm
+2012,US,Construction industry (CIC 770; all wage & salary incl. public),14.4,15.1,8449,6600,953,997,https://unionstats.com/ind/htm/ind_2012_files/sheet001.htm
+2013,NY,Private Construction,25.2,25.9,301,363,91,94,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,NJ,Private Construction,24.3,25.1,162,185,45,46,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,CT,Private Construction,15.6,16.4,165,68,11,11,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,PA,Private Construction,23.9,24.3,239,252,60,61,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,IL,Private Construction,36.5,36.9,217,230,84,85,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,TX,Private Construction,2.8,3.1,607,751,21,24,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,CA,Private Construction,16.5,17.5,691,762,126,134,https://unionstats.com/state/htm/state_2013_files/sheet001.htm
+2013,US,Construction industry (CIC 770; all wage & salary incl. public),15.3,16.2,8710,6899,1059,1119,https://unionstats.com/ind/htm/ind_2013_files/sheet001.htm
+2014,NY,Private Construction,31.3,32.2,336,396,124,128,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,NJ,Private Construction,22.4,22.4,184,204,46,46,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,CT,Private Construction,15.2,16.9,139,64,10,11,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,PA,Private Construction,19.2,20.6,228,243,47,50,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,IL,Private Construction,36.9,37.3,217,226,83,84,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,TX,Private Construction,2.8,2.9,649,825,23,24,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,CA,Private Construction,16.3,17.1,710,792,129,136,https://unionstats.com/state/htm/state_2014_files/sheet001.htm
+2014,US,Construction industry (CIC 770; all wage & salary incl. public),15.1,16.0,9193,7401,1117,1184,https://unionstats.com/ind/htm/ind_2014_files/sheet001.htm
+2015,NY,Private Construction,29.6,31.0,310,394,117,122,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,NJ,Private Construction,18.2,18.2,170,182,33,33,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,CT,Private Construction,10.6,11.3,83,58,6,7,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,PA,Private Construction,20.7,21.1,210,245,51,52,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,IL,Private Construction,36.0,36.5,212,228,82,83,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,TX,Private Construction,2.7,2.8,649,841,23,24,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,CA,Private Construction,18.1,19.0,705,820,148,156,https://unionstats.com/state/htm/state_2015_files/sheet001.htm
+2015,US,Construction industry (CIC 770; all wage & salary incl. public),14.0,14.8,9094,7493,1050,1111,https://unionstats.com/ind/htm/ind_2015_files/sheet001.htm
+2016,NY,Private Construction,30.7,31.6,312,398,122,126,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,NJ,Private Construction,22.4,22.4,163,179,40,40,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,CT,Private Construction,15.9,16.9,77,71,11,12,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,PA,Private Construction,17.1,17.5,242,271,46,47,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,IL,Private Construction,36.7,37.2,231,257,94,96,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,TX,Private Construction,2.1,2.5,722,932,19,23,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,CA,Private Construction,18.4,19.6,720,857,158,168,https://unionstats.com/state/htm/state_2016_files/sheet001.htm
+2016,US,Construction industry (CIC 770; all wage & salary incl. public),14.7,15.5,9402,7840,1150,1213,https://unionstats.com/ind/htm/ind_2016_files/sheet001.htm
+2017,NY,Private Construction,24.4,26.3,346,456,111,120,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,NJ,Private Construction,29.8,29.8,156,176,52,52,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,CT,Private Construction,14.4,14.4,88,82,12,12,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,PA,Private Construction,21.7,22.4,255,309,67,69,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,IL,Private Construction,41.0,41.4,185,213,88,88,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,TX,Private Construction,3.2,3.6,691,908,29,33,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,CA,Private Construction,17.9,18.9,732,882,158,167,https://unionstats.com/state/htm/state_2017_files/sheet001.htm
+2017,US,Construction industry (CIC 770; all wage & salary incl. public),14.9,15.7,9522,8185,1218,1282,https://unionstats.com/ind/htm/ind_2017_files/sheet001.htm
+2018,NY,Private Construction,20.5,21.0,328,441,90,92,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,NJ,Private Construction,22.1,23.1,163,195,43,45,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,CT,Private Construction,20.1,21.2,89,82,17,17,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,PA,Private Construction,26.3,27.6,210,262,69,72,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,IL,Private Construction,35.6,36.9,199,241,86,89,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,TX,Private Construction,4.0,5.1,740,988,39,51,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,CA,Private Construction,15.9,17.0,730,905,144,153,https://unionstats.com/state/htm/state_2018_files/sheet001.htm
+2018,US,Construction industry (CIC 770; all wage & salary incl. public),13.6,14.6,9547,8534,1164,1244,https://unionstats.com/ind/htm/ind_2018_files/sheet001.htm
+2019,NY,Private Construction,23.7,26.7,356,477,113,127,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,NJ,Private Construction,17.8,18.2,168,206,37,38,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,CT,Private Construction,12.8,12.8,82,86,11,11,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,PA,Private Construction,21.9,21.9,228,310,68,68,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,IL,Private Construction,32.5,34.1,184,235,77,80,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,TX,Private Construction,3.0,3.6,655,962,29,35,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,CA,Private Construction,18.5,19.2,769,984,183,189,https://unionstats.com/state/htm/state_2019_files/sheet001.htm
+2019,US,Construction industry (CIC 770; all wage & salary incl. public),13.5,14.5,9406,8736,1183,1270,https://unionstats.com/ind/htm/ind_2019_files/sheet001.htm
+2020,NY,Private Construction,24.4,26.1,263,396,97,103,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,NJ,Private Construction,21.5,21.5,148,211,45,45,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,CT,Private Construction,22.4,22.4,68,75,17,17,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,PA,Private Construction,21.7,22.9,176,259,56,59,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,IL,Private Construction,30.7,31.5,156,211,65,67,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,TX,Private Construction,3.4,3.7,546,903,30,33,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,CA,Private Construction,18.3,19.9,693,986,181,196,https://unionstats.com/state/htm/state_2020_files/sheet001.htm
+2020,US,Construction industry (CIC 770; all wage & salary incl. public),13.4,14.2,8054,8212,1101,1168,https://unionstats.com/ind/htm/ind_2020_files/sheet001.htm
+2021,NY,Private Construction,29.5,31.7,228,372,110,118,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,NJ,Private Construction,26.9,28.1,141,208,56,58,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,CT,Private Construction,15.4,15.4,64,75,11,11,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,PA,Private Construction,27.2,27.9,200,291,79,81,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,IL,Private Construction,34.5,35.9,163,228,79,82,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,TX,Private Construction,1.8,2.4,590,950,17,23,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,CA,Private Construction,14.8,16.3,701,984,145,160,https://unionstats.com/state/htm/state_2021_files/sheet001.htm
+2021,US,Construction industry (CIC 770; all wage & salary incl. public),13.4,14.5,8232,8559,1145,1239,https://unionstats.com/ind/htm/ind_2021_files/sheet001.htm
+2022,NY,Private Construction,18.5,18.5,227,389,72,72,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,NJ,Private Construction,20.7,23.0,129,212,44,49,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,CT,Private Construction,14.0,14.0,71,87,12,12,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,PA,Private Construction,25.8,25.8,198,307,79,79,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,IL,Private Construction,33.0,33.9,185,281,93,95,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,TX,Private Construction,3.8,4.1,603,1034,40,43,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,CA,Private Construction,15.2,16.3,690,1043,159,170,https://unionstats.com/state/htm/state_2022_files/sheet001.htm
+2022,US,Construction industry (CIC 770; all wage & salary incl. public),12.6,13.4,8092,9063,1144,1211,https://unionstats.com/ind/htm/ind_2022_files/sheet001.htm
+2023,NY,Private Construction,18.8,18.8,257,466,87,87,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,NJ,Private Construction,12.2,13.0,125,207,25,27,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,CT,Private Construction,13.8,16.5,62,74,10,12,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,PA,Private Construction,20.7,21.7,164,261,54,56,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,IL,Private Construction,27.6,28.2,173,268,74,75,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,TX,Private Construction,1.8,2.2,555,1012,18,22,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,CA,Private Construction,16.8,17.9,632,982,165,176,https://unionstats.com/state/htm/state_2023_files/sheet001.htm
+2023,US,Construction industry (CIC 770; all wage & salary incl. public),11.5,12.3,7927,9286,1070,1142,https://unionstats.com/ind/htm/ind_2023_files/sheet001.htm
+2024,NY,Private Construction,20.7,21.4,269,490,101,105,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,NJ,Private Construction,15.6,15.6,133,223,35,35,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,CT,Private Construction,8.7,8.7,71,78,7,7,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,PA,Private Construction,16.6,16.6,172,284,47,47,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,IL,Private Construction,26.1,26.8,145,219,57,59,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,TX,Private Construction,2.1,2.3,602,1046,22,24,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,CA,Private Construction,12.5,14.8,675,1037,130,153,https://unionstats.com/state/htm/state_2024_files/sheet001.htm
+2024,US,Construction industry (CIC 770; all wage & salary incl. public),11.0,11.9,7950,9267,1015,1107,https://unionstats.com/ind/htm/ind_2024_files/sheet001.htm

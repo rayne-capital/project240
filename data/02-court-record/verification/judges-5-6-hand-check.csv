@@ -1,0 +1,20 @@
+justice,row,hand_code,model_code,signed_by_assigned_judge,note
+Judge 5,1,N,N,not named,plaintiff's 240(1) motion denied
+Judge 5,2,D,P,yes,"240(1) dismissed as against a defendant held not an owner, contractor or agent"
+Judge 5,3,P,P,yes,plaintiff's 240(1) branch granted; defendants' denied
+Judge 5,4,P,P,yes,plaintiff's motion (seq. 8) on 240(1) granted
+Judge 5,5,P,P,not named,plaintiff's 240(1) branch granted
+Judge 5,6,D,D,yes,defendants' motion dismissing 240(1) granted
+Judge 5,7,N,N,yes,defendant's motion denied
+Judge 5,8,N,N,not named,defendants' motion denied as to 240(1)
+Judge 6,9,X,N,no,signed by another justice
+Judge 6,10,D,D,not named,240(1) dismissed against all defendants
+Judge 6,11,N,N,not named,reargument denied; earlier denial of plaintiff's motion stands
+Judge 6,12,N,N,not named,defendant's motion to dismiss 240(1) denied
+Judge 6,13,P,P,not named,plaintiff awarded partial SJ on 240(1)
+Judge 6,14,P,P,not named,plaintiff's motion granted without opposition
+Judge 6,15,D,D,not named,240(1) dismissed
+Judge 6,16,X,P,no,signed by another justice
+Judge 6,17,X,N,no,signed by another justice
+Judge 6,18,X,P,no,signed by another justice
+Judge 6,19,D,D,not named,240(1) dismissed

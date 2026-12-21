@@ -1,0 +1,56 @@
+bill_key,sponsor,sponsor_basis,committee,same_as,actions
+2009-10/A1895,MORELLE,Sponsored By,Assembly Judiciary,S4037,2009-01-14 referred to judiciary; 2010-01-06 referred to judiciary
+2009-10/A2697,CALHOUN,Sponsored By,Assembly Labor,,2009-01-21 referred to labor; 2010-01-06 referred to labor; 2010-06-01 held for consideration in labor
+2009-10/A2855,SCHIMMINGER,Sponsored By,Assembly Codes,S4899,2009-01-21 referred to codes; 2010-01-06 referred to codes; 2010-05-11 held for consideration in codes
+2009-10/A2989,KOLB,Sponsored By,Assembly Labor,,2009-01-22 referred to labor; 2010-01-06 referred to labor; 2010-06-08 held for consideration in labor
+2009-10/A3047,KOLB,Sponsored By,Assembly Labor,,2009-01-22 referred to labor; 2010-01-06 referred to labor; 2010-06-08 held for consideration in labor
+2009-10/A8921,BALL,Sponsored By,Assembly Codes,,2009-06-16 referred to codes; 2010-01-06 referred to codes; 2010-03-16 held for consideration in codes
+2009-10/A909,HAWLEY,Sponsored By; actions from the bill pages, read 2026-11-25,Assembly Labor,,2009-01-07 referred to labor; 2010-01-06 referred to labor; 2010-06-08 held for consideration in labor
+2009-10/S4037,ADDABBO,Sponsored By,Senate Codes,A1895,2009-04-07 referred to codes; 2009-05-04 recommit enacting clause stricken
+2009-10/S4899,AUBERTINE,Sponsored By,Senate Codes,A2855,2009-04-27 referred to codes; 2010-01-06 referred to codes
+2011-12/A1359,HAWLEY,Sponsored By,Assembly Labor,S4998,2011-01-05 referred to labor; 2012-01-04 referred to labor; 2012-05-08 held for consideration in labor
+2011-12/A2336,SCHIMMINGER,Sponsored By,Assembly Codes,S4648,2011-01-18 referred to codes; 2012-01-04 referred to codes; 2012-06-05 held for consideration in codes
+2011-12/A2835,MORELLE,Sponsored By,Assembly Judiciary,S6816,2011-01-20 referred to judiciary; 2012-01-04 referred to judiciary
+2011-12/A2866,CALHOUN,first name in bill text (Sponsored By blank); actions from the bill pages, read 2026-11-25,Assembly Labor,,2011-01-20 referred to labor; 2012-01-04 referred to labor; 2012-05-08 held for consideration in labor
+2011-12/A4808,KOLB,Sponsored By,Assembly Labor,,2011-02-08 referred to labor; 2012-01-04 referred to labor; 2012-05-08 held for consideration in labor
+2011-12/A6500,KOLB,Sponsored By,Assembly Labor,,2011-03-21 referred to labor; 2012-01-04 referred to labor; 2012-06-06 held for consideration in labor
+2011-12/A8447,KOLB,Sponsored By,Assembly Local Governments,,2011-06-15 referred to local governments; 2012-01-04 referred to local governments; 2012-05-01 held for consideration in local governments
+2011-12/S4648,SALAND,Sponsored By,Senate Judiciary,A2336,2011-04-14 referred to judiciary; 2012-01-04 referred to judiciary
+2011-12/S4998,BALL,Sponsored By,Senate Labor,A1359,2011-05-02 referred to labor; 2012-01-04 referred to labor; 2012-02-14 recommit enacting clause stricken
+2011-12/S6816,GALLIVAN,Sponsored By,Senate Judiciary,A2835,2012-03-26 referred to judiciary
+2013-14/A1556,KOLB,Sponsored By,Assembly Labor,,2013-01-09 referred to labor; 2014-01-08 referred to labor; 2014-05-27 held for consideration in labor
+2013-14/A3055,SCHIMMINGER,Sponsored By,Assembly Codes,,2013-01-23 referred to codes; 2014-01-08 referred to codes
+2013-14/A3104,MORELLE,Sponsored By,Assembly Judiciary,S111,2013-01-23 read once and referred to the Committee on Judiciary (bill text; no dated actions on page)
+2013-14/A379,HAWLEY,Sponsored By,Assembly Labor,S2285,2013-01-09 referred to labor; 2014-01-08 referred to labor; 2014-05-27 held for consideration in labor
+2013-14/A4896,HAWLEY,Sponsored By,Assembly Labor,,2013-02-13 referred to labor; 2014-01-08 referred to labor; 2014-05-27 held for consideration in labor
+2013-14/A6546,KOLB,Sponsored By,Assembly Local Governments,,2013-04-05 referred to local governments; 2014-01-08 referred to local governments; 2014-02-11 held for consideration in local governments
+2013-14/S111,GALLIVAN,Sponsored By,Senate Judiciary,A3104,2013-01-09 referred to judiciary; 2014-01-08 referred to judiciary
+2013-14/S2285,BALL,Sponsored By,Senate Labor,A379,2013-01-15 referred to labor; 2014-01-08 referred to labor
+2015-16/A3209,MORELLE,Sponsored By,Assembly Judiciary,S543,2015-01-22 referred to judiciary; 2016-01-06 referred to judiciary
+2015-16/A3609,HAWLEY,Sponsored By,Assembly Labor,,2015-01-27 referred to labor; 2016-01-06 referred to labor; 2016-05-17 held for consideration in labor
+2015-16/A3968,HAWLEY,Sponsored By; actions from the bill pages, read 2026-11-25,Assembly Labor,,2015-01-28 referred to labor; 2016-01-06 referred to labor; 2016-05-17 held for consideration in labor
+2015-16/A4044,SCHIMMINGER,Sponsored By,Assembly Codes,,2015-01-29 referred to codes; 2016-01-06 referred to codes
+2015-16/S543,GALLIVAN,Sponsored By,Senate Judiciary,A3209,2015-01-07 referred to judiciary; 2016-01-06 referred to judiciary
+2017-18/A1602,HAWLEY,Sponsored By,Assembly Labor,,2017-01-12 referred to labor; 2018-01-03 referred to labor
+2017-18/A1653,HAWLEY,Sponsored By,Assembly Labor,,2017-01-12 referred to labor; 2018-01-03 referred to labor
+2017-18/A2017,SCHIMMINGER,Sponsored By,Assembly Codes,,2017-01-17 referred to codes; 2018-01-03 referred to codes
+2017-18/A2148,MORELLE,Sponsored By,Assembly Judiciary,S2795,2017-01-17 referred to judiciary; 2018-01-03 referred to judiciary
+2017-18/S2795,GALLIVAN,Sponsored By,Senate Judiciary,A2148,2017-01-17 referred to judiciary; 2018-01-03 referred to judiciary
+2019-20/A1937,HAWLEY,Sponsored By,Assembly Labor,,2019-01-18 referred to labor; 2020-01-08 referred to labor; 2020-07-15 held for consideration in labor
+2019-20/A2389,HAWLEY,Sponsored By,Assembly Labor,,2019-01-22 referred to labor; 2020-01-08 referred to labor; 2020-07-15 held for consideration in labor
+2019-20/A5125,SCHIMMINGER,Sponsored By,Assembly Codes,,2019-02-07 referred to codes; 2020-01-08 referred to codes
+2019-20/S707,GALLIVAN,Sponsored By,Senate Judiciary,,2019-01-09 referred to judiciary; 2020-01-08 referred to judiciary
+2021-22/A5727,HAWLEY,Sponsored By,Assembly Labor,S8223,2021-02-24 referred to labor; 2022-01-05 referred to labor; 2022-05-11 held for consideration in labor
+2021-22/A5963,HAWLEY,first name in bill text (Sponsored By blank); actions from the bill pages, read 2026-11-25,Assembly Labor,S6662,2021-03-02 referred to labor; 2022-01-05 referred to labor; 2022-05-11 held for consideration in labor
+2021-22/S1703,GALLIVAN,Sponsored By,Senate Judiciary,,2021-01-14 referred to judiciary; 2022-01-05 referred to judiciary
+2021-22/S6662,GALLIVAN,Sponsored By,Senate Labor,A5963,2021-05-11 referred to labor; 2022-01-05 referred to labor
+2021-22/S8223,RATH,Sponsored By,Senate Labor,A5727,2022-02-03 referred to labor
+2023-24/A2006,HAWLEY,Sponsored By,Assembly Labor,S6614,2023-01-23 referred to labor; 2024-01-03 referred to labor
+2023-24/A2024,HAWLEY,Sponsored By,Assembly Labor,,2023-01-23 referred to labor; 2024-01-03 referred to labor
+2023-24/A7562,FITZPATRICK,Sponsored By,Assembly Judiciary,,2023-05-25 referred to judiciary; 2024-01-03 referred to judiciary
+2023-24/S6614,BORRELLO,Sponsored By,Senate Labor,A2006,2023-05-01 referred to labor; 2024-01-03 referred to labor
+2025-26/A2303,HAWLEY,Sponsored By,Assembly Labor,,2025-01-16 referred to labor; 2026-01-07 referred to labor
+2025-26/A6007,FITZPATRICK,Sponsored By,Assembly Judiciary,,2025-02-25 referred to judiciary; 2026-01-07 referred to judiciary
+2025-26/A7437,HAWLEY,Sponsored By,Assembly Labor,S3418,2025-03-27 referred to labor; 2026-01-07 referred to labor
+2025-26/A9633,MOLITOR,Sponsored By,Assembly Labor,,2026-01-21 referred to labor
+2025-26/S3418,BORRELLO,Sponsored By,Senate Labor,A7437,2025-01-27 referred to labor; 2026-01-07 referred to labor

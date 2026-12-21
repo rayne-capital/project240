@@ -1,0 +1,19 @@
+year,branch,label,effect,detail,ids
+1885,Legislature,"L 1885, ch 314",employer fault required,"Criminal liability only for an employer who acted ""knowingly or negligently.""",T1885|SL-1885-314
+1897,Legislature,"L 1897, ch 415, § 18",employer's care irrelevant,"Labor Law § 18 drops ""knowingly or negligently""; the Penal Code keeps them.",T1897|T1897p|SL-1897-415
+1902,Courts,Wingert (1st Dept),worker's fault counts,"""Absolute duty""; contributory negligence and assumption of risk remain defenses.",T1902|C-wingert-1902
+1911,Courts,Gombert (Ct App),worker's fault counts,"Employer ""left free to invoke"" contributory negligence.",T1911g|C-gombert-1911
+1921,Legislature,"L 1921, ch 50, § 240",silent on worker's fault,"Recodified as § 240: ""shall furnish or erect.""",T1921|SL-1921-50
+1923,Courts,Maleeny (Ct App),worker's fault counts,"""Absolute duty""; contributory negligence must be charged (maritime tort).",T1923|C-maleeny-1923
+1948,Courts,Koenig (Ct App 6-0),worker's fault excluded,Contributory negligence barred as a defense; relies on Stern (1937) under § 202.,T1948|C-koenig-1948|C-stern-1937
+1969,Legislature,"L 1969, ch 1108",silent on worker's fault,"Duty placed on ""all contractors and owners and their agents.""",T1969|SL-1969-1108
+1975,Legislature,CPLR 1411,claimant's fault reduces damages,"""In any action"" for personal injury, the claimant's culpable conduct diminishes damages. No § 240 exception.",T1975|S-cplr-1411
+1980,Legislature,"L 1980, ch 670",silent on worker's fault,Exemption for owners of one- and two-family dwellings.,T1980|SL-1980-670
+1980,Courts,Pereira (1st Dept),worker's fault excluded,Separate opinion of one justice: CPLR 1411 'anomalous' under § 240.,T1980b|C-pereira-1980
+1981,Courts,Evans; Sullivan (2d Dept),worker's fault excluded,No comparative-fault charge under § 240.,T1981c|C-evans-1981|C-sullivan-1981
+1985,Courts,Bland (Ct App),worker's fault excluded,Restores an award cut 50% for the worker's fault. Judge Titone dissents.,T1985b|C-bland-1985
+1993,Courts,Stolt (Ct App),worker's fault excluded,"The worker's ""culpability, if any, does not operate to reduce"" liability.",T1993c|C-stolt-1993
+1998,Courts,Weininger (Ct App),sole proximate cause,A jury could find the worker's actions the sole proximate cause.,C-weininger-1998
+2003,Courts,Blake (Ct App),sole proximate cause,"§ 240(1) ""an exception to CPLR 1411""; no violation plus sole proximate cause means no liability.",T2003|C-blake-2003
+2004,Courts,Cahill (Ct App),sole proximate cause,"Defense elements: devices available, worker knew he was expected to use them, chose not to.",T2004|C-cahill-2004
+2010,Courts,Gallagher (Ct App),sole proximate cause,Defense fails without proof the worker knew he was expected to use the devices.,T2010a|C-gallagher-2010

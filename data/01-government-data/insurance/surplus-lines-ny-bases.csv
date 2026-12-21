@@ -1,0 +1,9 @@
+measure,year,value,unit,basis,source_id
+US surplus-lines direct premium written,2024,130.9,USD billion,national direct premium written (US insurers + Lloyd's + non-US insurers),P-naic-2024-sl
+New York share of US direct premium written,2024,7.5,percent,national direct premium written,P-naic-2024-sl
+New York taxable surplus-lines premium,2005,2.74,USD billion,ELANY taxable premium,P-elany-annual-reports
+New York taxable surplus-lines premium,2025,10.26,USD billion,ELANY taxable premium,P-elany-annual-reports
+New York premium reported to US surplus-lines service offices,2024,9.164350012,USD billion,WSIA-SLAS service-office report,P-wsia-slas-2026
+New York premium reported to US surplus-lines service offices,2025,10.492841224,USD billion,WSIA-SLAS service-office report,P-wsia-slas-2026
+All service-office states,2024,90.743019983,USD billion,WSIA-SLAS service-office report,P-wsia-slas-2026
+All service-office states,2025,100.850971774,USD billion,WSIA-SLAS service-office report,P-wsia-slas-2026

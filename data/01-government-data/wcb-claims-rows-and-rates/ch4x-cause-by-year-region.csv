@@ -1,0 +1,121 @@
+assembly_year,region_of_injury,cause_code,cause,claims
+2015,NYC,25,Fall from different level,156
+2015,NYC,26,Fall from ladder or scaffold,478
+2015,NYC,28,Fall into opening,39
+2015,NYC,75,Struck by falling or flying object,443
+2015,REST,25,Fall from different level,304
+2015,REST,26,Fall from ladder or scaffold,525
+2015,REST,28,Fall into opening,86
+2015,REST,75,Struck by falling or flying object,480
+2015,UNK,25,Fall from different level,6
+2015,UNK,26,Fall from ladder or scaffold,8
+2015,UNK,28,Fall into opening,3
+2015,UNK,75,Struck by falling or flying object,7
+2016,NYC,25,Fall from different level,170
+2016,NYC,26,Fall from ladder or scaffold,493
+2016,NYC,28,Fall into opening,49
+2016,NYC,75,Struck by falling or flying object,486
+2016,REST,25,Fall from different level,321
+2016,REST,26,Fall from ladder or scaffold,541
+2016,REST,28,Fall into opening,62
+2016,REST,75,Struck by falling or flying object,482
+2016,UNK,25,Fall from different level,10
+2016,UNK,26,Fall from ladder or scaffold,12
+2016,UNK,28,Fall into opening,2
+2016,UNK,75,Struck by falling or flying object,7
+2017,NYC,25,Fall from different level,204
+2017,NYC,26,Fall from ladder or scaffold,432
+2017,NYC,28,Fall into opening,36
+2017,NYC,75,Struck by falling or flying object,445
+2017,REST,25,Fall from different level,292
+2017,REST,26,Fall from ladder or scaffold,506
+2017,REST,28,Fall into opening,53
+2017,REST,75,Struck by falling or flying object,417
+2017,UNK,25,Fall from different level,5
+2017,UNK,26,Fall from ladder or scaffold,8
+2017,UNK,28,Fall into opening,2
+2017,UNK,75,Struck by falling or flying object,11
+2018,NYC,25,Fall from different level,197
+2018,NYC,26,Fall from ladder or scaffold,452
+2018,NYC,28,Fall into opening,47
+2018,NYC,75,Struck by falling or flying object,476
+2018,REST,25,Fall from different level,340
+2018,REST,26,Fall from ladder or scaffold,439
+2018,REST,28,Fall into opening,60
+2018,REST,75,Struck by falling or flying object,404
+2018,UNK,25,Fall from different level,6
+2018,UNK,26,Fall from ladder or scaffold,20
+2018,UNK,28,Fall into opening,0
+2018,UNK,75,Struck by falling or flying object,13
+2019,NYC,25,Fall from different level,200
+2019,NYC,26,Fall from ladder or scaffold,487
+2019,NYC,28,Fall into opening,37
+2019,NYC,75,Struck by falling or flying object,434
+2019,REST,25,Fall from different level,290
+2019,REST,26,Fall from ladder or scaffold,429
+2019,REST,28,Fall into opening,61
+2019,REST,75,Struck by falling or flying object,382
+2019,UNK,25,Fall from different level,9
+2019,UNK,26,Fall from ladder or scaffold,10
+2019,UNK,28,Fall into opening,1
+2019,UNK,75,Struck by falling or flying object,8
+2020,NYC,25,Fall from different level,146
+2020,NYC,26,Fall from ladder or scaffold,383
+2020,NYC,28,Fall into opening,22
+2020,NYC,75,Struck by falling or flying object,267
+2020,REST,25,Fall from different level,235
+2020,REST,26,Fall from ladder or scaffold,390
+2020,REST,28,Fall into opening,32
+2020,REST,75,Struck by falling or flying object,280
+2020,UNK,25,Fall from different level,7
+2020,UNK,26,Fall from ladder or scaffold,7
+2020,UNK,28,Fall into opening,0
+2020,UNK,75,Struck by falling or flying object,4
+2021,NYC,25,Fall from different level,204
+2021,NYC,26,Fall from ladder or scaffold,415
+2021,NYC,28,Fall into opening,36
+2021,NYC,75,Struck by falling or flying object,357
+2021,REST,25,Fall from different level,267
+2021,REST,26,Fall from ladder or scaffold,388
+2021,REST,28,Fall into opening,47
+2021,REST,75,Struck by falling or flying object,305
+2021,UNK,25,Fall from different level,2
+2021,UNK,26,Fall from ladder or scaffold,9
+2021,UNK,28,Fall into opening,3
+2021,UNK,75,Struck by falling or flying object,5
+2022,NYC,25,Fall from different level,263
+2022,NYC,26,Fall from ladder or scaffold,620
+2022,NYC,28,Fall into opening,32
+2022,NYC,75,Struck by falling or flying object,354
+2022,REST,25,Fall from different level,272
+2022,REST,26,Fall from ladder or scaffold,454
+2022,REST,28,Fall into opening,46
+2022,REST,75,Struck by falling or flying object,306
+2022,UNK,25,Fall from different level,3
+2022,UNK,26,Fall from ladder or scaffold,9
+2022,UNK,28,Fall into opening,0
+2022,UNK,75,Struck by falling or flying object,5
+2023,NYC,25,Fall from different level,341
+2023,NYC,26,Fall from ladder or scaffold,828
+2023,NYC,28,Fall into opening,28
+2023,NYC,75,Struck by falling or flying object,430
+2023,REST,25,Fall from different level,276
+2023,REST,26,Fall from ladder or scaffold,426
+2023,REST,28,Fall into opening,33
+2023,REST,75,Struck by falling or flying object,333
+2023,UNK,25,Fall from different level,4
+2023,UNK,26,Fall from ladder or scaffold,7
+2023,UNK,28,Fall into opening,2
+2023,UNK,75,Struck by falling or flying object,9
+2024,NYC,25,Fall from different level,191
+2024,NYC,26,Fall from ladder or scaffold,565
+2024,NYC,28,Fall into opening,27
+2024,NYC,75,Struck by falling or flying object,313
+2024,REST,25,Fall from different level,272
+2024,REST,26,Fall from ladder or scaffold,419
+2024,REST,28,Fall into opening,41
+2024,REST,75,Struck by falling or flying object,297
+2024,UNK,25,Fall from different level,5
+2024,UNK,26,Fall from ladder or scaffold,11
+2024,UNK,28,Fall into opening,1
+2024,UNK,75,Struck by falling or flying object,4

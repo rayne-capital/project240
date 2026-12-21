@@ -1,0 +1,12 @@
+{
+ "dataset": "https://data.ny.gov/resource/jshw-gkgu.json",
+ "where": "industry_code='23' AND wcio_cause_of_injury_code in('25','26','28','75') AND (assembly_date >= '2009-01-01T00:00:00' OR accident_date >= '2009-01-01T00:00:00')",
+ "dropped_fields": [
+  "birth_year",
+  "claim_identifier",
+  "zip_code"
+ ],
+ "rows": 30790,
+ "retrieved": "2026-11-24T04:16:28+00:00",
+ "query_example": "https://data.ny.gov/resource/jshw-gkgu.json?%24where=industry_code%3D%2723%27+AND+wcio_cause_of_injury_code+in%28%2725%27%2C%2726%27%2C%2728%27%2C%2775%27%29+AND+%28assembly_date+%3E%3D+%272009-01-01T00%3A00%3A00%27+OR+accident_date+%3E%3D+%272009-01-01T00%3A00%3A00%27%29&%24limit=50000"
+}

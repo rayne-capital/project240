@@ -1,0 +1,238 @@
+{
+ "run_utc": "2026-11-24T22:25:19Z",
+ "checks": {
+  "census_b24010_nyc_2023": {
+   "ok": true,
+   "url_pattern": "https://api.census.gov/data/2023/acs/acs1?get=group(G)&for=place:51000&in=state:36&key=KEY",
+   "values": {
+    "B24010": {
+     "B24010_001E": "4073327",
+     "B24010_032E": "13094",
+     "B24010_032M": "2260",
+     "B24010_068E": "6068",
+     "B24010_068M": "1519",
+     "B24010_117E": "144521",
+     "B24010_117M": "9442",
+     "B24010_268E": "5108",
+     "B24010_268M": "1741"
+    },
+    "B24010I": {
+     "B24010I_001E": "1076907",
+     "B24010I_032E": "75638",
+     "B24010I_032M": "6696",
+     "B24010I_068E": "2497",
+     "B24010I_068M": "951"
+    }
+   }
+  },
+  "pums_ny_construction_hispanic_eng_2023": {
+   "ok": true,
+   "records": 1023,
+   "weighted_hispanic_employed": 156082,
+   "share_pct": {
+    "very well": 24.7,
+    "well": 23.3,
+    "not well": 28.5,
+    "not at all": 10.4,
+    "speaks only English": 13.0
+   },
+   "url": "https://api.census.gov/data/2023/acs/acs1/pums?get=PWGTP,HISP,ESR,ENG&for=state:36&NAICSP=23&key=KEY",
+   "filter": "NY residents, NAICSP 23, ESR 1-2, HISP>1; person weights; no margins"
+  },
+  "pums_ny_construction_hispanic_2009": {
+   "ok": true,
+   "records": 4779,
+   "weighted_employed": 524707,
+   "weighted_hispanic": 120910,
+   "share_pct": 23.0,
+   "url": "https://api.census.gov/data/2009/acs/acs1/pums?get=PWGTP,HISP,ESR,PUMA&for=state:36&NAICSP=23&key=KEY",
+   "filter": "ESR in (1,2) employed civilians; HISP>1 Hispanic; person weight PWGTP; no margins"
+  },
+  "pums_ny_construction_hispanic_2021": {
+   "ok": true,
+   "records": 4830,
+   "weighted_employed": 530349,
+   "weighted_hispanic": 150923,
+   "share_pct": 28.5,
+   "url": "https://api.census.gov/data/2021/acs/acs1/pums?get=PWGTP,HISP,ESR,PUMA&for=state:36&NAICSP=23&key=KEY",
+   "filter": "ESR in (1,2) employed civilians; HISP>1 Hispanic; person weight PWGTP; no margins"
+  },
+  "pums_ny_construction_hispanic_2023": {
+   "ok": true,
+   "records": 5240,
+   "weighted_employed": 537192,
+   "weighted_hispanic": 156082,
+   "share_pct": 29.1,
+   "url": "https://api.census.gov/data/2023/acs/acs1/pums?get=PWGTP,HISP,ESR,PUMA&for=state:36&NAICSP=23&key=KEY",
+   "filter": "ESR in (1,2) employed civilians; HISP>1 Hispanic; person weight PWGTP; no margins"
+  },
+  "pums_ny_construction_hispanic_2024": {
+   "ok": true,
+   "records": 5344,
+   "weighted_employed": 544665,
+   "weighted_hispanic": 166716,
+   "share_pct": 30.6,
+   "url": "https://api.census.gov/data/2024/acs/acs1/pums?get=PWGTP,HISP,ESR,PUMA&for=state:36&NAICSP=23&key=KEY",
+   "filter": "ESR in (1,2) employed civilians; HISP>1 Hispanic; person weight PWGTP; no margins"
+  },
+  "qcew_23_2023": {
+   "ok": true,
+   "url": "https://data.bls.gov/cew/data/api/2023/a/industry/23.csv",
+   "rows": {
+    "17000": {
+     "annual_avg_emplvl": "235871",
+     "total_annual_wages": "20217905971",
+     "annual_avg_estabs": "32808"
+    },
+    "34000": {
+     "annual_avg_emplvl": "164963",
+     "total_annual_wages": "14248341978",
+     "annual_avg_estabs": "22667"
+    },
+    "36000": {
+     "annual_avg_emplvl": "390434",
+     "total_annual_wages": "33248690377",
+     "annual_avg_estabs": "53799"
+    },
+    "42000": {
+     "annual_avg_emplvl": "260646",
+     "total_annual_wages": "20487176166",
+     "annual_avg_estabs": "30586"
+    },
+    "US000": {
+     "annual_avg_emplvl": "7950260",
+     "total_annual_wages": "613526105210",
+     "annual_avg_estabs": "927511"
+    }
+   }
+  },
+  "cfoi_rates_2023_table": {
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "bls_api_qcew_series": {
+   "ok": true,
+   "status": "REQUEST_SUCCEEDED",
+   "message": [],
+   "series": [
+    {
+     "id": "ENU3600010523",
+     "data": [
+      {
+       "year": "2023",
+       "period": "M12",
+       "periodName": "December",
+       "value": "384300",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M11",
+       "periodName": "November",
+       "value": "392759",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M10",
+       "periodName": "October",
+       "value": "399157",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M09",
+       "periodName": "September",
+       "value": "401755",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M08",
+       "periodName": "August",
+       "value": "404344",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M07",
+       "periodName": "July",
+       "value": "405326",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M06",
+       "periodName": "June",
+       "value": "402703",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M05",
+       "periodName": "May",
+       "value": "396941",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M04",
+       "periodName": "April",
+       "value": "384854",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M03",
+       "periodName": "March",
+       "value": "374140",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M02",
+       "periodName": "February",
+       "value": "370034",
+       "footnotes": [
+        {}
+       ]
+      },
+      {
+       "year": "2023",
+       "period": "M01",
+       "periodName": "January",
+       "value": "368894",
+       "footnotes": [
+        {}
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "keys_present": {
+  "CENSUS_API_KEY": true,
+  "BLS_API_KEY": true
+ }
+}

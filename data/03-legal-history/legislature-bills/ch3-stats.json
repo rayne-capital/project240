@@ -1,0 +1,390 @@
+{
+ "n_bills": 55,
+ "by_chamber": {
+  "Assembly": 40,
+  "Senate": 15
+ },
+ "by_stage": {
+  "referred": 31,
+  "held": 22,
+  "stricken": 2
+ },
+ "by_stage_chamber": {
+  "referred|Assembly": 18,
+  "held|Assembly": 22,
+  "stricken|Senate": 2,
+  "referred|Senate": 13
+ },
+ "by_stage_kind": {
+  "referred|1414": 19,
+  "held|exemption": 12,
+  "held|1414": 2,
+  "held|other": 8,
+  "stricken|1414": 1,
+  "stricken|exemption": 1,
+  "referred|exemption": 11,
+  "referred|other": 1
+ },
+ "held_bills": [
+  "A2697 (2009-10, Assembly Labor, 2010-06-01)",
+  "A2855 (2009-10, Assembly Codes, 2010-05-11)",
+  "A2989 (2009-10, Assembly Labor, 2010-06-08)",
+  "A3047 (2009-10, Assembly Labor, 2010-06-08)",
+  "A8921 (2009-10, Assembly Codes, 2010-03-16)",
+  "A909 (2009-10, Assembly Labor, 2010-06-08)",
+  "A1359 (2011-12, Assembly Labor, 2012-05-08)",
+  "A2336 (2011-12, Assembly Codes, 2012-06-05)",
+  "A2866 (2011-12, Assembly Labor, 2012-05-08)",
+  "A4808 (2011-12, Assembly Labor, 2012-05-08)",
+  "A6500 (2011-12, Assembly Labor, 2012-06-06)",
+  "A8447 (2011-12, Assembly Local Governments, 2012-05-01)",
+  "A1556 (2013-14, Assembly Labor, 2014-05-27)",
+  "A379 (2013-14, Assembly Labor, 2014-05-27)",
+  "A4896 (2013-14, Assembly Labor, 2014-05-27)",
+  "A6546 (2013-14, Assembly Local Governments, 2014-02-11)",
+  "A3609 (2015-16, Assembly Labor, 2016-05-17)",
+  "A3968 (2015-16, Assembly Labor, 2016-05-17)",
+  "A1937 (2019-20, Assembly Labor, 2020-07-15)",
+  "A2389 (2019-20, Assembly Labor, 2020-07-15)",
+  "A5727 (2021-22, Assembly Labor, 2022-05-11)",
+  "A5963 (2021-22, Assembly Labor, 2022-05-11)"
+ ],
+ "held_last_date": "2022-05-11",
+ "held_by_session": {
+  "2009-10": 6,
+  "2011-12": 6,
+  "2013-14": 4,
+  "2015-16": 2,
+  "2019-20": 2,
+  "2021-22": 2
+ },
+ "held_1414": [
+  "A2855 2009-10",
+  "A2336 2011-12"
+ ],
+ "stricken": [
+  "S4037 (2009-10)",
+  "S4998 (2011-12)"
+ ],
+ "by_committee": {
+  "Assembly Labor": 24,
+  "Assembly Judiciary": 7,
+  "Assembly Codes": 7,
+  "Senate Judiciary": 7,
+  "Senate Labor": 6,
+  "Senate Codes": 2,
+  "Assembly Local Governments": 2
+ },
+ "committee_by_kind": {
+  "1414": {
+   "Assembly Judiciary": 7,
+   "Senate Judiciary": 7,
+   "Assembly Codes": 6,
+   "Senate Codes": 2
+  },
+  "exemption": {
+   "Assembly Labor": 18,
+   "Senate Labor": 6
+  },
+  "other": {
+   "Assembly Labor": 6,
+   "Assembly Local Governments": 2,
+   "Assembly Codes": 1
+  }
+ },
+ "n_with_companion": 24,
+ "companion_pairs": [
+  "A1359/S4998 (2011-12)",
+  "A1895/S4037 (2009-10)",
+  "A2006/S6614 (2023-24)",
+  "A2148/S2795 (2017-18)",
+  "A2336/S4648 (2011-12)",
+  "A2835/S6816 (2011-12)",
+  "A2855/S4899 (2009-10)",
+  "A3104/S111 (2013-14)",
+  "A3209/S543 (2015-16)",
+  "A379/S2285 (2013-14)",
+  "A5727/S8223 (2021-22)",
+  "A5963/S6662 (2021-22)",
+  "A7437/S3418 (2025-26)"
+ ],
+ "n_companion_pairs": 13,
+ "bills_in_a_pair": 26,
+ "sponsors": {
+  "Hawley": {
+   "bills": 16,
+   "sessions": 9,
+   "first": "2009-10",
+   "last": "2025-26",
+   "kinds": {
+    "exemption": 16
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  },
+  "Kolb": {
+   "bills": 7,
+   "sessions": 3,
+   "first": "2009-10",
+   "last": "2013-14",
+   "kinds": {
+    "other": 7
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  },
+  "Gallivan": {
+   "bills": 7,
+   "sessions": 6,
+   "first": "2011-12",
+   "last": "2021-22",
+   "kinds": {
+    "1414": 6,
+    "exemption": 1
+   },
+   "chamber": [
+    "Senate"
+   ]
+  },
+  "Schimminger": {
+   "bills": 6,
+   "sessions": 6,
+   "first": "2009-10",
+   "last": "2019-20",
+   "kinds": {
+    "1414": 6
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  },
+  "Morelle": {
+   "bills": 5,
+   "sessions": 5,
+   "first": "2009-10",
+   "last": "2017-18",
+   "kinds": {
+    "1414": 5
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  },
+  "Ball": {
+   "bills": 3,
+   "sessions": 3,
+   "first": "2009-10",
+   "last": "2013-14",
+   "kinds": {
+    "other": 1,
+    "exemption": 2
+   },
+   "chamber": [
+    "Assembly",
+    "Senate"
+   ]
+  },
+  "Calhoun": {
+   "bills": 2,
+   "sessions": 2,
+   "first": "2009-10",
+   "last": "2011-12",
+   "kinds": {
+    "exemption": 2
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  },
+  "Fitzpatrick": {
+   "bills": 2,
+   "sessions": 2,
+   "first": "2023-24",
+   "last": "2025-26",
+   "kinds": {
+    "1414": 2
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  },
+  "Borrello": {
+   "bills": 2,
+   "sessions": 2,
+   "first": "2023-24",
+   "last": "2025-26",
+   "kinds": {
+    "exemption": 2
+   },
+   "chamber": [
+    "Senate"
+   ]
+  },
+  "Addabbo": {
+   "bills": 1,
+   "sessions": 1,
+   "first": "2009-10",
+   "last": "2009-10",
+   "kinds": {
+    "1414": 1
+   },
+   "chamber": [
+    "Senate"
+   ]
+  },
+  "Aubertine": {
+   "bills": 1,
+   "sessions": 1,
+   "first": "2009-10",
+   "last": "2009-10",
+   "kinds": {
+    "1414": 1
+   },
+   "chamber": [
+    "Senate"
+   ]
+  },
+  "Saland": {
+   "bills": 1,
+   "sessions": 1,
+   "first": "2011-12",
+   "last": "2011-12",
+   "kinds": {
+    "1414": 1
+   },
+   "chamber": [
+    "Senate"
+   ]
+  },
+  "Rath": {
+   "bills": 1,
+   "sessions": 1,
+   "first": "2021-22",
+   "last": "2021-22",
+   "kinds": {
+    "exemption": 1
+   },
+   "chamber": [
+    "Senate"
+   ]
+  },
+  "Molitor": {
+   "bills": 1,
+   "sessions": 1,
+   "first": "2025-26",
+   "last": "2025-26",
+   "kinds": {
+    "other": 1
+   },
+   "chamber": [
+    "Assembly"
+   ]
+  }
+ },
+ "n_sponsors": 14,
+ "top4_share": 36,
+ "kind_counts": {
+  "1414": 22,
+  "exemption": 24,
+  "other": 9
+ },
+ "1414_by_chamber": {
+  "Assembly": 13,
+  "Senate": 9
+ },
+ "1414_by_sponsor": {
+  "Schimminger": 6,
+  "Gallivan": 6,
+  "Morelle": 5,
+  "Fitzpatrick": 2,
+  "Addabbo": 1,
+  "Aubertine": 1,
+  "Saland": 1
+ },
+ "no_action_log_on_page": [
+  "A3104 2013-14"
+ ],
+ "sessions": [
+  "2009-10",
+  "2011-12",
+  "2013-14",
+  "2015-16",
+  "2017-18",
+  "2019-20",
+  "2021-22",
+  "2023-24",
+  "2025-26"
+ ],
+ "held_1414_design": {
+  "A2855": "applies comparative negligence and assumption of risk generally",
+  "A2336": "applies comparative negligence and assumption of risk generally"
+ },
+ "1414_after_2011_12": {
+  "n": 14,
+  "beyond_referral": 0
+ },
+ "1414_design_counts": {
+  "narrow": 14,
+  "general": 8
+ },
+ "1414_narrow_beyond_referral": 0,
+ "1414_pairs_by_session": {
+  "2009-10": [
+   "A1895/S4037",
+   "A2855/S4899"
+  ],
+  "2011-12": [
+   "A2336/S4648",
+   "A2835/S6816"
+  ],
+  "2013-14": [
+   "A3104/S111"
+  ],
+  "2015-16": [
+   "A3209/S543"
+  ],
+  "2017-18": [
+   "A2148/S2795"
+  ],
+  "2019-20": [],
+  "2021-22": [],
+  "2023-24": [],
+  "2025-26": []
+ },
+ "last_two_sessions": {
+  "n": 9,
+  "beyond_referral": 0
+ },
+ "max_reported_from_committee": 0,
+ "enactments_touching_240_text": [
+  1885,
+  1891,
+  1897,
+  1911,
+  1921,
+  1930,
+  1947,
+  1969,
+  1980,
+  1981
+ ],
+ "post_koenig_240_amendments": [
+  1969,
+  1980,
+  1981
+ ],
+ "post_koenig_240_amendments_cols": {
+  "1969": [
+   "holder"
+  ],
+  "1980": [
+   "holder"
+  ],
+  "1981": [
+   "holder"
+  ]
+ },
+ "legislative_rows_touching_worker_col": []
+}

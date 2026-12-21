@@ -1,0 +1,46 @@
+dimension,category,nyc_2019,nyc_2023,rest_2019,rest_2023,query
+contest_lawyer,Contested with lawyer,316,829,43,86,Q-wcb-asm-atty-contest-district
+contest_lawyer,Contested without lawyer,15,15,7,5,Q-wcb-asm-atty-contest-district
+contest_lawyer,Uncontested with lawyer,564,642,289,231,Q-wcb-asm-atty-contest-district
+contest_lawyer,Uncontested without lawyer,594,470,520,439,Q-wcb-asm-atty-contest-district
+nature,Contusion,353,639,165,148,Q-wcb-nature-district-four
+nature,Strain or tear,239,446,129,108,Q-wcb-nature-district-four
+nature,Sprain or tear,140,228,98,87,Q-wcb-nature-district-four
+nature,Fracture,213,169,219,187,Q-wcb-nature-district-four
+nature,Laceration,113,68,66,55,Q-wcb-nature-district-four
+age,Under 25,130,293,91,119,Q-wcb-age-district-four
+age,25-34,399,664,202,195,Q-wcb-age-district-four
+age,35-44,397,509,202,168,Q-wcb-age-district-four
+age,45-54,328,283,187,136,Q-wcb-age-district-four
+age,55 and over,235,207,177,143,Q-wcb-age-district-four
+carrier,Private insurer,818,1092,518,447,Q-wcb-carrier-district-four
+carrier,State Insurance Fund,647,818,333,279,Q-wcb-carrier-district-four
+carrier,Special fund,14,32,5,19,Q-wcb-carrier-district-four
+cause,Fall from different level (25),268,409,231,212,Q-wcb-cause-district
+cause,Fall from ladder or scaffolding (26),620,954,306,307,Q-wcb-cause-district
+cause,Fall into opening (28),53,44,46,19,Q-wcb-cause-district
+cause,Falling or flying object (75),548,549,276,223,Q-wcb-cause-district
+total,All four causes,1489,1956,859,761,Q-wcb-cause-district
+county_nyc_district,Queens,463,724,,,Q-wcb-nyc-county-four
+county_nyc_district,Bronx,248,332,,,Q-wcb-nyc-county-four
+county_nyc_district,Kings,258,327,,,Q-wcb-nyc-county-four
+county_nyc_district,New York,132,161,,,Q-wcb-nyc-county-four
+county_nyc_district,Richmond,55,52,,,Q-wcb-nyc-county-four
+county_nyc_district,Nassau,138,150,,,Q-wcb-nyc-county-four
+county_nyc_district,Westchester,132,137,,,Q-wcb-nyc-county-four
+county_nyc_district,Rockland,25,41,,,Q-wcb-nyc-county-four
+injury_type,Cancelled,36,94,8,7,Q-wcb-injtype-district-four
+injury_type,Temporary disability,667,1066,315,332,Q-wcb-injtype-district-four
+gender,Female,65,145,21,30,Q-wcb-gender-district-four
+gender,Male,1414,1779,837,725,Q-wcb-gender-district-four
+county_nyc_district,Five city counties,1156,1596,,,Q-wcb-nyc-county-four
+county_nyc_district,"Nassau, Westchester and Rockland",295,328,,,Q-wcb-nyc-county-four
+all_construction_nyc_district,Queens,2208,2422,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,Bronx,1176,1093,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,Kings,1322,1185,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,New York,910,721,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,Richmond,401,275,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,Nassau,1110,873,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,Westchester,830,664,,,Q-wcb-nyc-county-all
+all_construction_nyc_district,Rockland,161,168,,,Q-wcb-nyc-county-all
+all_construction,All construction claims,8344,7545,6381,5338,Q-wcb-all-construction-district

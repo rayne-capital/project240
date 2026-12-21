@@ -1,0 +1,137 @@
+measure,breakdown,group,subgroup,denominator,count,pct,ci95_low,ci95_high
+reversal,department x period,AD1,1985-1994,39,11,28.2,16.5,43.8
+reversal,department x period,AD1,1995-2004,291,68,23.4,18.9,28.6
+reversal,department x period,AD1,2005-2014,322,55,17.1,13.4,21.6
+reversal,department x period,AD1,2015-2026,557,99,17.8,14.8,21.2
+reversal,department x period,AD2,1985-1994,60,19,31.7,21.3,44.2
+reversal,department x period,AD2,1995-2004,374,89,23.8,19.8,28.4
+reversal,department x period,AD2,2005-2014,459,105,22.9,19.3,26.9
+reversal,department x period,AD2,2015-2026,367,66,18.0,14.4,22.2
+reversal,department x period,AD3,1985-1994,75,33,44.0,33.3,55.3
+reversal,department x period,AD3,1995-2004,163,55,33.7,26.9,41.3
+reversal,department x period,AD3,2005-2014,77,34,44.2,33.6,55.3
+reversal,department x period,AD3,2015-2026,38,14,36.8,23.4,52.7
+reversal,department x period,AD4,1985-1994,101,39,38.6,29.7,48.4
+reversal,department x period,AD4,1995-2004,245,51,20.8,16.2,26.3
+reversal,department x period,AD4,2005-2014,177,27,15.3,10.7,21.3
+reversal,department x period,AD4,2015-2026,99,15,15.2,9.4,23.5
+reversal,department,AD1,all years,1326,253,19.1,17.1,21.3
+reversal,department,AD2,all years,1310,289,22.1,19.9,24.4
+reversal,department,AD3,all years,357,138,38.7,33.8,43.8
+reversal,department,AD4,all years,726,145,20.0,17.2,23.0
+reversal,period,all departments,1985-1994,290,106,36.6,31.2,42.2
+reversal,period,all departments,1995-2004,1096,264,24.1,21.6,26.7
+reversal,period,all departments,2005-2014,1045,224,21.4,19.1,24.0
+reversal,period,all departments,2015-2026,1063,195,18.3,16.1,20.8
+outcome L,mechanism,falling object,all years,350,187,53.4,48.2,58.6
+outcome D,mechanism,falling object,all years,350,91,26.0,21.7,30.8
+outcome F,mechanism,falling object,all years,350,72,20.6,16.7,25.1
+outcome L,mechanism,ladder,all years,733,430,58.7,55.1,62.2
+outcome D,mechanism,ladder,all years,733,110,15.0,12.6,17.8
+outcome F,mechanism,ladder,all years,733,193,26.3,23.3,29.6
+outcome L,mechanism,other or not described,all years,2037,675,33.1,31.1,35.2
+outcome D,mechanism,other or not described,all years,2037,814,40.0,37.9,42.1
+outcome F,mechanism,other or not described,all years,2037,548,26.9,25.0,28.9
+outcome L,mechanism,scaffold,all years,361,243,67.3,62.3,71.9
+outcome D,mechanism,scaffold,all years,361,40,11.1,8.2,14.7
+outcome F,mechanism,scaffold,all years,361,78,21.6,17.7,26.1
+outcome L,mechanism x period,falling object,1985-1994,14,10,71.4,45.4,88.3
+outcome D,mechanism x period,falling object,1985-1994,14,4,28.6,11.7,54.6
+outcome F,mechanism x period,falling object,1985-1994,14,0,0.0,0.0,21.5
+outcome L,mechanism x period,falling object,1995-2004,87,33,37.9,28.5,48.4
+outcome D,mechanism x period,falling object,1995-2004,87,37,42.5,32.7,53.0
+outcome F,mechanism x period,falling object,1995-2004,87,17,19.5,12.6,29.1
+outcome L,mechanism x period,falling object,2005-2014,100,52,52.0,42.3,61.5
+outcome D,mechanism x period,falling object,2005-2014,100,30,30.0,21.9,39.6
+outcome F,mechanism x period,falling object,2005-2014,100,18,18.0,11.7,26.7
+outcome L,mechanism x period,falling object,2015-2026,118,73,61.9,52.9,70.1
+outcome D,mechanism x period,falling object,2015-2026,118,17,14.4,9.2,21.9
+outcome F,mechanism x period,falling object,2015-2026,118,28,23.7,17.0,32.2
+outcome L,mechanism x period,ladder,1985-1994,39,24,61.5,45.9,75.1
+outcome D,mechanism x period,ladder,1985-1994,39,7,17.9,9.0,32.7
+outcome F,mechanism x period,ladder,1985-1994,39,8,20.5,10.8,35.5
+outcome L,mechanism x period,ladder,1995-2004,185,118,63.8,56.6,70.4
+outcome D,mechanism x period,ladder,1995-2004,185,26,14.1,9.8,19.8
+outcome F,mechanism x period,ladder,1995-2004,185,41,22.2,16.8,28.7
+outcome L,mechanism x period,ladder,2005-2014,233,130,55.8,49.4,62.0
+outcome D,mechanism x period,ladder,2005-2014,233,37,15.9,11.7,21.1
+outcome F,mechanism x period,ladder,2005-2014,233,66,28.3,22.9,34.4
+outcome L,mechanism x period,ladder,2015-2026,227,127,55.9,49.4,62.3
+outcome D,mechanism x period,ladder,2015-2026,227,34,15.0,10.9,20.2
+outcome F,mechanism x period,ladder,2015-2026,227,66,29.1,23.6,35.3
+outcome L,mechanism x period,other or not described,1985-1994,166,64,38.6,31.5,46.1
+outcome D,mechanism x period,other or not described,1985-1994,166,60,36.1,29.2,43.7
+outcome F,mechanism x period,other or not described,1985-1994,166,42,25.3,19.3,32.4
+outcome L,mechanism x period,other or not described,1995-2004,634,181,28.5,25.2,32.2
+outcome D,mechanism x period,other or not described,1995-2004,634,316,49.8,46.0,53.7
+outcome F,mechanism x period,other or not described,1995-2004,634,137,21.6,18.6,25.0
+outcome L,mechanism x period,other or not described,2005-2014,572,173,30.2,26.6,34.1
+outcome D,mechanism x period,other or not described,2005-2014,572,235,41.1,37.1,45.2
+outcome F,mechanism x period,other or not described,2005-2014,572,164,28.7,25.1,32.5
+outcome L,mechanism x period,other or not described,2015-2026,528,191,36.2,32.2,40.4
+outcome D,mechanism x period,other or not described,2015-2026,528,163,30.9,27.1,34.9
+outcome F,mechanism x period,other or not described,2015-2026,528,174,33.0,29.1,37.1
+outcome L,mechanism x period,scaffold,1985-1994,30,23,76.7,59.1,88.2
+outcome D,mechanism x period,scaffold,1985-1994,30,6,20.0,9.5,37.3
+outcome F,mechanism x period,scaffold,1985-1994,30,1,3.3,0.6,16.7
+outcome L,mechanism x period,scaffold,1995-2004,108,62,57.4,48.0,66.3
+outcome D,mechanism x period,scaffold,1995-2004,108,17,15.7,10.1,23.8
+outcome F,mechanism x period,scaffold,1995-2004,108,29,26.9,19.4,35.9
+outcome L,mechanism x period,scaffold,2005-2014,80,55,68.8,57.9,77.8
+outcome D,mechanism x period,scaffold,2005-2014,80,7,8.8,4.3,17.0
+outcome F,mechanism x period,scaffold,2005-2014,80,18,22.5,14.7,32.8
+outcome L,mechanism x period,scaffold,2015-2026,119,86,72.3,63.6,79.5
+outcome D,mechanism x period,scaffold,2015-2026,119,10,8.4,4.6,14.8
+outcome F,mechanism x period,scaffold,2015-2026,119,23,19.3,13.2,27.3
+outcome L,mechanism x department,falling object,AD1,149,110,73.8,66.2,80.2
+outcome D,mechanism x department,falling object,AD1,149,16,10.7,6.7,16.7
+outcome F,mechanism x department,falling object,AD1,149,23,15.4,10.5,22.1
+outcome L,mechanism x department,falling object,AD2,100,38,38.0,29.1,47.8
+outcome D,mechanism x department,falling object,AD2,100,30,30.0,21.9,39.6
+outcome F,mechanism x department,falling object,AD2,100,32,32.0,23.7,41.7
+outcome L,mechanism x department,falling object,AD3,38,11,28.9,17.0,44.8
+outcome D,mechanism x department,falling object,AD3,38,19,50.0,34.8,65.2
+outcome F,mechanism x department,falling object,AD3,38,8,21.1,11.1,36.3
+outcome L,mechanism x department,falling object,AD4,61,27,44.3,32.5,56.7
+outcome D,mechanism x department,falling object,AD4,61,25,41.0,29.5,53.5
+outcome F,mechanism x department,falling object,AD4,61,9,14.8,8.0,25.7
+outcome L,mechanism x department,ladder,AD1,288,213,74.0,68.6,78.7
+outcome D,mechanism x department,ladder,AD1,288,23,8.0,5.4,11.7
+outcome F,mechanism x department,ladder,AD1,288,52,18.1,14.0,22.9
+outcome L,mechanism x department,ladder,AD2,266,119,44.7,38.9,50.7
+outcome D,mechanism x department,ladder,AD2,266,54,20.3,15.9,25.5
+outcome F,mechanism x department,ladder,AD2,266,93,35.0,29.5,40.9
+outcome L,mechanism x department,ladder,AD3,59,30,50.8,38.4,63.2
+outcome D,mechanism x department,ladder,AD3,59,12,20.3,12.0,32.3
+outcome F,mechanism x department,ladder,AD3,59,17,28.8,18.8,41.4
+outcome L,mechanism x department,ladder,AD4,115,63,54.8,45.7,63.6
+outcome D,mechanism x department,ladder,AD4,115,21,18.3,12.3,26.3
+outcome F,mechanism x department,ladder,AD4,115,31,27.0,19.7,35.7
+outcome L,mechanism x department,other or not described,AD1,649,299,46.1,42.3,49.9
+outcome D,mechanism x department,other or not described,AD1,649,175,27.0,23.7,30.5
+outcome F,mechanism x department,other or not described,AD1,649,175,27.0,23.7,30.5
+outcome L,mechanism x department,other or not described,AD2,738,152,20.6,17.8,23.7
+outcome D,mechanism x department,other or not described,AD2,738,370,50.1,46.5,53.7
+outcome F,mechanism x department,other or not described,AD2,738,216,29.3,26.1,32.7
+outcome L,mechanism x department,other or not described,AD3,203,58,28.6,22.8,35.1
+outcome D,mechanism x department,other or not described,AD3,203,103,50.7,43.9,57.5
+outcome F,mechanism x department,other or not described,AD3,203,42,20.7,15.7,26.8
+outcome L,mechanism x department,other or not described,AD4,413,157,38.0,33.5,42.8
+outcome D,mechanism x department,other or not described,AD4,413,151,36.6,32.1,41.3
+outcome F,mechanism x department,other or not described,AD4,413,105,25.4,21.5,29.8
+outcome L,mechanism x department,scaffold,AD1,159,130,81.8,75.0,87.0
+outcome D,mechanism x department,scaffold,AD1,159,10,6.3,3.5,11.2
+outcome F,mechanism x department,scaffold,AD1,159,19,11.9,7.8,17.9
+outcome L,mechanism x department,scaffold,AD2,103,58,56.3,46.7,65.5
+outcome D,mechanism x department,scaffold,AD2,103,10,9.7,5.4,17.0
+outcome F,mechanism x department,scaffold,AD2,103,35,34.0,25.6,43.6
+outcome L,mechanism x department,scaffold,AD3,31,13,41.9,26.4,59.2
+outcome D,mechanism x department,scaffold,AD3,31,12,38.7,23.7,56.2
+outcome F,mechanism x department,scaffold,AD3,31,6,19.4,9.2,36.3
+outcome L,mechanism x department,scaffold,AD4,66,41,62.1,50.1,72.9
+outcome D,mechanism x department,scaffold,AD4,66,7,10.6,5.2,20.3
+outcome F,mechanism x department,scaffold,AD4,66,18,27.3,18.0,39.0
+reversal,mechanism,falling object,all years,361,83,23.0,18.9,27.6
+reversal,mechanism,ladder,all years,781,197,25.2,22.3,28.4
+reversal,mechanism,other or not described,all years,2245,450,20.0,18.4,21.8
+reversal,mechanism,scaffold,all years,382,104,27.2,23.0,31.9

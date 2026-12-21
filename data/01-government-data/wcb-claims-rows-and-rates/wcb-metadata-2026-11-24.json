@@ -1,0 +1,336 @@
+{
+ "name": "Assembled Workers' Compensation Claims:  Beginning 2000",
+ "description": "The Workers\u2019 Compensation Board (WCB) administers and regulates workers\u2019 compensation benefits, disability benefits, volunteer firefighters\u2019 benefits, volunteer ambulance workers\u2019 benefits, and volunteer civil defense workers\u2019 benefits. The WCB processes and adjudicates claims for benefits; ensures employer compliance with the requirement to maintain appropriate insurance coverage; and regulates the various system stakeholders, including self-insured employers, medical providers, third party administrators, insurance carriers and legal representatives.  Claim assembly occurs when the WCB learns of a workplace injury and assigns the claim a WCB claim number. The WCB \u201cassembles\u201d a claim in which an injured worker has lost more than one week of work, has a serious injury that may result in a permanent disability, is disputed by the carrier or employer, or receives a claim form from the injured worker (Form C-3).  A reopened claim is one that has been reactivated to resolve new issues following a finding that no further action was necessary",
+ "attribution": "New York State Workers' Compensation Board",
+ "rowsUpdatedAt": 1790028512,
+ "viewLastModified": 1790025463,
+ "rowsUpdatedAt_iso": "2026-09-21T22:08:32Z",
+ "columns": [
+  {
+   "field": "accident_ind",
+   "name": "Accident",
+   "type": "text",
+   "description": "A Yes/No indication of an injury due to a workplace accident (not an occupational disease) as determined by the WCB."
+  },
+  {
+   "field": "accident_date",
+   "name": "Accident Date",
+   "type": "calendar_date",
+   "description": "Injury date of the claim."
+  },
+  {
+   "field": "age_at_injury",
+   "name": "Age at Injury",
+   "type": "number",
+   "description": "Age of injured worker when the injury occurred."
+  },
+  {
+   "field": "alternative_dispute_resolution",
+   "name": "Alternative Dispute Resolution",
+   "type": "text",
+   "description": "Claims subject to adjudication processes external to the Board. Y=Yes; N=No; U=Unknown"
+  },
+  {
+   "field": "ancr_date",
+   "name": "ANCR Date",
+   "type": "calendar_date",
+   "description": "The date when ANCR (Accident, Notice and Causal Relationship) was determined and the claim was established. Minimal conditions must be met before financial responsibility can be assigned to a claim for workers' compensation. Specifically, it must be established that a) a work-related accident covered by the Workers' Compensation Law has occurred; b) following the accident, the injured worker has notified her/his employer within the time limit required by the Workers' Compensation Law; and c) a causal relationship exists between the accident and the resulting injury or disability."
+  },
+  {
+   "field": "assembly_date",
+   "name": "Assembly Date",
+   "type": "calendar_date",
+   "description": "The date the claim was first assembled. The WCB \u201cassembles\u201d a claim in which an injured worker has lost more than one week of work, has a serious injury that may result in a permanent disability, is disputed by the carrier or employer, or receives a claim form from the injured worker (Form C\u20103)."
+  },
+  {
+   "field": "atty_rep_ind",
+   "name": "Attorney/Representative",
+   "type": "text",
+   "description": "Is the claim being represented by an Attorney/Representative? Y=Yes; N=No"
+  },
+  {
+   "field": "average_weekly_wage",
+   "name": "Average Weekly Wage (AWW)",
+   "type": "number",
+   "description": "The wage used to calculate workers\u2019 compensation benefits, disability benefits, or an employee\u2019s Paid Family Leave wage replacement benefits. For workers\u2019 compensation, the AWW is an employee\u2019s average weekly gross earnings, including overtime and other compensation, for the previous 52 weeks. For short-term disability and Paid Family leave, the average weekly wage is defined as the average of the employee\u2019s weekly wage for the last eight weeks worked. Blank means data was not provided."
+  },
+  {
+   "field": "birth_year",
+   "name": "Birth Year",
+   "type": "number",
+   "description": "The reported year of birth of the injured worker. Blank means data was not provided."
+  },
+  {
+   "field": "c2_date",
+   "name": "C-2 Date",
+   "type": "calendar_date",
+   "description": "Date of receipt of the Employer's Report of Work-Related Injury/Illness or equivalent (formerly Form C-2). Blank indicates no form received. For data sets published prior to the first quarter of 2022, the C-2 Date is the date of receipt of the \u201cEmployer\u2019s Report of Work-Related Injury/Illness\u201d for C-2. For data sets created in the first quarter of 2022 and forward, the C-2 Date is set to the earliest received date of equivalent injury/illness filings, including electronic data filed though the Board\u2019s eClaims process."
+  },
+  {
+   "field": "c3_date",
+   "name": "C-3 Date",
+   "type": "calendar_date",
+   "description": "Date Form C-3 was received. Blank indicates no form received. C-3 is the \u201cEmployee Claim\u201d form."
+  },
+  {
+   "field": "carrier_name",
+   "name": "Carrier Name",
+   "type": "text",
+   "description": "Name of primary insurance provider responsible for providing workers\u2019 compensation coverage to the injured worker\u2019s employer."
+  },
+  {
+   "field": "carrier_type",
+   "name": "Carrier Type",
+   "type": "text",
+   "description": "Type of primary insurance provider responsible for providing workers\u2019 compensation coverage to the injured worker\u2019s employer (Private Carrier, State Insurance Fund, Self-insured, or Special Fund). (See FAQ for clarifications on carrier type)  \u2022\t1A. PRIVATE;  \u2022\t2A. SIF (NYS Insurance Fund);  \u2022\t2B. ATF (Aggregate Trust Fund);  \u2022\t3A. SELF PUBLIC;  \u2022\t4A. SELF PRIVATE;  \u2022\t5A. SPECIAL FUND - CONS. COMM. (SECT. 25-A);  \u2022\t5B. SPECIAL FUND - CONS. COMM. (SECT. 15-8));  \u2022\t5C. SPECIAL FUND - POI CARRIER WCB MENANDS;  \u2022\t5D. SPECIAL FUND \u2013 UNKNOWN;  \u2022\tUNKNOWN \u2013 Carrier Unknown/Undetermined"
+  },
+  {
+   "field": "claim_identifier",
+   "name": "Claim Identifier",
+   "type": "number",
+   "description": "Unique identifier for each claim, assigned by WCB."
+  },
+  {
+   "field": "claim_injury_type",
+   "name": "Claim Injury Type",
+   "type": "text",
+   "description": "Describes the claim injury in terms of the benefits awarded by Board and the leading numbers represent a rationale from least to most severe: \u2022 1. CANCELLED \u2013 Claim is cancelled if assembled in error or determined to be a duplicate;  \u2022 2. NON-COMP \u2013 No indemnity benefits awarded for the claim;  \u2022 3. MED ONLY \u2013 Medical benefits only;  \u2022 4. TEMPORARY \u2013 Claim is awarded temporary total or partial benefits for lost time;  \u2022 5. PPD SCH LOSS \u2013 Claim is awarded a Permanent Partial Scheduled Loss of Use Disability benefit involving a scheduled part(s) of body;  \u2022 6. PPD NSL \u2013 Claim is awarded a Permanent Partial Non-Scheduled Loss Disability benefit for body part(s) such as neck or back;  \u2022 7. PTD \u2013 Claim is awarded benefits for a Permanent Total Disability;  \u2022 8. DEATH \u2013 Claim for death benefits filed under WCL \u00a716 as a result of the death of a worker."
+  },
+  {
+   "field": "claim_type",
+   "name": "Claim Type",
+   "type": "text",
+   "description": "This field indicates the Claim type: \u2022 Non-WC;  \u2022 PFL Discrimination;  \u2022 PFL No Insurance;  \u2022 Vol Ambulance Worker WC Claim;  \u2022 Vol Fireman WC Claim;  \u2022 Workers Compensation Claim."
+  },
+  {
+   "field": "closed_count",
+   "name": "Closed Count",
+   "type": "number",
+   "description": "The number of times a claim was closed in its lifespan with a decision of, \"No Further Action\"."
+  },
+  {
+   "field": "controverted_date",
+   "name": "Controverted Date",
+   "type": "calendar_date",
+   "description": "The controverted claim resolution process begins with the arrival of both a notice of controversy (C-7/FROI-04/SROI-04) and a \u201cqualifying\u201d medical report. At that time, the claim is scheduled for a Pre-Hearing Conference (PHC). For data sets published prior to the first quarter of 2022, the Controverted Date field was set to the PHC date captured by the Board\u2019s Claims Information System. For data sets created in the first quarter of 2022 and forward, the Controverted Date may also be set to the later of the two received dates of the notice of controversy (C-7/FROI-04/SROI-04) or the \u201cqualifying\u201d medical report."
+  },
+  {
+   "field": "injured_in_county_name",
+   "name": "County of Injury",
+   "type": "text",
+   "description": "Name of the New York County where the injury occurred."
+  },
+  {
+   "field": "covid_19_indicator",
+   "name": "COVID-19 Indicator",
+   "type": "text",
+   "description": "Indication that the claim may be associated with COVID-19. The indicator value is \u201cY\u201d if the WCIO Nature of Injury Code is 83 or for dates of injury December 1, 2019 or later, the injury text description includes terms like \u201ccovid\u201d, \u201c19\u201d, \u201ccorona\u201d or \u201cvirus\u201d. The indicator value is \u201cN\u201d if the claim does not appear to be associated with COVID-19. Y \u2013 Yes; N \u2013 No."
+  },
+  {
+   "field": "current_claim_status",
+   "name": "Current Claim Status",
+   "type": "text",
+   "description": "Present status of the claim: (see FAQ for clarifications on claim status types); \u2022 Administratively Closed; \u2022 Argument Set; \u2022 Board Restoral \u2022 Case Cancelled; \u2022 Hearing Set ;\u2022 Hearing Unse;t \u2022 Motion Set; \u2022 Newly Assembled; \u2022 No Further Action; \u2022 Re-Opened Administratively; \u2022 Referee - Reserved Decision; \u2022 Returned to Examining."
+  },
+  {
+   "field": "district_name",
+   "name": "District Name",
+   "type": "text",
+   "description": "Name of the WCB district office that oversees claims for that region or area of the state:  \u2022 Albany: Albany District Office (also includes Plattsburgh and New Windsor);  \u2022 Binghamton: Binghamton District Office;  \u2022 Buffalo: Buffalo District Office (also includes Jamestown and Allegany);  \u2022 Long Island: Long Island District Office;  \u2022 NYC: includes Brooklyn District Office, Manhattan District Office, and Queens District Office (also includes Garden City, Staten Island, White Plains, and New City);  \u2022 Rochester: Rochester District Office;  \u2022 Syracuse: Syracuse District Office (also includes Watertown and Utica);  \u2022 Virtual Only: The Virtual Only District (\"VOD\") is a \"district\" without a physical location. All hearings for cases in the VOD are held remotely through the Board's virtual hearings system."
+  },
+  {
+   "field": "first_appeal_date",
+   "name": "First Appeal Date",
+   "type": "calendar_date",
+   "description": "Date the claim was first appealed. A blank date means the claim has not yet been appealed."
+  },
+  {
+   "field": "first_hearing_date",
+   "name": "First Hearing Date",
+   "type": "calendar_date",
+   "description": "Date the first hearing was held on a claim at a WCB hearing location. A blank date means the claim has not yet had a hearing held."
+  },
+  {
+   "field": "gender",
+   "name": "Gender",
+   "type": "text",
+   "description": "The reported gender of the injured worker: F \u2013 Female; M \u2013 Male; X \u2013 Nonbinary; U \u2013 Unknown (gender not specified)"
+  },
+  {
+   "field": "hearing_count",
+   "name": "Hearing Count",
+   "type": "number",
+   "description": "Number of WCB hearings held on the claim."
+  },
+  {
+   "field": "highest_process",
+   "name": "Highest Process",
+   "type": "text",
+   "description": " The highest claim resolution process. (See FAQ for clarifications on resolution process types)  1. NO RESOLUTIONS;  2. ADMINISTRATIVE DETERMINATION;   3B. CONCILIATION \u2013 MEETING;  4A. HEARING \u2013 JUDGE;  4B. HEARING \u2013 APPEAL;   4C. HEARING \u2013 SETTLEMENT."
+  },
+  {
+   "field": "ime4_count",
+   "name": "IME-4 Count",
+   "type": "number",
+   "description": "Number of IME-4 forms received per claim. The IME-4 form is the \u201cIndependent Examiner's Report of Independent Medical Examination\u201d form."
+  },
+  {
+   "field": "industry_code",
+   "name": "Industry Code",
+   "type": "text",
+   "description": "First two digits of NAICS industry code reported after the Board\u2019s implementation of the IAIABC\u2019s Electronic Data Interchange (EDI) Claims standard. The North American Industry Classification System (NAICS) is the standard used by Federal statistical agencies in classifying business establishments for the purpose of collecting, analyzing, and publishing statistical data related to the U.S. business economy. More details of NAICS code and descriptions are available at: https://www.naics.com/search-naics-codes-by-industry/. Blank means it was not reported."
+  },
+  {
+   "field": "industry_desc",
+   "name": "Industry Code Description",
+   "type": "text",
+   "description": "2-digit NAICS industry code description used to classify businesses according to their economic activity. The North American Industry Classification System (NAICS) is the standard used by Federal statistical agencies in classifying business establishments for the purpose of collecting, analyzing, and publishing statistical data related to the U.S. business economy. More details of NAICS code and descriptions are available at: https://www.naics.com/search-naics-codes-by-industry/. Blank means it was not reported."
+  },
+  {
+   "field": "interval_assembled_to_ancr",
+   "name": "Interval Assembled to ANCR",
+   "type": "number",
+   "description": "The number of days from the WCB Claim Assembly date to the establishment of the claim. A claim is established when Accident Notice Causal Relationship (ANCR) or Occupational Disease Notice Causal Relationship (ODNCR) is found in the claim."
+  },
+  {
+   "field": "medical_fee_region",
+   "name": "Medical Fee Region",
+   "type": "text",
+   "description": "This is the approximate region where the injured worker would receive medical service based on a ZIP code mapping to NYS counties. A more accurate mapping is available for a fee in the New York State Workers\u2019 Compensation Board\u2019s Medical Fee Schedule.  I\tRegion 1: Rural areas outside of Buffalo, Albany, Syracuse, Rochester, Utica & Binghamton;   II\tRegion 2: Buffalo, Albany, Syracuse, Rochester, Utica & Binghamton;  III\tRegion 3: Westchester, Rockland & most of Suffolk, Orange, & Putnam;  IV\tRegion 4: New York City, Nassau, and Western Suffolk;  UK=Unknown."
+  },
+  {
+   "field": "occupational_disease_ind",
+   "name": "Occupational Disease",
+   "type": "text",
+   "description": "A Yes/No indication of the onset of disability, attributable to the occupation of the worker (not from a specific workplace accident), as determined by the WCB."
+  },
+  {
+   "field": "oiics_event_exposure_code",
+   "name": "OIICS Event Exposure Code",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS event exposure codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_event_exposure_desc",
+   "name": "OIICS Event Exposure Description",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS event exposure codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_injury_source_code",
+   "name": "OIICS Injury Source Code",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS injury source codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_injury_source_desc",
+   "name": "OIICS Injury Source Description",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS injury source codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_nature_injury_code",
+   "name": "OIICS Nature of Injury Code",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS nature of injury codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_nature_injury_desc",
+   "name": "OIICS Nature of Injury Description",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS nature of injury codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_pob_code",
+   "name": "OIICS Part Of Body Code",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS part of body codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_pob_desc",
+   "name": "OIICS Part Of Body Description",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS part of body codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_secondary_source_code",
+   "name": "OIICS Secondary Source Code",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS secondary source codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "oiics_secondary_source_desc",
+   "name": "OIICS Secondary Source Description",
+   "type": "text",
+   "description": "OIICS is the Occupational Injury and Illness Classification System. The OIICS secondary source codes & descriptions are available at https://www.bls.gov/iif/definitions/oiics-manual-2007.pdf. Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "ppd_non_scheduled_loss_date",
+   "name": "PPD Non-Scheduled Loss Date",
+   "type": "calendar_date",
+   "description": "Date the claim was classified with a PPD Non-Scheduled Loss injury. Permanent Partial Disability applies when part of the employee's wage-earning capacity has been permanently lost. There are two types of permanent partial disability benefits, depending on the body part affected and the nature of the permanent disability: schedule loss of use (SLU) and non-schedule. Non-schedule Permanent Partial Disability applies where the injury is to a body part or of a type other than one of those listed on the \u201cschedule\u201d that defines SLU injuries. The severity of the disability is measured when the employee has reached maximum medical improvement (MMI). MMI is presumed to occur no more than two years after the date of injury."
+  },
+  {
+   "field": "ppd_scheduled_loss_date",
+   "name": "PPD Scheduled Loss Date",
+   "type": "calendar_date",
+   "description": "Date the claim was determined to be of a PPD scheduled loss nature. Permanent Partial Disability applies when part of the employee's wage-earning capacity has been permanently lost. There are two types of permanent partial disability benefits, depending on the body part affected and the nature of the permanent disability: schedule loss of use (SLU) and non-schedule. Schedule Loss of Use Permanent Partial Disability applies when an employee has permanently lost use of an upper extremity (shoulder, arm, hand, wrist, finger), lower extremity (hip, leg, knee, ankle, foot, toe), or eyesight or hearing. Compensation is limited to a certain number of weeks based on the body part and severity of the disability, according to a schedule set by law. Temporary benefits that have been paid are deducted from the total SLU award."
+  },
+  {
+   "field": "ptd_date",
+   "name": "PTD Date",
+   "type": "text",
+   "description": "Date the claim was determined to be of a Permanent Total disability nature. Permanent Total Disability (PTD) applies when the employee's wage-earning capacity is permanently and totally lost. There is no limit on the number of weeks payable. In certain instances, an employee may continue to engage in business or employment, if his/her wages, combined with the weekly benefit, do not exceed the maximums set by law."
+  },
+  {
+   "field": "section_32_date",
+   "name": "Section 32 Date",
+   "type": "calendar_date",
+   "description": "The date when a Section 32 Waiver Agreement was duly filed in a claim."
+  },
+  {
+   "field": "wcio_cause_of_injury_code",
+   "name": "WCIO Cause of Injury Code",
+   "type": "text",
+   "description": "WCIO is the Workers Compensation Insurance Organizations. The WCIO cause of injury codes & descriptions are available at https://www.wcio.org/sites/default/files/2024-10/Cause_Of_Injury.pdf Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "wcio_cause_of_injury_desc",
+   "name": "WCIO Cause of Injury Description",
+   "type": "text",
+   "description": "WCIO is the Workers Compensation Insurance Organizations. The WCIO cause of injury codes & descriptions are available at https://www.wcio.org/sites/default/files/2024-10/Cause_Of_Injury.pdf Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "wcio_nature_of_injury_code",
+   "name": "WCIO Nature of Injury Code",
+   "type": "text",
+   "description": "WCIO is the Workers Compensation Insurance Organizations. The WCIO nature of injury codes & descriptions are available at https://www.wcio.org/sites/default/files/2024-10/Nature_Of_Injury.pdf Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "wcio_nature_of_injury_desc",
+   "name": "WCIO Nature of Injury Description",
+   "type": "text",
+   "description": "WCIO is the Workers Compensation Insurance Organizations. The WCIO nature of injury codes & descriptions are available at https://www.wcio.org/sites/default/files/2024-10/Nature_Of_Injury.pdf Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "wcio_pob_code",
+   "name": "WCIO Part Of Body Code",
+   "type": "text",
+   "description": "WCIO is the Workers Compensation Insurance Organizations. The WCIO part of body codes & descriptions are available at https://www.wcio.org/sites/default/files/2024-10/Part_of_Body.pdf Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "wcio_pob_desc",
+   "name": "WCIO Part Of Body Description",
+   "type": "text",
+   "description": "WCIO is the Workers Compensation Insurance Organizations. The WCIO part of body codes & descriptions are available at https://www.wcio.org/sites/default/files/2024-10/Part_of_Body.pdf Blank means it does not apply to this claim. See FAQ for more information."
+  },
+  {
+   "field": "zip_code",
+   "name": "Zip Code",
+   "type": "text",
+   "description": "The reported ZIP code of the injured worker\u2019s home address."
+  }
+ ],
+ "retrieved": "2026-11-24T04:16:36.778101Z",
+ "source": "https://data.ny.gov/api/views/jshw-gkgu.json"
+}

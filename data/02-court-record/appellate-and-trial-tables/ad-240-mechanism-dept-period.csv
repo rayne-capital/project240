@@ -1,0 +1,639 @@
+court,period,mechanism,action,outcome240,n
+AD1,1985-1994,falling object,affirmed,U,1
+AD1,1985-1994,falling object,modified,U,1
+AD1,1985-1994,falling object,reversed,L,1
+AD1,1985-1994,ladder,affirmed,F,2
+AD1,1985-1994,ladder,affirmed,L,2
+AD1,1985-1994,ladder,modified,F,1
+AD1,1985-1994,ladder,modified,L,2
+AD1,1985-1994,ladder,reversed,L,2
+AD1,1985-1994,ladder,reversed,U,1
+AD1,1985-1994,other or not described,affirmed,D,4
+AD1,1985-1994,other or not described,affirmed,F,2
+AD1,1985-1994,other or not described,affirmed,L,2
+AD1,1985-1994,other or not described,affirmed,U,1
+AD1,1985-1994,other or not described,modified,D,1
+AD1,1985-1994,other or not described,modified,F,2
+AD1,1985-1994,other or not described,modified,L,1
+AD1,1985-1994,other or not described,reversed,F,2
+AD1,1985-1994,other or not described,reversed,L,4
+AD1,1985-1994,other or not described,reversed,U,1
+AD1,1985-1994,scaffold,affirmed,F,1
+AD1,1985-1994,scaffold,affirmed,L,1
+AD1,1985-1994,scaffold,modified,L,3
+AD1,1985-1994,scaffold,modified,U,1
+AD1,1995-2004,falling object,affirmed,F,3
+AD1,1995-2004,falling object,affirmed,L,5
+AD1,1995-2004,falling object,modified,D,3
+AD1,1995-2004,falling object,modified,F,2
+AD1,1995-2004,falling object,modified,L,3
+AD1,1995-2004,falling object,reversed,D,2
+AD1,1995-2004,ladder,affirmed,D,2
+AD1,1995-2004,ladder,affirmed,F,7
+AD1,1995-2004,ladder,affirmed,L,27
+AD1,1995-2004,ladder,affirmed,U,1
+AD1,1995-2004,ladder,modified,D,1
+AD1,1995-2004,ladder,modified,F,1
+AD1,1995-2004,ladder,modified,L,8
+AD1,1995-2004,ladder,modified,U,1
+AD1,1995-2004,ladder,reversed,D,2
+AD1,1995-2004,ladder,reversed,F,2
+AD1,1995-2004,ladder,reversed,L,17
+AD1,1995-2004,other or not described,affirmed,D,35
+AD1,1995-2004,other or not described,affirmed,F,23
+AD1,1995-2004,other or not described,affirmed,L,27
+AD1,1995-2004,other or not described,affirmed,U,5
+AD1,1995-2004,other or not described,modified,D,18
+AD1,1995-2004,other or not described,modified,F,8
+AD1,1995-2004,other or not described,modified,L,11
+AD1,1995-2004,other or not described,modified,U,6
+AD1,1995-2004,other or not described,reversed,D,14
+AD1,1995-2004,other or not described,reversed,F,3
+AD1,1995-2004,other or not described,reversed,L,13
+AD1,1995-2004,other or not described,reversed,U,2
+AD1,1995-2004,scaffold,affirmed,D,2
+AD1,1995-2004,scaffold,affirmed,F,2
+AD1,1995-2004,scaffold,affirmed,L,12
+AD1,1995-2004,scaffold,modified,F,3
+AD1,1995-2004,scaffold,modified,L,6
+AD1,1995-2004,scaffold,modified,U,1
+AD1,1995-2004,scaffold,reversed,D,2
+AD1,1995-2004,scaffold,reversed,L,11
+AD1,2005-2014,falling object,affirmed,D,3
+AD1,2005-2014,falling object,affirmed,L,10
+AD1,2005-2014,falling object,modified,D,3
+AD1,2005-2014,falling object,modified,F,3
+AD1,2005-2014,falling object,modified,L,9
+AD1,2005-2014,falling object,other,L,1
+AD1,2005-2014,falling object,reversed,L,6
+AD1,2005-2014,falling object,reversed,U,1
+AD1,2005-2014,ladder,affirmed,D,4
+AD1,2005-2014,ladder,affirmed,F,6
+AD1,2005-2014,ladder,affirmed,L,21
+AD1,2005-2014,ladder,modified,D,3
+AD1,2005-2014,ladder,modified,F,8
+AD1,2005-2014,ladder,modified,L,17
+AD1,2005-2014,ladder,modified,U,3
+AD1,2005-2014,ladder,reversed,D,1
+AD1,2005-2014,ladder,reversed,F,1
+AD1,2005-2014,ladder,reversed,L,6
+AD1,2005-2014,other or not described,affirmed,D,22
+AD1,2005-2014,other or not described,affirmed,F,18
+AD1,2005-2014,other or not described,affirmed,L,19
+AD1,2005-2014,other or not described,affirmed,U,5
+AD1,2005-2014,other or not described,modified,D,18
+AD1,2005-2014,other or not described,modified,F,23
+AD1,2005-2014,other or not described,modified,L,35
+AD1,2005-2014,other or not described,modified,U,7
+AD1,2005-2014,other or not described,other,F,1
+AD1,2005-2014,other or not described,other,L,1
+AD1,2005-2014,other or not described,reversed,D,9
+AD1,2005-2014,other or not described,reversed,F,7
+AD1,2005-2014,other or not described,reversed,L,13
+AD1,2005-2014,other or not described,reversed,U,4
+AD1,2005-2014,scaffold,affirmed,D,1
+AD1,2005-2014,scaffold,affirmed,F,5
+AD1,2005-2014,scaffold,affirmed,L,11
+AD1,2005-2014,scaffold,modified,F,1
+AD1,2005-2014,scaffold,modified,L,7
+AD1,2005-2014,scaffold,modified,U,2
+AD1,2005-2014,scaffold,reversed,L,6
+AD1,2005-2014,scaffold,reversed,U,1
+AD1,2015-2026,falling object,affirmed,D,3
+AD1,2015-2026,falling object,affirmed,F,4
+AD1,2015-2026,falling object,affirmed,L,21
+AD1,2015-2026,falling object,modified,F,6
+AD1,2015-2026,falling object,modified,L,24
+AD1,2015-2026,falling object,modified,U,1
+AD1,2015-2026,falling object,reversed,D,1
+AD1,2015-2026,falling object,reversed,F,1
+AD1,2015-2026,falling object,reversed,L,15
+AD1,2015-2026,ladder,affirmed,D,3
+AD1,2015-2026,ladder,affirmed,F,9
+AD1,2015-2026,ladder,affirmed,L,37
+AD1,2015-2026,ladder,affirmed,U,2
+AD1,2015-2026,ladder,modified,D,5
+AD1,2015-2026,ladder,modified,F,9
+AD1,2015-2026,ladder,modified,L,26
+AD1,2015-2026,ladder,modified,U,4
+AD1,2015-2026,ladder,reversed,F,3
+AD1,2015-2026,ladder,reversed,L,23
+AD1,2015-2026,ladder,reversed,U,1
+AD1,2015-2026,other or not described,affirmed,D,22
+AD1,2015-2026,other or not described,affirmed,F,45
+AD1,2015-2026,other or not described,affirmed,L,62
+AD1,2015-2026,other or not described,affirmed,U,5
+AD1,2015-2026,other or not described,modified,D,20
+AD1,2015-2026,other or not described,modified,F,29
+AD1,2015-2026,other or not described,modified,L,50
+AD1,2015-2026,other or not described,modified,U,12
+AD1,2015-2026,other or not described,reversed,D,4
+AD1,2015-2026,other or not described,reversed,F,5
+AD1,2015-2026,other or not described,reversed,L,25
+AD1,2015-2026,other or not described,reversed,U,4
+AD1,2015-2026,scaffold,affirmed,D,3
+AD1,2015-2026,scaffold,affirmed,F,3
+AD1,2015-2026,scaffold,affirmed,L,32
+AD1,2015-2026,scaffold,modified,F,3
+AD1,2015-2026,scaffold,modified,L,18
+AD1,2015-2026,scaffold,reversed,D,2
+AD1,2015-2026,scaffold,reversed,F,1
+AD1,2015-2026,scaffold,reversed,L,13
+AD1,2015-2026,scaffold,reversed,U,1
+AD1,unknown,falling object,affirmed,D,1
+AD1,unknown,falling object,affirmed,F,3
+AD1,unknown,falling object,affirmed,L,4
+AD1,unknown,falling object,modified,F,1
+AD1,unknown,falling object,modified,L,5
+AD1,unknown,falling object,reversed,L,6
+AD1,unknown,ladder,affirmed,F,2
+AD1,unknown,ladder,affirmed,L,13
+AD1,unknown,ladder,modified,F,1
+AD1,unknown,ladder,modified,L,7
+AD1,unknown,ladder,reversed,D,2
+AD1,unknown,ladder,reversed,L,5
+AD1,unknown,other or not described,affirmed,D,5
+AD1,unknown,other or not described,affirmed,F,3
+AD1,unknown,other or not described,affirmed,L,18
+AD1,unknown,other or not described,modified,F,4
+AD1,unknown,other or not described,modified,L,18
+AD1,unknown,other or not described,modified,U,5
+AD1,unknown,other or not described,reversed,D,3
+AD1,unknown,other or not described,reversed,U,1
+AD1,unknown,scaffold,affirmed,L,4
+AD1,unknown,scaffold,modified,L,3
+AD1,unknown,scaffold,reversed,L,3
+AD2,1985-1994,falling object,reversed,L,1
+AD2,1985-1994,ladder,affirmed,D,2
+AD2,1985-1994,ladder,affirmed,F,1
+AD2,1985-1994,ladder,affirmed,L,2
+AD2,1985-1994,ladder,modified,U,1
+AD2,1985-1994,ladder,reversed,F,2
+AD2,1985-1994,ladder,reversed,L,2
+AD2,1985-1994,other or not described,affirmed,D,8
+AD2,1985-1994,other or not described,affirmed,F,8
+AD2,1985-1994,other or not described,affirmed,L,2
+AD2,1985-1994,other or not described,affirmed,U,1
+AD2,1985-1994,other or not described,modified,D,5
+AD2,1985-1994,other or not described,modified,F,1
+AD2,1985-1994,other or not described,modified,L,2
+AD2,1985-1994,other or not described,modified,U,2
+AD2,1985-1994,other or not described,reversed,D,4
+AD2,1985-1994,other or not described,reversed,F,2
+AD2,1985-1994,other or not described,reversed,L,6
+AD2,1985-1994,scaffold,affirmed,L,3
+AD2,1985-1994,scaffold,affirmed,U,2
+AD2,1985-1994,scaffold,modified,D,1
+AD2,1985-1994,scaffold,reversed,L,2
+AD2,1995-2004,falling object,affirmed,D,2
+AD2,1995-2004,falling object,affirmed,L,3
+AD2,1995-2004,falling object,affirmed,U,2
+AD2,1995-2004,falling object,modified,D,4
+AD2,1995-2004,falling object,modified,F,3
+AD2,1995-2004,falling object,modified,L,1
+AD2,1995-2004,falling object,modified,U,2
+AD2,1995-2004,falling object,reversed,F,1
+AD2,1995-2004,falling object,reversed,L,4
+AD2,1995-2004,ladder,affirmed,D,5
+AD2,1995-2004,ladder,affirmed,F,8
+AD2,1995-2004,ladder,affirmed,L,11
+AD2,1995-2004,ladder,affirmed,U,1
+AD2,1995-2004,ladder,modified,D,3
+AD2,1995-2004,ladder,modified,F,11
+AD2,1995-2004,ladder,modified,L,6
+AD2,1995-2004,ladder,modified,U,1
+AD2,1995-2004,ladder,reversed,D,2
+AD2,1995-2004,ladder,reversed,F,2
+AD2,1995-2004,ladder,reversed,L,9
+AD2,1995-2004,ladder,reversed,U,4
+AD2,1995-2004,other or not described,affirmed,D,68
+AD2,1995-2004,other or not described,affirmed,F,27
+AD2,1995-2004,other or not described,affirmed,L,27
+AD2,1995-2004,other or not described,affirmed,U,6
+AD2,1995-2004,other or not described,modified,D,26
+AD2,1995-2004,other or not described,modified,F,22
+AD2,1995-2004,other or not described,modified,L,15
+AD2,1995-2004,other or not described,modified,U,8
+AD2,1995-2004,other or not described,reversed,D,29
+AD2,1995-2004,other or not described,reversed,F,7
+AD2,1995-2004,other or not described,reversed,L,15
+AD2,1995-2004,other or not described,reversed,U,5
+AD2,1995-2004,scaffold,affirmed,D,1
+AD2,1995-2004,scaffold,affirmed,F,9
+AD2,1995-2004,scaffold,affirmed,L,4
+AD2,1995-2004,scaffold,affirmed,U,2
+AD2,1995-2004,scaffold,modified,D,3
+AD2,1995-2004,scaffold,modified,F,4
+AD2,1995-2004,scaffold,reversed,D,1
+AD2,1995-2004,scaffold,reversed,F,4
+AD2,1995-2004,scaffold,reversed,L,5
+AD2,1995-2004,scaffold,reversed,U,1
+AD2,2005-2014,falling object,affirmed,D,5
+AD2,2005-2014,falling object,affirmed,F,4
+AD2,2005-2014,falling object,affirmed,L,9
+AD2,2005-2014,falling object,modified,D,7
+AD2,2005-2014,falling object,modified,F,6
+AD2,2005-2014,falling object,modified,L,3
+AD2,2005-2014,falling object,modified,U,1
+AD2,2005-2014,falling object,reversed,D,1
+AD2,2005-2014,falling object,reversed,F,1
+AD2,2005-2014,falling object,reversed,L,5
+AD2,2005-2014,falling object,reversed,U,1
+AD2,2005-2014,ladder,affirmed,D,12
+AD2,2005-2014,ladder,affirmed,F,19
+AD2,2005-2014,ladder,affirmed,L,25
+AD2,2005-2014,ladder,affirmed,U,2
+AD2,2005-2014,ladder,modified,D,4
+AD2,2005-2014,ladder,modified,F,13
+AD2,2005-2014,ladder,modified,L,11
+AD2,2005-2014,ladder,modified,U,2
+AD2,2005-2014,ladder,reversed,D,5
+AD2,2005-2014,ladder,reversed,F,3
+AD2,2005-2014,ladder,reversed,L,21
+AD2,2005-2014,other or not described,affirmed,D,68
+AD2,2005-2014,other or not described,affirmed,F,25
+AD2,2005-2014,other or not described,affirmed,L,28
+AD2,2005-2014,other or not described,affirmed,U,8
+AD2,2005-2014,other or not described,modified,D,30
+AD2,2005-2014,other or not described,modified,F,34
+AD2,2005-2014,other or not described,modified,L,9
+AD2,2005-2014,other or not described,modified,U,6
+AD2,2005-2014,other or not described,reversed,D,30
+AD2,2005-2014,other or not described,reversed,F,15
+AD2,2005-2014,other or not described,reversed,L,9
+AD2,2005-2014,other or not described,reversed,U,4
+AD2,2005-2014,scaffold,affirmed,D,2
+AD2,2005-2014,scaffold,affirmed,F,1
+AD2,2005-2014,scaffold,affirmed,L,6
+AD2,2005-2014,scaffold,affirmed,U,1
+AD2,2005-2014,scaffold,modified,F,4
+AD2,2005-2014,scaffold,modified,L,8
+AD2,2005-2014,scaffold,modified,U,1
+AD2,2005-2014,scaffold,reversed,F,2
+AD2,2005-2014,scaffold,reversed,L,7
+AD2,2005-2014,scaffold,reversed,U,1
+AD2,2015-2026,falling object,affirmed,D,6
+AD2,2015-2026,falling object,affirmed,F,7
+AD2,2015-2026,falling object,affirmed,L,3
+AD2,2015-2026,falling object,modified,D,4
+AD2,2015-2026,falling object,modified,F,3
+AD2,2015-2026,falling object,modified,L,5
+AD2,2015-2026,falling object,reversed,F,3
+AD2,2015-2026,falling object,reversed,L,3
+AD2,2015-2026,ladder,affirmed,D,12
+AD2,2015-2026,ladder,affirmed,F,13
+AD2,2015-2026,ladder,affirmed,L,18
+AD2,2015-2026,ladder,affirmed,U,8
+AD2,2015-2026,ladder,modified,D,7
+AD2,2015-2026,ladder,modified,F,14
+AD2,2015-2026,ladder,modified,L,6
+AD2,2015-2026,ladder,modified,U,1
+AD2,2015-2026,ladder,reversed,D,1
+AD2,2015-2026,ladder,reversed,F,5
+AD2,2015-2026,ladder,reversed,L,7
+AD2,2015-2026,other or not described,affirmed,D,59
+AD2,2015-2026,other or not described,affirmed,F,27
+AD2,2015-2026,other or not described,affirmed,L,7
+AD2,2015-2026,other or not described,affirmed,U,10
+AD2,2015-2026,other or not described,modified,D,17
+AD2,2015-2026,other or not described,modified,F,28
+AD2,2015-2026,other or not described,modified,L,13
+AD2,2015-2026,other or not described,modified,U,8
+AD2,2015-2026,other or not described,reversed,D,12
+AD2,2015-2026,other or not described,reversed,F,12
+AD2,2015-2026,other or not described,reversed,L,10
+AD2,2015-2026,other or not described,reversed,U,4
+AD2,2015-2026,scaffold,affirmed,D,1
+AD2,2015-2026,scaffold,affirmed,F,3
+AD2,2015-2026,scaffold,affirmed,L,6
+AD2,2015-2026,scaffold,affirmed,U,1
+AD2,2015-2026,scaffold,modified,D,1
+AD2,2015-2026,scaffold,modified,F,5
+AD2,2015-2026,scaffold,modified,L,7
+AD2,2015-2026,scaffold,modified,U,1
+AD2,2015-2026,scaffold,reversed,F,2
+AD2,2015-2026,scaffold,reversed,L,7
+AD2,unknown,falling object,affirmed,D,1
+AD2,unknown,falling object,affirmed,F,2
+AD2,unknown,falling object,affirmed,L,1
+AD2,unknown,falling object,modified,F,1
+AD2,unknown,falling object,reversed,F,1
+AD2,unknown,ladder,affirmed,D,1
+AD2,unknown,ladder,affirmed,U,1
+AD2,unknown,ladder,modified,F,2
+AD2,unknown,ladder,reversed,L,1
+AD2,unknown,ladder,reversed,U,1
+AD2,unknown,other or not described,affirmed,D,8
+AD2,unknown,other or not described,affirmed,F,6
+AD2,unknown,other or not described,affirmed,L,4
+AD2,unknown,other or not described,affirmed,U,2
+AD2,unknown,other or not described,modified,D,5
+AD2,unknown,other or not described,modified,L,3
+AD2,unknown,other or not described,modified,U,1
+AD2,unknown,other or not described,reversed,D,1
+AD2,unknown,other or not described,reversed,F,2
+AD2,unknown,other or not described,reversed,L,2
+AD2,unknown,scaffold,affirmed,F,1
+AD2,unknown,scaffold,modified,L,1
+AD2,unknown,scaffold,reversed,L,2
+AD3,1985-1994,falling object,affirmed,L,2
+AD3,1985-1994,falling object,reversed,D,1
+AD3,1985-1994,falling object,reversed,L,1
+AD3,1985-1994,ladder,affirmed,D,1
+AD3,1985-1994,ladder,affirmed,F,1
+AD3,1985-1994,ladder,affirmed,L,2
+AD3,1985-1994,ladder,affirmed,U,1
+AD3,1985-1994,ladder,reversed,D,2
+AD3,1985-1994,ladder,reversed,L,4
+AD3,1985-1994,ladder,reversed,U,2
+AD3,1985-1994,other or not described,affirmed,D,8
+AD3,1985-1994,other or not described,affirmed,F,8
+AD3,1985-1994,other or not described,affirmed,L,6
+AD3,1985-1994,other or not described,affirmed,U,2
+AD3,1985-1994,other or not described,modified,D,1
+AD3,1985-1994,other or not described,modified,F,1
+AD3,1985-1994,other or not described,modified,L,2
+AD3,1985-1994,other or not described,modified,U,2
+AD3,1985-1994,other or not described,reversed,D,8
+AD3,1985-1994,other or not described,reversed,F,3
+AD3,1985-1994,other or not described,reversed,L,5
+AD3,1985-1994,other or not described,reversed,U,2
+AD3,1985-1994,scaffold,affirmed,D,1
+AD3,1985-1994,scaffold,affirmed,L,4
+AD3,1985-1994,scaffold,reversed,D,3
+AD3,1985-1994,scaffold,reversed,U,2
+AD3,1995-2004,falling object,affirmed,D,8
+AD3,1995-2004,falling object,affirmed,F,1
+AD3,1995-2004,falling object,affirmed,L,4
+AD3,1995-2004,falling object,modified,D,3
+AD3,1995-2004,falling object,modified,L,1
+AD3,1995-2004,falling object,reversed,D,3
+AD3,1995-2004,falling object,reversed,F,4
+AD3,1995-2004,falling object,reversed,L,1
+AD3,1995-2004,ladder,affirmed,D,3
+AD3,1995-2004,ladder,affirmed,F,5
+AD3,1995-2004,ladder,affirmed,L,6
+AD3,1995-2004,ladder,modified,L,1
+AD3,1995-2004,ladder,reversed,D,2
+AD3,1995-2004,ladder,reversed,F,2
+AD3,1995-2004,ladder,reversed,L,8
+AD3,1995-2004,ladder,reversed,U,1
+AD3,1995-2004,other or not described,affirmed,D,32
+AD3,1995-2004,other or not described,affirmed,F,8
+AD3,1995-2004,other or not described,affirmed,L,16
+AD3,1995-2004,other or not described,affirmed,U,3
+AD3,1995-2004,other or not described,modified,D,3
+AD3,1995-2004,other or not described,modified,L,2
+AD3,1995-2004,other or not described,modified,U,4
+AD3,1995-2004,other or not described,reversed,D,17
+AD3,1995-2004,other or not described,reversed,F,4
+AD3,1995-2004,other or not described,reversed,L,5
+AD3,1995-2004,other or not described,reversed,U,3
+AD3,1995-2004,scaffold,affirmed,D,2
+AD3,1995-2004,scaffold,affirmed,F,2
+AD3,1995-2004,scaffold,affirmed,L,3
+AD3,1995-2004,scaffold,modified,D,1
+AD3,1995-2004,scaffold,reversed,D,2
+AD3,1995-2004,scaffold,reversed,F,2
+AD3,1995-2004,scaffold,reversed,L,1
+AD3,2005-2014,falling object,affirmed,D,3
+AD3,2005-2014,falling object,reversed,D,1
+AD3,2005-2014,falling object,reversed,F,1
+AD3,2005-2014,falling object,reversed,L,1
+AD3,2005-2014,ladder,affirmed,D,1
+AD3,2005-2014,ladder,affirmed,F,2
+AD3,2005-2014,ladder,affirmed,L,1
+AD3,2005-2014,ladder,reversed,D,1
+AD3,2005-2014,ladder,reversed,F,4
+AD3,2005-2014,ladder,reversed,L,3
+AD3,2005-2014,ladder,reversed,U,1
+AD3,2005-2014,other or not described,affirmed,D,18
+AD3,2005-2014,other or not described,affirmed,F,2
+AD3,2005-2014,other or not described,affirmed,L,7
+AD3,2005-2014,other or not described,modified,D,1
+AD3,2005-2014,other or not described,modified,F,1
+AD3,2005-2014,other or not described,modified,L,2
+AD3,2005-2014,other or not described,reversed,D,5
+AD3,2005-2014,other or not described,reversed,F,8
+AD3,2005-2014,other or not described,reversed,L,7
+AD3,2005-2014,scaffold,affirmed,D,1
+AD3,2005-2014,scaffold,affirmed,L,2
+AD3,2005-2014,scaffold,affirmed,U,1
+AD3,2005-2014,scaffold,modified,L,1
+AD3,2005-2014,scaffold,reversed,F,1
+AD3,2005-2014,scaffold,reversed,L,1
+AD3,2015-2026,falling object,reversed,F,2
+AD3,2015-2026,falling object,reversed,L,1
+AD3,2015-2026,ladder,affirmed,D,1
+AD3,2015-2026,ladder,affirmed,F,2
+AD3,2015-2026,ladder,affirmed,L,1
+AD3,2015-2026,ladder,affirmed,U,1
+AD3,2015-2026,ladder,reversed,F,1
+AD3,2015-2026,ladder,reversed,L,3
+AD3,2015-2026,other or not described,affirmed,D,7
+AD3,2015-2026,other or not described,affirmed,F,5
+AD3,2015-2026,other or not described,affirmed,L,4
+AD3,2015-2026,other or not described,affirmed,U,1
+AD3,2015-2026,other or not described,reversed,D,2
+AD3,2015-2026,other or not described,reversed,F,1
+AD3,2015-2026,other or not described,reversed,L,2
+AD3,2015-2026,scaffold,affirmed,D,2
+AD3,2015-2026,scaffold,reversed,F,1
+AD3,2015-2026,scaffold,reversed,L,1
+AD3,unknown,ladder,affirmed,D,1
+AD3,unknown,ladder,reversed,L,1
+AD3,unknown,other or not described,affirmed,F,1
+AD3,unknown,other or not described,reversed,D,1
+AD4,1985-1994,falling object,affirmed,D,1
+AD4,1985-1994,falling object,affirmed,L,4
+AD4,1985-1994,falling object,modified,D,1
+AD4,1985-1994,falling object,reversed,D,1
+AD4,1985-1994,falling object,reversed,L,1
+AD4,1985-1994,falling object,reversed,U,1
+AD4,1985-1994,ladder,affirmed,U,1
+AD4,1985-1994,ladder,modified,F,1
+AD4,1985-1994,ladder,modified,L,3
+AD4,1985-1994,ladder,reversed,D,2
+AD4,1985-1994,ladder,reversed,L,4
+AD4,1985-1994,other or not described,affirmed,D,6
+AD4,1985-1994,other or not described,affirmed,F,4
+AD4,1985-1994,other or not described,affirmed,L,7
+AD4,1985-1994,other or not described,affirmed,U,1
+AD4,1985-1994,other or not described,modified,D,6
+AD4,1985-1994,other or not described,modified,F,4
+AD4,1985-1994,other or not described,modified,L,10
+AD4,1985-1994,other or not described,modified,U,7
+AD4,1985-1994,other or not described,reversed,D,6
+AD4,1985-1994,other or not described,reversed,F,1
+AD4,1985-1994,other or not described,reversed,L,14
+AD4,1985-1994,other or not described,reversed,U,4
+AD4,1985-1994,scaffold,affirmed,L,1
+AD4,1985-1994,scaffold,modified,D,1
+AD4,1985-1994,scaffold,modified,L,4
+AD4,1985-1994,scaffold,reversed,L,4
+AD4,1985-1994,scaffold,reversed,U,1
+AD4,1995-2004,falling object,affirmed,D,5
+AD4,1995-2004,falling object,affirmed,L,3
+AD4,1995-2004,falling object,modified,D,3
+AD4,1995-2004,falling object,modified,F,3
+AD4,1995-2004,falling object,modified,L,4
+AD4,1995-2004,falling object,reversed,D,3
+AD4,1995-2004,falling object,reversed,L,4
+AD4,1995-2004,ladder,affirmed,D,5
+AD4,1995-2004,ladder,affirmed,F,1
+AD4,1995-2004,ladder,affirmed,L,9
+AD4,1995-2004,ladder,modified,D,1
+AD4,1995-2004,ladder,modified,F,1
+AD4,1995-2004,ladder,modified,L,9
+AD4,1995-2004,ladder,modified,U,1
+AD4,1995-2004,ladder,reversed,F,1
+AD4,1995-2004,ladder,reversed,L,6
+AD4,1995-2004,other or not described,affirmed,D,21
+AD4,1995-2004,other or not described,affirmed,F,7
+AD4,1995-2004,other or not described,affirmed,L,23
+AD4,1995-2004,other or not described,affirmed,U,5
+AD4,1995-2004,other or not described,modified,D,29
+AD4,1995-2004,other or not described,modified,F,15
+AD4,1995-2004,other or not described,modified,L,19
+AD4,1995-2004,other or not described,modified,U,9
+AD4,1995-2004,other or not described,other,U,1
+AD4,1995-2004,other or not described,reversed,D,14
+AD4,1995-2004,other or not described,reversed,F,9
+AD4,1995-2004,other or not described,reversed,L,6
+AD4,1995-2004,other or not described,reversed,U,3
+AD4,1995-2004,scaffold,affirmed,L,10
+AD4,1995-2004,scaffold,modified,D,2
+AD4,1995-2004,scaffold,modified,F,2
+AD4,1995-2004,scaffold,modified,L,6
+AD4,1995-2004,scaffold,reversed,F,1
+AD4,1995-2004,scaffold,reversed,L,4
+AD4,2005-2014,falling object,affirmed,D,6
+AD4,2005-2014,falling object,affirmed,F,1
+AD4,2005-2014,falling object,affirmed,L,4
+AD4,2005-2014,falling object,modified,D,1
+AD4,2005-2014,falling object,modified,F,2
+AD4,2005-2014,falling object,modified,L,2
+AD4,2005-2014,falling object,reversed,L,1
+AD4,2005-2014,ladder,affirmed,D,1
+AD4,2005-2014,ladder,affirmed,F,2
+AD4,2005-2014,ladder,affirmed,L,11
+AD4,2005-2014,ladder,modified,D,3
+AD4,2005-2014,ladder,modified,F,4
+AD4,2005-2014,ladder,modified,L,10
+AD4,2005-2014,ladder,modified,U,1
+AD4,2005-2014,ladder,reversed,D,2
+AD4,2005-2014,ladder,reversed,F,4
+AD4,2005-2014,ladder,reversed,L,2
+AD4,2005-2014,ladder,reversed,U,1
+AD4,2005-2014,other or not described,affirmed,D,18
+AD4,2005-2014,other or not described,affirmed,F,10
+AD4,2005-2014,other or not described,affirmed,L,18
+AD4,2005-2014,other or not described,affirmed,U,3
+AD4,2005-2014,other or not described,modified,D,9
+AD4,2005-2014,other or not described,modified,F,18
+AD4,2005-2014,other or not described,modified,L,11
+AD4,2005-2014,other or not described,modified,U,3
+AD4,2005-2014,other or not described,other,L,1
+AD4,2005-2014,other or not described,reversed,D,5
+AD4,2005-2014,other or not described,reversed,F,1
+AD4,2005-2014,other or not described,reversed,L,9
+AD4,2005-2014,scaffold,affirmed,D,1
+AD4,2005-2014,scaffold,affirmed,F,2
+AD4,2005-2014,scaffold,affirmed,L,3
+AD4,2005-2014,scaffold,modified,D,1
+AD4,2005-2014,scaffold,modified,F,2
+AD4,2005-2014,scaffold,modified,L,2
+AD4,2005-2014,scaffold,reversed,D,1
+AD4,2005-2014,scaffold,reversed,L,1
+AD4,2015-2026,falling object,affirmed,D,2
+AD4,2015-2026,falling object,affirmed,F,1
+AD4,2015-2026,falling object,modified,D,1
+AD4,2015-2026,falling object,modified,F,1
+AD4,2015-2026,falling object,reversed,L,1
+AD4,2015-2026,ladder,affirmed,D,2
+AD4,2015-2026,ladder,affirmed,F,4
+AD4,2015-2026,ladder,affirmed,L,2
+AD4,2015-2026,ladder,affirmed,U,1
+AD4,2015-2026,ladder,modified,D,2
+AD4,2015-2026,ladder,modified,F,5
+AD4,2015-2026,ladder,modified,L,3
+AD4,2015-2026,ladder,reversed,D,1
+AD4,2015-2026,ladder,reversed,F,1
+AD4,2015-2026,other or not described,affirmed,D,8
+AD4,2015-2026,other or not described,affirmed,F,4
+AD4,2015-2026,other or not described,affirmed,L,6
+AD4,2015-2026,other or not described,modified,D,9
+AD4,2015-2026,other or not described,modified,F,12
+AD4,2015-2026,other or not described,modified,L,9
+AD4,2015-2026,other or not described,modified,U,3
+AD4,2015-2026,other or not described,other,U,2
+AD4,2015-2026,other or not described,reversed,D,3
+AD4,2015-2026,other or not described,reversed,F,5
+AD4,2015-2026,other or not described,reversed,L,3
+AD4,2015-2026,scaffold,affirmed,D,1
+AD4,2015-2026,scaffold,affirmed,F,1
+AD4,2015-2026,scaffold,modified,F,4
+AD4,2015-2026,scaffold,modified,L,1
+AD4,2015-2026,scaffold,reversed,L,1
+AD4,unknown,falling object,affirmed,D,1
+AD4,unknown,falling object,affirmed,F,1
+AD4,unknown,falling object,affirmed,L,1
+AD4,unknown,falling object,modified,L,1
+AD4,unknown,falling object,reversed,L,1
+AD4,unknown,ladder,affirmed,F,5
+AD4,unknown,ladder,modified,D,1
+AD4,unknown,ladder,modified,F,1
+AD4,unknown,ladder,modified,L,3
+AD4,unknown,ladder,modified,U,1
+AD4,unknown,ladder,reversed,D,1
+AD4,unknown,ladder,reversed,F,1
+AD4,unknown,ladder,reversed,L,1
+AD4,unknown,other or not described,affirmed,D,7
+AD4,unknown,other or not described,affirmed,F,2
+AD4,unknown,other or not described,affirmed,L,14
+AD4,unknown,other or not described,affirmed,U,3
+AD4,unknown,other or not described,modified,D,5
+AD4,unknown,other or not described,modified,F,11
+AD4,unknown,other or not described,modified,L,5
+AD4,unknown,other or not described,modified,U,4
+AD4,unknown,other or not described,other,L,2
+AD4,unknown,other or not described,other,U,15
+AD4,unknown,other or not described,reversed,D,5
+AD4,unknown,other or not described,reversed,F,2
+AD4,unknown,scaffold,affirmed,F,3
+AD4,unknown,scaffold,affirmed,L,2
+AD4,unknown,scaffold,modified,F,3
+AD4,unknown,scaffold,reversed,L,2
+AD-unknown,1985-1994,ladder,reversed,L,1
+AD-unknown,1985-1994,ladder,reversed,U,1
+AD-unknown,1985-1994,other or not described,affirmed,D,3
+AD-unknown,1985-1994,other or not described,affirmed,F,4
+AD-unknown,1985-1994,other or not described,affirmed,L,1
+AD-unknown,1985-1994,other or not described,affirmed,U,1
+AD-unknown,1985-1994,other or not described,modified,L,1
+AD-unknown,1985-1994,other or not described,other,U,1
+AD-unknown,1985-1994,other or not described,reversed,L,1
+AD-unknown,1985-1994,scaffold,reversed,L,1
+AD-unknown,1995-2004,falling object,modified,D,1
+AD-unknown,1995-2004,ladder,affirmed,L,1
+AD-unknown,1995-2004,other or not described,affirmed,D,6
+AD-unknown,1995-2004,other or not described,affirmed,F,2
+AD-unknown,1995-2004,other or not described,affirmed,L,1
+AD-unknown,1995-2004,other or not described,affirmed,U,1
+AD-unknown,1995-2004,other or not described,modified,D,3
+AD-unknown,1995-2004,other or not described,modified,F,2
+AD-unknown,1995-2004,other or not described,modified,L,1
+AD-unknown,1995-2004,other or not described,other,U,2
+AD-unknown,1995-2004,other or not described,reversed,D,1
+AD-unknown,1995-2004,scaffold,affirmed,D,1
+AD-unknown,1995-2004,scaffold,affirmed,U,1
+AD-unknown,2005-2014,falling object,affirmed,L,1
+AD-unknown,2005-2014,ladder,modified,L,1
+AD-unknown,2005-2014,ladder,reversed,L,1
+AD-unknown,2005-2014,other or not described,affirmed,D,1
+AD-unknown,2005-2014,other or not described,affirmed,F,1
+AD-unknown,2005-2014,other or not described,affirmed,L,3
+AD-unknown,2005-2014,other or not described,reversed,D,1
+AD-unknown,2005-2014,other or not described,reversed,L,1
+AD-unknown,2015-2026,ladder,reversed,L,1
+AD-unknown,2015-2026,other or not described,affirmed,F,1

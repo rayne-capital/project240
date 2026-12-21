@@ -1,0 +1,14 @@
+rockefeller_rate_2000-2004: 3.5
+rockefeller_rate_2012-2014: 7.14
+rockefeller_premium_change_pct: 67.2
+rockefeller_value_change_pct: -18.1
+rockefeller_rate_ratio: 2.04
+dasny_one_point_usd: 15410373
+thruway_one_point_usd: 21482258
+mta_2023_implied_usd: 385050000
+baldwin_retained_share_pct: 80
+aon_chubb_deductible_multiple: (6.0, 10.0)
+hra_survey_reported_share_pct: 85
+hra_extra_cost_per_100m_usd: (4000000.0, 8000000.0)
+reform_bills_total: 55
+reform_bills_cplr1414: 22

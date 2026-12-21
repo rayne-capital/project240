@@ -1,0 +1,5 @@
+year,insurance_share_pct,approximate,denominator,construction_usd_billion,source_id
+2018,6.0,true,total contract cost of covered projects (just over 6%),,P-mta-2018-ocip
+2021,8.0,true,construction cost (about 8%),,P-mta-2023-insurance
+2022,5.3,false,construction cost,3.5,P-mta-2023-insurance
+2023,4.53,false,construction cost,8.5,P-mta-2023-insurance

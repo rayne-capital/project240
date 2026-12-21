@@ -1,0 +1,479 @@
+{
+ "as_of": "2026-11-24",
+ "how": "Each query was run live in an ordinary web browser (data.ny.gov SODA, www2.census.gov, nysenate.gov). replicate.py runs the same WCB and ACS queries.",
+ "queries": {
+  "Q-wcb-accident-year": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "Every annual row equals data/01-government-data/wcb-claims/wcb-comparison.csv. Sum 2009-2024 = 28,079.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=date_extract_y%28accident_date%29+as+yr%2C+count%28%2A%29+as+n&%24where=industry_code%3D%2723%27+AND+wcio_cause_of_injury_code+in%28%2725%27%2C%2726%27%2C%2728%27%2C%2775%27%29+AND+accident_date+%3E%3D+%272009-01-01T00%3A00%3A00%27+AND+accident_date+%3C+%272025-01-01T00%3A00%3A00%27&%24group=yr&%24order=yr&%24limit=5000"
+  },
+  "Q-wcb-assembly-year": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "Every annual row equals data/01-government-data/wcb-claims/wcb-comparison.csv. Sum 2009-2024 = 27,979.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=date_extract_y%28assembly_date%29+as+yr%2C+count%28%2A%29+as+n&%24where=industry_code%3D%2723%27+AND+wcio_cause_of_injury_code+in%28%2725%27%2C%2726%27%2C%2728%27%2C%2775%27%29+AND+assembly_date+%3E%3D+%272009-01-01T00%3A00%3A00%27+AND+assembly_date+%3C+%272025-01-01T00%3A00%3A00%27&%24group=yr&%24order=yr&%24limit=5000"
+  },
+  "Q-wcb-missing-cause": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "Every annual row equals data/01-government-data/wcb-claims/wcb-comparison.csv.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=date_extract_y%28assembly_date%29+as+yr%2C+case%28wcio_cause_of_injury_code+IS+NULL%2C+%27missing%27%2C+true%2C+%27coded%27%29+as+k%2C+count%28%2A%29+as+n&%24where=assembly_date+%3E%3D+%272009-01-01T00%3A00%3A00%27+AND+assembly_date+%3C+%272025-01-01T00%3A00%3A00%27+AND+industry_code%3D%2723%27&%24group=yr%2C+k&%24order=yr&%24limit=5000"
+  },
+  "Q-wcb-lawyer-falls": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": null,
+   "note": "Lawyer-represented share of construction fall claims by assembly year: 2009 98.3%, 2015 50.7%, 2019 51.6%, 2023 65.8%, 2024 60.0%.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=date_extract_y%28assembly_date%29+as+yr%2C+atty_rep_ind+as+k%2C+count%28%2A%29+as+n&%24where=assembly_date+%3E%3D+%272009-01-01T00%3A00%3A00%27+AND+assembly_date+%3C+%272025-01-01T00%3A00%3A00%27+AND+industry_code%3D%2723%27+AND+wcio_cause_of_injury_code+in%28%2725%27%2C%2726%27%2C%2728%27%2C%2775%27%29&%24group=yr%2C+k&%24order=yr&%24limit=5000",
+   "rows": [
+    [
+     "2009",
+     "N",
+     "4"
+    ],
+    [
+     "2009",
+     "Y",
+     "227"
+    ],
+    [
+     "2010",
+     "N",
+     "8"
+    ],
+    [
+     "2010",
+     "Y",
+     "282"
+    ],
+    [
+     "2011",
+     "N",
+     "11"
+    ],
+    [
+     "2011",
+     "Y",
+     "366"
+    ],
+    [
+     "2012",
+     "N",
+     "45"
+    ],
+    [
+     "2012",
+     "Y",
+     "550"
+    ],
+    [
+     "2013",
+     "N",
+     "206"
+    ],
+    [
+     "2013",
+     "Y",
+     "723"
+    ],
+    [
+     "2014",
+     "N",
+     "1014"
+    ],
+    [
+     "2014",
+     "Y",
+     "1122"
+    ],
+    [
+     "2015",
+     "N",
+     "1250"
+    ],
+    [
+     "2015",
+     "Y",
+     "1285"
+    ],
+    [
+     "2016",
+     "N",
+     "1381"
+    ],
+    [
+     "2016",
+     "Y",
+     "1254"
+    ],
+    [
+     "2017",
+     "N",
+     "1197"
+    ],
+    [
+     "2017",
+     "Y",
+     "1214"
+    ],
+    [
+     "2018",
+     "N",
+     "1239"
+    ],
+    [
+     "2018",
+     "Y",
+     "1215"
+    ],
+    [
+     "2019",
+     "N",
+     "1136"
+    ],
+    [
+     "2019",
+     "Y",
+     "1212"
+    ],
+    [
+     "2020",
+     "N",
+     "791"
+    ],
+    [
+     "2020",
+     "Y",
+     "982"
+    ],
+    [
+     "2021",
+     "N",
+     "934"
+    ],
+    [
+     "2021",
+     "Y",
+     "1104"
+    ],
+    [
+     "2022",
+     "N",
+     "866"
+    ],
+    [
+     "2022",
+     "Y",
+     "1498"
+    ],
+    [
+     "2023",
+     "N",
+     "929"
+    ],
+    [
+     "2023",
+     "Y",
+     "1788"
+    ],
+    [
+     "2024",
+     "N",
+     "859"
+    ],
+    [
+     "2024",
+     "Y",
+     "1287"
+    ]
+   ]
+  },
+  "Q-wcb-lawyer-all": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": null,
+   "note": "Rows saved in results/wcb-2026-11-24.json.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=date_extract_y%28assembly_date%29+as+yr%2C+atty_rep_ind+as+k%2C+count%28%2A%29+as+n&%24where=assembly_date+%3E%3D+%272009-01-01T00%3A00%3A00%27+AND+assembly_date+%3C+%272025-01-01T00%3A00%3A00%27&%24group=yr%2C+k&%24order=yr&%24limit=5000",
+   "rows": [
+    [
+     "2009",
+     "N",
+     "85735"
+    ],
+    [
+     "2009",
+     "Y",
+     "57825"
+    ],
+    [
+     "2010",
+     "N",
+     "83554"
+    ],
+    [
+     "2010",
+     "Y",
+     "57172"
+    ],
+    [
+     "2011",
+     "N",
+     "98591"
+    ],
+    [
+     "2011",
+     "Y",
+     "59009"
+    ],
+    [
+     "2012",
+     "N",
+     "110661"
+    ],
+    [
+     "2012",
+     "Y",
+     "58294"
+    ],
+    [
+     "2013",
+     "N",
+     "111768"
+    ],
+    [
+     "2013",
+     "Y",
+     "62156"
+    ],
+    [
+     "2014",
+     "N",
+     "185575"
+    ],
+    [
+     "2014",
+     "Y",
+     "73490"
+    ],
+    [
+     "2015",
+     "N",
+     "210851"
+    ],
+    [
+     "2015",
+     "Y",
+     "71572"
+    ],
+    [
+     "2016",
+     "N",
+     "210865"
+    ],
+    [
+     "2016",
+     "Y",
+     "69819"
+    ],
+    [
+     "2017",
+     "N",
+     "218232"
+    ],
+    [
+     "2017",
+     "Y",
+     "71789"
+    ],
+    [
+     "2018",
+     "N",
+     "232304"
+    ],
+    [
+     "2018",
+     "Y",
+     "72767"
+    ],
+    [
+     "2019",
+     "N",
+     "231303"
+    ],
+    [
+     "2019",
+     "Y",
+     "74318"
+    ],
+    [
+     "2020",
+     "N",
+     "168456"
+    ],
+    [
+     "2020",
+     "Y",
+     "64014"
+    ],
+    [
+     "2021",
+     "N",
+     "191023"
+    ],
+    [
+     "2021",
+     "Y",
+     "68651"
+    ],
+    [
+     "2022",
+     "N",
+     "207730"
+    ],
+    [
+     "2022",
+     "Y",
+     "68204"
+    ],
+    [
+     "2023",
+     "N",
+     "205118"
+    ],
+    [
+     "2023",
+     "Y",
+     "66844"
+    ],
+    [
+     "2024",
+     "N",
+     "205638"
+    ],
+    [
+     "2024",
+     "Y",
+     "64690"
+    ]
+   ]
+  },
+  "Q-wcb-uef-by-industry": {
+   "dataset": "wcb",
+   "label": "Uninsured Employers Fund claims by industry, accident 2015 on",
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "UEF counts by NAICS sector equal data/01-government-data/economics-wcb-acs-qcew/wcb-uef-by-industry-2015on.csv (construction 932).",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=industry_code%2C+count%28%2A%29+as+n&%24where=accident_date%3E%3D%272015-01-01T00%3A00%3A00%27+AND+carrier_name+in%28%27UNINSURED+EMPLOYERS+FUND+TPA%27%2C%27UNINSURED+EMPLOYERS+FUND%27%29&%24group=industry_code&%24order=n+DESC&%24limit=5000",
+   "stored": "data/01-government-data/economics-wcb-acs-qcew/wcb-uef-by-industry-2015on.csv"
+  },
+  "Q-wcb-uef-construction-by-district": {
+   "dataset": "wcb",
+   "label": "Construction UEF claims by WCB district, accident 2015 on",
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "NYC 607, Long Island 60, Albany 39, Syracuse 15, Binghamton 9, Rochester 8, Buffalo 7, Virtual only 187: equal to data/01-government-data/economics-wcb-acs-qcew/wcb-uef-construction-by-district-2015on.csv.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=district_name%2C+count%28%2A%29+as+n&%24where=industry_code%3D%2723%27+AND+accident_date%3E%3D%272015-01-01T00%3A00%3A00%27+AND+carrier_name+in%28%27UNINSURED+EMPLOYERS+FUND+TPA%27%2C%27UNINSURED+EMPLOYERS+FUND%27%29&%24group=district_name&%24order=n+DESC&%24limit=5000",
+   "stored": "data/01-government-data/economics-wcb-acs-qcew/wcb-uef-construction-by-district-2015on.csv"
+  },
+  "Q-wcb-carrier-type-construction": {
+   "dataset": "wcb",
+   "label": "Construction claims by carrier type and accident year, 2015 on",
+   "tested": "2026-11-24",
+   "result": "pass (ran; not compared row by row)",
+   "matches_stored": null,
+   "note": "Stored file is data/01-government-data/economics-wcb-acs-qcew/wcb-construction-carrier-type-by-accident-year.csv; 2025-2026 are incomplete because UEF assignment lags.",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?%24select=date_extract_y%28accident_date%29+as+yr%2C+carrier_type+as+k%2C+count%28%2A%29+as+n&%24where=industry_code%3D%2723%27+AND+accident_date%3E%3D%272015-01-01T00%3A00%3A00%27&%24group=yr%2C+k&%24order=yr&%24limit=5000",
+   "stored": "data/01-government-data/economics-wcb-acs-qcew/wcb-construction-carrier-type-by-accident-year.csv"
+  },
+  "Q-acs-c24070-ny-2023": {
+   "dataset": "acs-tables",
+   "label": "ACS 2023 1-year summary file, table C24070, New York State",
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "NY (0400000US36) E003 539,292; E017 379,010; E031 51,591; E045 13,238; E059 34,014; E073 61,439. Equal to data/01-government-data/economics-wcb-acs-qcew/acs.json. No key needed.",
+   "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-c24070.dat",
+   "stored": "data/01-government-data/economics-wcb-acs-qcew/acs.json, acs-vs-qcew-by-state.csv"
+  },
+  "Q-acs-b24010-nyc": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "B24010_117E 144,521 + B24010_268E 5,108 = 149,629 construction and extraction workers in NYC. Matches the figure in the report. Raw: results/results-20261124T213233Z.json.",
+   "url": "https://api.census.gov/data/2023/acs/acs1?get=group(B24010)&for=place:51000&in=state:36"
+  },
+  "Q-acs-b24010i-nyc": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "B24010I_032E 75,638 + B24010I_068E 2,497 = 78,135 Hispanic or Latino; 78,135 / 149,629 = 52.2%. Matches the figure in the report. Raw: results/results-20261124T213233Z.json.",
+   "url": "https://api.census.gov/data/2023/acs/acs1?get=group(B24010I)&for=place:51000&in=state:36"
+  },
+  "Q-pums-ny-23-2023": {
+   "tested": "2026-11-24",
+   "result": "pass for statewide shares",
+   "matches_stored": true,
+   "note": "Weighted Hispanic share of employed NY residents in construction (NAICSP 23, ESR 1-2): 2009 23.0%, 2021 28.5%, 2023 29.1%, 2024 30.6%. The 2009 and 2024 values match the figure in the report. The NYC-only 45.5% (2023) needs a PUMA filter and was not re-run. Raw: results/results-20261124T213233Z.json.",
+   "url": "https://api.census.gov/data/2023/acs/acs1/pums?get=PWGTP,HISP,PUMA,ESR&for=state:36&NAICSP=23"
+  },
+  "Q-qcew-23-2023": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "NY private construction 2023 annual average employment 390,434; wages $33.25 billion; 53,799 establishments. Matches data/01-government-data/economics-wcb-acs-qcew/qcew.txt. BLS Public Data API series ENU3600010523 also answered (monthly 2023 values). Raw: results/results-20261124T213233Z.json.",
+   "url": "https://data.bls.gov/cew/data/api/2023/a/industry/23.csv"
+  },
+  "Q-cfoi-rates-2023": {
+   "tested": "2026-11-24",
+   "result": "pass (saved copy of the BLS table)",
+   "matches_stored": true,
+   "note": "BLS 'Fatal injury rates by state and industry, 2023' table, fetched from bls.gov on 24 November 2026 (copy in results/bls-cfoi-rates-2023.htm). Construction column: New York 10.4, Illinois 9.8, New Jersey 7.0, Pennsylvania 7.9 per 100,000 FTE. Matches the figure in the report. The 2024 table is also published: NY 8.9, IL 8.4, NJ 6.1, PA 11.9 (results/bls-cfoi-rates-2024.htm). bls.gov refuses some automated requests (403).",
+   "url": "https://www.bls.gov/iif/state-data/fatal-injury-rates-by-state-and-industry-2023.htm"
+  },
+  "Q-senate-bills": {
+   "tested": "2026-11-24",
+   "result": "not run: API needs a free key",
+   "matches_stored": null,
+   "note": "Use the bill pages instead (no key). The bill count was not re-run.",
+   "url": "https://legislation.nysenate.gov/api/3/bills/search?term=%22section+240%22+AND+%22labor+law%22&limit=100&key=YOUR_KEY"
+  },
+  "Q-senate-s707": {
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": null,
+   "note": "Page read: sponsor Gallivan; adds CPLR 1414; status 'In Senate Committee Judiciary Committee'; prior versions S4037, S6816, S111, S543, S2795; later S1703.",
+   "url": "https://www.nysenate.gov/legislation/bills/2019/S707"
+  },
+  "Q-lab240-text": {
+   "dataset": "nysenate",
+   "label": "Labor Law § 240, current text",
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": true,
+   "note": "Most recent revision 2014-09-22. Subdivision 1 text equals the current text in data/03-legal-history/statute-versions/statutory-versions.json, whitespace aside.",
+   "url": "https://www.nysenate.gov/legislation/laws/LAB/240",
+   "stored": "data/03-legal-history/statute-versions/statutory-versions.json"
+  },
+  "Q-pums-ny-23-eng-2023": {
+   "dataset": "acs-pums",
+   "label": "NY Hispanic construction workers by English-speaking ability, 2023",
+   "tested": "2026-11-24",
+   "result": "pass",
+   "matches_stored": null,
+   "note": "156,082 weighted; only English 13.0%, very well 24.7%, well 23.3%, not well 28.5%, not at all 10.4%. Raw: results/results-20261124T222518Z.json.",
+   "url": "https://api.census.gov/data/2023/acs/acs1/pums?get=PWGTP,HISP,ESR,ENG&for=state:36&NAICSP=23&key=YOUR_KEY"
+  }
+ },
+ "ci_run": {
+  "url": "",
+  "branch": "",
+  "results": "results/results-20261124T213233Z.json",
+  "pr": ""
+ }
+}

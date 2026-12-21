@@ -1,0 +1,17 @@
+year,statutory_surplus_NY_SAP_000,precision,surplus_source,net_written_premium_000,nwp_source,NAIC_SAP_adjusted_surplus_000,naic_source,grade,note
+2009,2394953,exact,"DFS Report on Examination of SIF Workers' Compensation Fund as of 12/31/2014, p.13 Capital and Surplus Account (opening balance per 2009 exam): $2,394,953,273",,,,,A,pre-period anchor; NY SAP
+2011,,not found,,,,,,-,no annual report located
+2012,,not found,NYSIF 2012 and 2013 annual reports not located,1943838 (DIRECT written),"DFS 2014 exam p.7 direct premium written $1,943,837,922",,,-,the NYSIF 2013 annual report would give this figure
+2013,3500000,rounded ($3.5B),"NYSIF 2015 Annual Report, Financial Highlights, front matter: Total Surplus 2013 $3.5B",2200000 (rounded $2.2B),"NYSIF 2015 AR Financial Highlights: Net Written Premium 2013 $2.2B; DFS 2014 exam p.7 DPW $2,283,286,622",,not available (2013/2014 AR needed),A (rounded),net income 2013 $304.2M (same page). Exact figure needs 2013 or 2014 AR
+2014,3714515,exact,"DFS 2014 exam p.12 balance sheet and p.14: $3,714,514,702; NYSIF 2015 AR Note 2A p.14 (2014 col.)",2374259 (direct = net; no new ceded reinsurance),"DFS 2014 exam p.7 DPW $2,374,259,270",-3912798,NYSIF 2015 AR Note 2A p.14 (2014 col.),A,
+2015,3977205,exact,NYSIF 2015 AR Note 2A p.14; balance sheet,2437325,NYSIF 2015 AR statutory income statement p.11,-4291156,NYSIF 2015 AR Note 2A p.14,A,
+2016,4497416,exact,NYSIF 2017 AR p.1 Financial Highlights (2016 column) - opened 17 Dec 2026 at ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/NYSIF2017AnnualReport.pdf,2437552,NYSIF 2017 AR p.1; DFS 2019 exam p.5,,2017 AR reconciliation is an image; not read,A,
+2017,5943619,exact,NYSIF 2017 AR p.1 Financial Highlights,2277778,NYSIF 2017 AR p.1,,,A,
+2018,7096066,exact,NYSIF annual report,2256138,same,,,A,
+2019,8205020,exact,"NYSIF annual report; DFS 2019 exam p.11 $8,205,020,353",1996372,NYSIF annual report; DFS 2019 exam p.5,,,A,
+2020,8953538,exact,"NYSIF annual report; DFS confirms $8,953,537,555",1610727,NYSIF annual report,,,A,
+2021,,not verified,,,,,,-,
+2022,9667456,exact,NYSIF annual report,1565502,NYSIF annual report,,,A,
+2023,10451551,exact,NYSIF annual report,1711534,NYSIF annual report,,,A,
+2024,11407165,exact,NYSIF 2025 AR statutory balance sheet,1690272,NYSIF 2025 AR,,,A,
+2025,12267594,exact,NYSIF 2025 AR statutory balance sheet,1604770,NYSIF 2025 AR,6820291,NYSIF 2025 AR Note 2A (adds back tabular/pension discount; basis break vs 2014-15),A,

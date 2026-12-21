@@ -1,0 +1,27 @@
+{
+ "as_of": "2026-11-24",
+ "note": "Public-data queries behind Chapters 5 and 6, run in an ordinary web browser on 2026-11-24. Each URL runs live.",
+ "queries": [
+  {"id": "Q-wcb-uef-industry", "dataset": "wcb", "label": "Uninsured Employers Fund claims by industry, accidents 2015 on",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?$select=industry_code,count(*) as n&$where=accident_date>='2015-01-01T00:00:00' AND carrier_name in('UNINSURED EMPLOYERS FUND TPA','UNINSURED EMPLOYERS FUND')&$group=industry_code",
+   "denominator_url": "https://data.ny.gov/resource/jshw-gkgu.json?$select=industry_code,count(*) as n&$where=accident_date>='2015-01-01T00:00:00'&$group=industry_code",
+   "stored": "economics/data/wcb-uef-by-industry-2015on.csv", "run": "2026-11-24"},
+  {"id": "Q-wcb-uef-district", "dataset": "wcb", "label": "UEF construction claims by WCB district, accidents 2015 on",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?$select=district_name,count(*) as n&$where=industry_code='23' AND accident_date>='2015-01-01T00:00:00' AND carrier_name in('UNINSURED EMPLOYERS FUND TPA','UNINSURED EMPLOYERS FUND')&$group=district_name",
+   "stored": "economics/data/wcb-uef-construction-by-district-2015on.csv", "run": "2026-11-24",
+   "caveat": "Field name for district to confirm against the dataset schema before linking."},
+  {"id": "Q-wcb-carrier-type", "dataset": "wcb", "label": "Construction claims by carrier type and accident year",
+   "url": "https://data.ny.gov/resource/jshw-gkgu.json?$select=date_extract_y(accident_date) as yr,carrier_type,count(*) as n&$where=industry_code='23'&$group=yr,carrier_type&$order=yr",
+   "stored": "economics/data/wcb-construction-carrier-type-by-accident-year.csv", "run": "2026-11-24"}
+ ],
+ "datasets": [
+  {"id": "D-acs-c24070", "name": "ACS 1-year table C24070, industry by class of worker, by residence, 2021-2024",
+   "url_pattern": "https://www2.census.gov/programs-surveys/acs/summary_file/{YEAR}/table-based-SF/data/1YRData/acsdt1y{YEAR}-c24070.dat",
+   "columns": "E017 private company employees + E045 private not-for-profit = private wage workers; E073 unincorporated self-employed",
+   "stored": "economics/data/acs.json, economics/data/acs-vs-qcew-by-state.csv"},
+  {"id": "D-bls-qcew", "name": "BLS Quarterly Census of Employment and Wages, NAICS 23, private ownership, annual",
+   "url_pattern": "https://data.bls.gov/cew/data/api/{YEAR}/a/industry/23.csv",
+   "columns": "own_code 5; area XX000 and US000; annual_avg_emplvl",
+   "stored": "economics/data/qcew.txt, economics/data/acs-vs-qcew-by-state.csv"}
+ ]
+}

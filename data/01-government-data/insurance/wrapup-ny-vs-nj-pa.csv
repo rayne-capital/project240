@@ -1,0 +1,5 @@
+period,market,total_rate_pct,approximate,label,source_id
+2013,New York,5.0,true,just over 5%,P-baldwin-wrapup
+2018-2025 average,New York,9.41,false,about 9.41%,P-baldwin-wrapup
+last three years,New York,10.1,true,about 10.1%,P-baldwin-wrapup
+current,New Jersey and Pennsylvania,2.0,true,approximately 2%,P-baldwin-wrapup

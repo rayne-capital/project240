@@ -1,6 +1,6 @@
 # Project 240: sources by chapter
 
-Built from the review site as of December 21, 2026 (build 21 Dec 2026 20:52 UTC). 399 source notes, 918 source entries, 500 distinct documents.
+Built from the review site as of December 22, 2026 (build 22 Dec 2026 16:55 UTC). 394 source notes, 910 source entries, 496 distinct documents.
 
 Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* are Project 240's own work; the data and method behind them are in `data/`.
 
@@ -1597,29 +1597,6 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Report or study: R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), article history; Table 4 (N); Figs. 3-5 / Table 1, pp. 3-4; fn 8. <https://doi.org/10.1016/j.irle.2026.106361>
 
-**Note 1222**
-
-- Report or study: R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), abstract; Table 4, p. 7; Table 5, p. 9; p. 10 / Table 1, pp. 3-4; fn 8. <https://doi.org/10.1016/j.irle.2026.106361>
-
-**Note 9278**
-
-- Report or study: Geddes, Park & Zhang, Table 4, p. 7: 2.24, 2.69, 2.16 and 1.96 fewer in Illinois relative to New York
-- Report or study: Section 5.2: “a reduction of 2.2 per 100,000 all-industry workers”
-- Report or study: Table 3, 1992-2021 averages: Illinois 5.47, New York 4.87
-
-**Note 1229**
-
-- Report or study: R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), p. 2; Table 3; Figs. 2-5; App. A-B; pp. 10-11; acknowledgments / Table 1, pp. 3-4; fn 8; Data and code for Geddes, Park & Zhang (2026), dataset dxbm93ddc4 v1. <https://doi.org/10.1016/j.irle.2026.106361>
-
-**Note 9285**
-
-- Report or study: The study can’t tell whether workers or employers became more careful
-
-**Note 1243**
-
-- Report or study: R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), p. 2; Table 3; Figs. 2-5; App. A-B; pp. 10-11; acknowledgments / Table 1, pp. 3-4; fn 8; Data and code for Geddes, Park & Zhang (2026), dataset dxbm93ddc4 v1. <https://doi.org/10.1016/j.irle.2026.106361>
-- Report or study: The Costs of Labor Law 240 on New York's Economy and Public Infrastructure (Final Report to the New York Civil Justice Institute). <https://static1.squarespace.com/static/5f7b782ef3c6c00939cc2381/t/5f7c7d313510c16a7078eea6/1601994034143/Final+Report+-+NYCCJI+++January+2014+RIG+%281%29.pdf>
-
 **Note 1236**
 
 - Report or study: R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), p. 2; Table 3; Figs. 2-5; App. A-B; pp. 10-11; acknowledgments / Table 1, pp. 3-4; fn 8; Data and code for Geddes, Park & Zhang (2026), dataset dxbm93ddc4 v1. <https://doi.org/10.1016/j.irle.2026.106361>
@@ -1640,7 +1617,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: NYCOSH, Deadly Skyline (2024), printed pp. 3 and 10. <https://nycosh.org/wp-content/uploads/2026/01/NYCOSH-Deadly-Skyline-Report-2024.pdf>
   > "NYCOSH analyzed OSHA's 39 New York State-based construction fatality investigations in 2022 and found that in New York City, 90% of the construction workers who died were non-union and 79% of workers who died on private worksites were non-union."
 
-**Note 9279**
+**Note 9278**
 
 - Report or study: NYCOSH, Deadly Skyline (2026). <https://s3.amazonaws.com/worksafety247/pdfs/NYCOSH-Construction-Fatalities-Report-2026_final.pdf>
   > "NYCOSH analyzed OSHA's 31 New York State-based construction fatality investigations in 2024 and found that in New York State, 81% of the construction workers who died were non-union."
@@ -1674,7 +1651,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: The Costs of Labor Law 240 on New York's Economy and Public Infrastructure, Table 8, p. 16: average nonfatal falls (to lower level) injury rate per 10,000 construction workers, 1998-2011 (New York 31.35), Table 8, p. 16. <https://static1.squarespace.com/static/5f7b782ef3c6c00939cc2381/t/5f7c7d313510c16a7078eea6/1601994034143/Final+Report+-+NYCCJI+++January+2014+RIG+%281%29.pdf>
 - Public dataset: U.S. Bureau of Labor Statistics, Employer-reported workplace injuries and illnesses in New York (SOII state estimates, including construction). <https://www.bls.gov/regions/northeast/news-release/workplaceinjuriesandillnesses_newyork.htm>
 
-**Note 9280**
+**Note 9279**
 
 - Government document: NYC Department of Buildings, Construction Related Injuries and Fatalities, As of December 31, 2024. <https://www.nyc.gov/assets/buildings/pdf/cons_accident_summary_1224.pdf>
   > "Worker Fell ... 253; Grand Total ... 482 (Injuries, Calendar YTD 2024)"
@@ -1688,7 +1665,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Cahill v Triborough Bridge & Tunnel Auth., 4 NY3d 35, 39 (2004), 4 NY3d at 39-40. <https://app.midpage.ai/document/cahill-v-triborough-2041657?lines=40-47>
   > "Here, a jury could have found that plaintiff had adequate safety devices available; that he knew both that they were available and that he was expected to use them; that he chose for no good reason not to do so; and that had he not made that choice he would not have been injured. Those factual findings would lead to the conclusion that defendant has no liability under Labor Law § 240 (1), and therefore summary judgment should not have been granted in plaintiffs favor."
 
-**Note 9281**
+**Note 9280**
 
 - Report or study: A conclusion we drew: two studies would tell us more: rerun the Illinois study’s code on construction fall deaths alone, against more states than New York
 - Report or study: And compare uninsured-employer claims in New York City with northern New Jersey, which shares the labor market but not the statute
@@ -1727,16 +1704,16 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Statute or regulation: N.Y. CPLR 1411, subd. (a), subd. (a). <https://www.nysenate.gov/legislation/laws/CVP/1411>
   > "(a) Except as provided in subsection (b) of this section, in any action to recover damages for personal injury, injury to property, or wrongful death, the culpable conduct attributable to the claimant or to the decedent, including contributory negligence or assumption of risk, shall not bar recovery. The amount of damages otherwise recoverable shall be diminished in the proportion which the culpable conduct attributable to the claimant or decedent bears to the culpable conduct which caused the damages."
 
-**Note 9282**
+**Note 9281**
 
 - Report or study: 1296
 - Court decision: Blake, 1 NY3d at 285-286. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829>
 
-**Note 9283**
+**Note 9282**
 
 - Report or study: Saturday Night Live, NBC, Oct. 14, 2023, monologue, at 3:22-3:44
 
-**Note 9284**
+**Note 9283**
 
 - Report or study: NBC News, Jan. 2022. <https://nbcnews.com/news/us-news/pete-davidson-colin-jost-buy-decommissioned-staten-island-ferry-280100-rcna13044>
 
@@ -1801,7 +1778,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Hall v New York Tel. Co., 220 NY 299, 300 (1917), 220 NY at 300. <https://app.midpage.ai/document/hall-v-new-york-telephone-3617759?lines=0-5>
   > "Is section 202-a of the Labor Law (Cons. Laws, ch. 31, amd. L. 1910, ch. 352) applicable in an action at common law brought by an employee against his employer to recover damages for negligence arising out of and in the course of the employment."
 
-**Note 9286**
+**Note 9284**
 
 - Report or study: Report to the Legislature by the Commission appointed under chapter 518 of the Laws of 1909, 1911, pp 5-6. <https://archive.org/details/reportstolegisl00waingoog>
 
@@ -1858,7 +1835,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Monroe v City of New York, 67 AD2d 89, 107 (2d Dept 1979) (Damiani, J.P.). <https://app.midpage.ai/document/monroe-v-city-of-new-5831638?lines=186-190>
   > "Several organizations of insurers recognized the implications of the 1969 amendment and opposed it upon the ground that it would frustrate the Workmen's Compensation Law and, by exposing owners and contractors who had no control over the work to liability, would add a very substantial insurance expense to construction costs. ... It thus appears from the legislative file that the major focus of the attention of the proponents and opponents of the bill was on "who" would owe the duties imposed thereby. There was no expressed intent to change the nature of the duty imposed by the 1962 language of the statute as transferred to subdivision 6 of section 241 of the amended version."
 
-**Note 9287**
+**Note 9285**
 
 - Report or study: Judicial Conference report to the 1975 Legislature, comments (a) and (e), Legis Doc No. 90 (1976) at 240, 242. <https://ncjrs.gov/pdffiles1/Digitization/42768NCJRS.pdf>
 
@@ -1918,7 +1895,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Statute or regulation: N.Y. Workers' Comp. Law § 11, final paragraph. <https://app.midpage.ai/laws/ny-consolidated-laws/wkc/CH67/A2/11-38a39f>
   > "For purposes of this section the terms "indemnity" and "contribution" shall not include a claim or cause of action for contribution or indemnification based upon a provision in a written contract entered into prior to the accident or occurrence by which the employer had expressly agreed to contribution to or indemnification of the claimant or person asserting the cause of action for the type of loss suffered."
 
-**Note 9288**
+**Note 9286**
 
 - Bill: N.Y. Assembly Bill A. 2303, 2025-2026 Regular Session: the bill recites Labor Law § 240, subdivision 1, as "amended by chapter 241 of the laws of 1981". <https://legislation.nysenate.gov/pdf/bills/2025/A2303>
 
@@ -2072,7 +2049,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Bill: NY State Senate, bill page for S1703, 2021-22 session: text, actions and sponsor memo, Sponsor memo, Justification. <https://www.nysenate.gov/legislation/bills/2021/S1703>
   > "The construction industry is currently facing a liability insurance crisis."
 
-**Note 9289**
+**Note 9287**
 
 - Court decision: Rodriguez v City of New York, 31 NY3d 312 (2018), quoting Desrosiers, 30 NY3d 488, 491 (2017), and Brooklyn Union Gas Co., 41 NY2d 84, 90 (1976), 31 NY3d 312, n 4. <https://app.midpage.ai/document/rodriguez-v-city-of-n-7084086?lines=108-111>
   > "However, “we have often been reluctant to ascribe persuasive significance to legislative inaction” (Desrosiers v. Perry Ellis Menswear, LLC, 30 N.Y.3d 488, 491 [2017] …). While at times, we have construed legislative inaction “to be some manifestation of legislative approbation” of a lower's court's interpretation of a particular statute, that is only the case in “instances in which the legislative inactivity has continued in the face of a prevailing statutory construction” (Brooklyn Union Gas Co. v. New York State Human Rights Appeal Bd., 41 N.Y.2d 84, 90 [1976]). That is not the case here, where the Appellate Division Departments have struggled to adopt a universal interpretation."
@@ -2093,7 +2070,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: New York County Lawyers' Association, Statement on the Issuance of Committee Reports Regarding New York's Scaffold Law (Nov. 6, 2014): Construction Law Committee report and Tort Law Section report. <https://www.nycla.org/resource/committee-report/publications1730_0/>
   > "the Tort Law Section believes that these bills would undermine workplace safety and allocate risk unfairly"
 
-**Note 9290**
+**Note 9288**
 
 - Report or study: NYCLA, statement of 6 Nov 2014. <https://www.nycla.org/resource/committee-report/publications1730_0/>
   > "… have not been approved by the New York County Lawyers' Association Board of Directors."
@@ -2371,7 +2348,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Bland v Manocherian, 66 NY2d 452, 462 (Titone, J., dissenting) (1985), 66 NY2d at 462 (dissent); 66 NY2d at 462 (Titone, J., dissenting). <https://app.midpage.ai/document/bland-v-manocherian-5537121?lines=65-66>
   > "what amounts to an absolute duty to guarantee safety may not be extended to establish a right of recovery not envisioned by the Legislature [...] Labor Law § 240 is a "self-executing statute” containing specific standards with which owners and contractors must comply (Long v Forest-Fehlhaber, 55 NY2d 154, 160; see also, Monroe v City of New York, 67 AD2d 89). The duty is nondelegable and is not diminished by contributory fault (1 NY PJI2d 502)."
 
-**Note 9291**
+**Note 9289**
 
 - Court decision: Bland v Manocherian, 66 NY2d 452, 464 (1985) (Titone, J., dissenting), 66 NY2d at 464. <https://app.midpage.ai/document/bland-v-manocherian-5537121>
 
@@ -2702,102 +2679,102 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 ## Appendix E: The fifteen cases
 
-**Note 9292**
+**Note 9290**
 
 - Report or study: Manhattan District Attorney and NYC DOI, “DA Vance, Partners Announce Criminal Charges in Multimillion Dollar Wage Theft and Insurance Fraud Case” (May 16, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/may/ParksideandAffinity_ManDARelease_51618.pdf>
 
-**Note 9293**
+**Note 9291**
 
 - Report or study: Manhattan District Attorney, with NYS DOL and DOI, “Construction Company Pleads Guilty to Manslaughter, Pays Full Restitution to Workers” (July 13, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_SSCHighrise_7132018.pdf>
 
-**Note 9294**
+**Note 9292**
 
 - Report or study: Manhattan District Attorney, with DOI, “Another Construction Company Indicted for Wage Theft, Insurance Fraud” (July 25, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_crv_precast_construction_72518.pdf>
 
-**Note 9295**
+**Note 9293**
 
 - Report or study: Manhattan District Attorney, NYC DOI and NYS Inspector General, indictment of an unlicensed labor broker (Sept. 5, 2019). <https://www.nyc.gov/assets/doi/press-releases/2019/sep/2019-09-05-SouthsideRelease.pdf>
 - Report or study: Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/Almonte%20Sentencing%20Release.pdf>
 
+**Note 9294**
+
+- Report or study: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
+
+**Note 9295**
+
+- Report or study: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
+
 **Note 9296**
-
-- Report or study: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
-
-**Note 9297**
-
-- Report or study: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
-
-**Note 9298**
 
 - Report or study: Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/October/10.14.22%20Dragonetti%20Brothers%20Plea%20Sentencing.pdf>
 
-**Note 9299**
+**Note 9297**
 
 - Report or study: NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/January/02Consolidated01.14.2022.pdf>
 
-**Note 9300**
+**Note 9298**
 
 - Report or study: Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023). <https://manhattanda.org/d-a-bragg-announces-jail-sentence-400k-restitution-for-payroll-insurance-fraud-scheme/>
 
-**Note 9301**
+**Note 9299**
 
 - Report or study: Manhattan District Attorney, “D.A. Bragg Announces Prison Sentences in Multi-Million Dollar Insurance Fraud; Returns $7.75M to NYSIF” (Dec. 14, 2023). <https://www.manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
 
-**Note 9302**
+**Note 9300**
 
 - Report or study: Manhattan District Attorney, “D.A. Bragg Announces Indictments in Wide-Ranging Construction Industry Fraud Scheme” (May 2, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/5.2.23%20Construction%20Fraud%20Rackets.pdf>
 - Report or study: Manhattan District Attorney, guilty plea of an executive and company in a wide-ranging construction fraud (Jan. 9, 2024). <https://www.nyc.gov/assets/doi/press-releases/2024/January/DANYConstructionFraud1.09.2024.pdf>
 
-**Note 9303**
+**Note 9301**
 
 - Report or study: Manhattan District Attorney, indictment of construction companies for fraud (Sept. 12, 2025); allegations only. <https://www.nyc.gov/assets/bic/downloads/pdf/pr/dany-pr-constructioncompanies-indictionforfraud-millions-sep2025.pdf>
 
-**Note 9304**
+**Note 9302**
 
 - Report or study: Insurance Journal, “Construction Firm Owner Pleads Guilty to $600K Workers’ Compensation Fraud” (Dec. 4, 2025), reporting a Nassau County District Attorney case. <https://www.insurancejournal.com/news/east/2025/12/04/849862.htm>
 
-**Note 9305**
+**Note 9303**
 
 - Report or study: U.S. District Court, E.D.N.Y., No. 24-cv-5033, opinions of June 19 and Sept. 16, 2025
 - Report or study: U.S. Court of Appeals, 2d Cir., No. 25-2560, summary order, July 22, 2026
 
-**Note 9306**
+**Note 9304**
 
 - Report or study: E.D.N.Y., No. 24-cv-6259, opinion, Sept. 29, 2026
 
-**Note 9307**
+**Note 9305**
 
 - Report or study: E.D.N.Y., No. 24-cv-1549, opinion, Mar. 11, 2026, and docket
 
-**Note 9308**
+**Note 9306**
 
 - Report or study: E.D.N.Y., No. 25-cv-3386, opinion, Feb. 18, 2026
 - Report or study: 2d Cir., No. 26-682
 
-**Note 9309**
+**Note 9307**
 
 - Report or study: E.D.N.Y., No. 25-cv-300, docket
 
-**Note 9310**
+**Note 9308**
 
 - Report or study: E.D.N.Y., No. 24-cv-7969, docket
 
-**Note 9311**
+**Note 9309**
 
 - Report or study: E.D.N.Y., No. 26-cv-470, complaint, Jan. 27, 2026, amended July 13, 2026, and docket
 
-**Note 9312**
+**Note 9310**
 
 - Report or study: U.S. District Court, S.D.N.Y., No. 26-cv-9232, order, Oct. 27, 2026, and docket
 
-**Note 9313**
+**Note 9311**
 
 - Report or study: S.D.N.Y., No. 23-cv-9100, opinion, Sept. 8, 2026
 
-**Note 9314**
+**Note 9312**
 
 - Report or study: S.D.N.Y., No. 26-cv-8753, complaint, Oct. 4, 2026, and NYC Law Department release, Oct. 5, 2026
 
-**Note 9315**
+**Note 9313**
 
 - Report or study: Sup. Ct. N.Y. County, Index No. 455658/2026, complaint, Dec. 7, 2026

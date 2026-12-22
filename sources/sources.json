@@ -1,6 +1,6 @@
 {
- "built": "21 Dec 2026 20:52 UTC",
- "updated": "December 21, 2026",
+ "built": "22 Dec 2026 16:55 UTC",
+ "updated": "December 22, 2026",
  "rows": [
   {
    "part": "Chapter 1",
@@ -6209,102 +6209,6 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "1222",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "Geddes, Park & Zhang (2026), Strict liability and moral hazard",
-   "citation": "R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), abstract; Table 4, p. 7; Table 5, p. 9; p. 10 / Table 1, pp. 3-4; fn 8",
-   "url": "https://doi.org/10.1016/j.irle.2026.106361",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9278",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "Geddes, Park & Zhang, Table 4, p. 7: 2.24, 2.69, 2.16 and 1.96 fewer in Illinois relative to New York",
-   "citation": "Geddes, Park & Zhang, Table 4, p. 7: 2.24, 2.69, 2.16 and 1.96 fewer in Illinois relative to New York",
-   "url": "",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9278",
-   "seq": 2,
-   "kind": "Report or study",
-   "title": "Section 5.2: “a reduction of 2.2 per 100,000 all-industry workers”",
-   "citation": "Section 5.2: “a reduction of 2.2 per 100,000 all-industry workers”",
-   "url": "",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9278",
-   "seq": 3,
-   "kind": "Report or study",
-   "title": "Table 3, 1992-2021 averages: Illinois 5.47, New York 4.87",
-   "citation": "Table 3, 1992-2021 averages: Illinois 5.47, New York 4.87",
-   "url": "",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "1229",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "Geddes, Park & Zhang (2026), Strict liability and moral hazard",
-   "citation": "R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), p. 2; Table 3; Figs. 2-5; App. A-B; pp. 10-11; acknowledgments / Table 1, pp. 3-4; fn 8; Data and code for Geddes, Park & Zhang (2026), dataset dxbm93ddc4 v1",
-   "url": "https://doi.org/10.1016/j.irle.2026.106361",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9285",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "The study can’t tell whether workers or employers became more careful",
-   "citation": "The study can’t tell whether workers or employers became more careful",
-   "url": "",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "1243",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "Geddes, Park & Zhang (2026), Strict liability and moral hazard",
-   "citation": "R. Richard Geddes, Yeonkyeong Gina Park & Kunqi Zhang, Strict liability and moral hazard: Evidence from New York's Scaffold law, 88 Int'l Rev. L. & Econ. 106361 (2026), p. 2; Table 3; Figs. 2-5; App. A-B; pp. 10-11; acknowledgments / Table 1, pp. 3-4; fn 8; Data and code for Geddes, Park & Zhang (2026), dataset dxbm93ddc4 v1",
-   "url": "https://doi.org/10.1016/j.irle.2026.106361",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "1243",
-   "seq": 2,
-   "kind": "Report or study",
-   "title": "Rockefeller Institute (2013), The Costs of Labor Law 240",
-   "citation": "The Costs of Labor Law 240 on New York's Economy and Public Infrastructure (Final Report to the New York Civil Justice Institute)",
-   "url": "https://static1.squarespace.com/static/5f7b782ef3c6c00939cc2381/t/5f7c7d313510c16a7078eea6/1601994034143/Final+Report+-+NYCCJI+++January+2014+RIG+%281%29.pdf",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
    "note": "1236",
    "seq": 1,
    "kind": "Report or study",
@@ -6377,7 +6281,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9279",
+   "note": "9278",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYCOSH, Deadly Skyline (2026)",
@@ -6533,7 +6437,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9280",
+   "note": "9279",
    "seq": 1,
    "kind": "Government document",
    "title": "NYC DOB, Construction Related Injuries and Fatalities, as of December 31, 2024",
@@ -6593,7 +6497,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9281",
+   "note": "9280",
    "seq": 1,
    "kind": "Report or study",
    "title": "A conclusion we drew: two studies would tell us more: rerun the Illinois study’s code on construction fall deaths alone, against more states than New York",
@@ -6605,7 +6509,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9281",
+   "note": "9280",
    "seq": 2,
    "kind": "Report or study",
    "title": "And compare uninsured-employer claims in New York City with northern New Jersey, which shares the labor market but not the statute",
@@ -6749,7 +6653,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9282",
+   "note": "9281",
    "seq": 1,
    "kind": "Report or study",
    "title": "1296",
@@ -6761,7 +6665,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9282",
+   "note": "9281",
    "seq": 2,
    "kind": "Court decision",
    "title": "Blake, 1 NY3d at 285-286",
@@ -6773,7 +6677,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9283",
+   "note": "9282",
    "seq": 1,
    "kind": "Report or study",
    "title": "Saturday Night Live, NBC, Oct. 14, 2023, monologue, at 3:22-3:44",
@@ -6785,7 +6689,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9284",
+   "note": "9283",
    "seq": 1,
    "kind": "Report or study",
    "title": "NBC News, Jan. 2022",
@@ -7037,7 +6941,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9286",
+   "note": "9284",
    "seq": 1,
    "kind": "Report or study",
    "title": "Report to the Legislature by the Commission appointed under chapter 518 of the Laws of 1909, 1911, pp 5-6",
@@ -7241,7 +7145,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9287",
+   "note": "9285",
    "seq": 1,
    "kind": "Report or study",
    "title": "Judicial Conference report to the 1975 Legislature, comments (a) and (e), Legis Doc No. 90 (1976) at 240, 242",
@@ -7505,7 +7409,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9288",
+   "note": "9286",
    "seq": 1,
    "kind": "Bill",
    "title": "Assembly Bill A. 2303 (2025-2026 Reg. Sess.), bill text",
@@ -8297,7 +8201,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9289",
+   "note": "9287",
    "seq": 1,
    "kind": "Court decision",
    "title": "Rodriguez v City of New York, 31 NY3d 312 (2018), quoting Desrosiers, 30 NY3d 488, 491 (2017), and Brooklyn Union Gas Co., 41 NY2d 84, 90 (1976)",
@@ -8369,7 +8273,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9290",
+   "note": "9288",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYCLA, statement of 6 Nov 2014",
@@ -9413,7 +9317,7 @@
   {
    "part": "Appendix B",
    "chapter_title": "The courts, 1897 to 2026: the long form",
-   "note": "9291",
+   "note": "9289",
    "seq": 1,
    "kind": "Court decision",
    "title": "Bland v Manocherian (1985) (Titone, J., dissenting)",
@@ -10685,7 +10589,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9292",
+   "note": "9290",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney and NYC DOI, “DA Vance, Partners Announce Criminal Charges in Multimillion Dollar Wage Theft and Insurance Fraud Case” (May 16, 2018)",
@@ -10697,7 +10601,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9293",
+   "note": "9291",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, with NYS DOL and DOI, “Construction Company Pleads Guilty to Manslaughter, Pays Full Restitution to Workers” (July 13, 2018)",
@@ -10709,7 +10613,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9294",
+   "note": "9292",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, with DOI, “Another Construction Company Indicted for Wage Theft, Insurance Fraud” (July 25, 2018)",
@@ -10721,7 +10625,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9295",
+   "note": "9293",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, NYC DOI and NYS Inspector General, indictment of an unlicensed labor broker (Sept. 5, 2019)",
@@ -10733,7 +10637,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9295",
+   "note": "9293",
    "seq": 2,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023)",
@@ -10745,31 +10649,31 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
+   "note": "9294",
+   "seq": 1,
+   "kind": "Report or study",
+   "title": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
+   "citation": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
+   "url": "https://queensda.org/?p=4166",
+   "pin": "",
+   "passage": ""
+  },
+  {
+   "part": "Appendix E",
+   "chapter_title": "The fifteen cases",
+   "note": "9295",
+   "seq": 1,
+   "kind": "Report or study",
+   "title": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
+   "citation": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
+   "url": "https://queensda.org/?p=4166",
+   "pin": "",
+   "passage": ""
+  },
+  {
+   "part": "Appendix E",
+   "chapter_title": "The fifteen cases",
    "note": "9296",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
-   "citation": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
-   "url": "https://queensda.org/?p=4166",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Appendix E",
-   "chapter_title": "The fifteen cases",
-   "note": "9297",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
-   "citation": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
-   "url": "https://queensda.org/?p=4166",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Appendix E",
-   "chapter_title": "The fifteen cases",
-   "note": "9298",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022)",
@@ -10781,7 +10685,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9299",
+   "note": "9297",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022)",
@@ -10793,7 +10697,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9300",
+   "note": "9298",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023)",
@@ -10805,7 +10709,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9301",
+   "note": "9299",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, “D.A. Bragg Announces Prison Sentences in Multi-Million Dollar Insurance Fraud; Returns $7.75M to NYSIF” (Dec. 14, 2023)",
@@ -10817,7 +10721,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9302",
+   "note": "9300",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, “D.A. Bragg Announces Indictments in Wide-Ranging Construction Industry Fraud Scheme” (May 2, 2023)",
@@ -10829,7 +10733,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9302",
+   "note": "9300",
    "seq": 2,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, guilty plea of an executive and company in a wide-ranging construction fraud (Jan. 9, 2024)",
@@ -10841,7 +10745,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9303",
+   "note": "9301",
    "seq": 1,
    "kind": "Report or study",
    "title": "Manhattan District Attorney, indictment of construction companies for fraud (Sept. 12, 2025); allegations only",
@@ -10853,7 +10757,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9304",
+   "note": "9302",
    "seq": 1,
    "kind": "Report or study",
    "title": "Insurance Journal, “Construction Firm Owner Pleads Guilty to $600K Workers’ Compensation Fraud” (Dec. 4, 2025), reporting a Nassau County District Attorney case",
@@ -10865,7 +10769,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9305",
+   "note": "9303",
    "seq": 1,
    "kind": "Report or study",
    "title": "U.S. District Court, E.D.N.Y., No. 24-cv-5033, opinions of June 19 and Sept. 16, 2025",
@@ -10877,7 +10781,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9305",
+   "note": "9303",
    "seq": 2,
    "kind": "Report or study",
    "title": "U.S. Court of Appeals, 2d Cir., No. 25-2560, summary order, July 22, 2026",
@@ -10889,7 +10793,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9306",
+   "note": "9304",
    "seq": 1,
    "kind": "Report or study",
    "title": "E.D.N.Y., No. 24-cv-6259, opinion, Sept. 29, 2026",
@@ -10901,7 +10805,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9307",
+   "note": "9305",
    "seq": 1,
    "kind": "Report or study",
    "title": "E.D.N.Y., No. 24-cv-1549, opinion, Mar. 11, 2026, and docket",
@@ -10913,7 +10817,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9308",
+   "note": "9306",
    "seq": 1,
    "kind": "Report or study",
    "title": "E.D.N.Y., No. 25-cv-3386, opinion, Feb. 18, 2026",
@@ -10925,7 +10829,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9308",
+   "note": "9306",
    "seq": 2,
    "kind": "Report or study",
    "title": "2d Cir., No. 26-682",
@@ -10937,7 +10841,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9309",
+   "note": "9307",
    "seq": 1,
    "kind": "Report or study",
    "title": "E.D.N.Y., No. 25-cv-300, docket",
@@ -10949,7 +10853,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9310",
+   "note": "9308",
    "seq": 1,
    "kind": "Report or study",
    "title": "E.D.N.Y., No. 24-cv-7969, docket",
@@ -10961,7 +10865,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9311",
+   "note": "9309",
    "seq": 1,
    "kind": "Report or study",
    "title": "E.D.N.Y., No. 26-cv-470, complaint, Jan. 27, 2026, amended July 13, 2026, and docket",
@@ -10973,7 +10877,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9312",
+   "note": "9310",
    "seq": 1,
    "kind": "Report or study",
    "title": "U.S. District Court, S.D.N.Y., No. 26-cv-9232, order, Oct. 27, 2026, and docket",
@@ -10985,7 +10889,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9313",
+   "note": "9311",
    "seq": 1,
    "kind": "Report or study",
    "title": "S.D.N.Y., No. 23-cv-9100, opinion, Sept. 8, 2026",
@@ -10997,7 +10901,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9314",
+   "note": "9312",
    "seq": 1,
    "kind": "Report or study",
    "title": "S.D.N.Y., No. 26-cv-8753, complaint, Oct. 4, 2026, and NYC Law Department release, Oct. 5, 2026",
@@ -11009,7 +10913,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9315",
+   "note": "9313",
    "seq": 1,
    "kind": "Report or study",
    "title": "Sup. Ct. N.Y. County, Index No. 455658/2026, complaint, Dec. 7, 2026",

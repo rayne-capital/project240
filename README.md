@@ -1,6 +1,6 @@
 # Project 240: the open record on New York's Scaffold Law
 
-Home: https://github.com/rayne-capital/project240
+Read the report: https://project240.org
 
 This is the research behind *Project 240*, the rayne research report on New York Labor Law § 240(1). It holds every source the report cites, the government data, the court record, the history of the statute, and the small programs that rebuild our numbers.
 

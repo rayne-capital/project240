@@ -1,10 +1,10 @@
 group,value,affirmed,modified,reversed,other,decisions
-department,AD1,596,474,253,3,1326
-department,AD2,628,393,289,0,1310
+department,AD1,588,461,250,3,1302
+department,AD2,628,391,289,0,1308
 department,AD3,193,26,138,0,357
-department,AD4,265,295,145,21,726
+department,AD4,242,265,134,16,657
 department,AD-unknown,29,9,9,3,50
-period,1985-2009,884,562,479,5,1930
-period,2010-2026,706,543,310,5,1564
-period,unknown,121,92,45,17,275
-all,all,1711,1197,834,27,3769
+period,1985-2009,883,557,478,5,1923
+period,2010-2026,701,536,310,5,1552
+period,unknown,96,59,32,12,199
+all,all,1680,1152,820,22,3674

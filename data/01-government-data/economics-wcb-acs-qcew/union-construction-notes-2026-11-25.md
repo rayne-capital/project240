@@ -163,7 +163,7 @@ year,state,membership_pct,coverage_pct,sample_n,source_url
 - **Not covered.** Rates broken out by NY region (NYC versus upstate) are not on unionstats. Getting them would require CPS microdata (IPUMS CPS or the BLS OGR files) with the metro-area codes.
 
 ### Related secondary sources seen (not used for numbers)
-- ABC Newsline, "State-by-State Construction Union and Nonunion Data Now Available" (2020 data). It reports the U.S. construction rate as 12.7% and points to unionstats Table II. https://www.abc.org/DesktopModules/SunBlog/Handlers/Print.aspx?id=18539
+- ABC Newsline, "State-by-State Construction Union and Nonunion Data Now Available" (2020 data). It reports the U.S. construction rate as 12.7% and points to unionstats Table II. The ABC page is no longer online; the data it points to is at https://www.unionstats.com/
 - ABC Empire State Chapter, "80% of New York Construction Workers Do Not Belong to a Union" (2024-01-29). It uses unionstats 2023 data. https://www.abcnys.org/ny-construction-workforce/
 
 Counts of H-2B construction positions by state are in `h2b-construction-by-state.md`.

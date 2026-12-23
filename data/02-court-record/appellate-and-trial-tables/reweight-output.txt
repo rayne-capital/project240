@@ -1,2 +1,2 @@
-department share of decisions (1985-2009, 2012-2026): {'AD1': (24.4, 50.4), 'AD2': (35.3, 35.3), 'AD3': (14.5, 4.0), 'AD4': (23.7, 9.9), 'AD?': (2.2, 0.4)}
-2012-2026 shares at 1985-2009 department mix: {'L_share_of_classified': 37.9, 'D_share_of_classified': 29.1}
+department share of decisions (1985-2009, 2012-2026): {'AD1': (24.2, 50.3), 'AD2': (35.4, 35.5), 'AD3': (14.5, 4.0), 'AD4': (23.7, 9.9), 'AD?': (2.2, 0.4)}
+2012-2026 shares at 1985-2009 department mix: {'L_share_of_classified': 38.1, 'D_share_of_classified': 28.7}

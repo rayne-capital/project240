@@ -2,7 +2,7 @@
 
 Read the report: https://project240.org
 
-This is the research behind *Project 240*, the rayne research report on New York Labor Law § 240(1). It holds every source the report cites, the government data, the court record, the history of the statute, and the small programs that rebuild our numbers.
+This is the research behind *Project 240*, the rayne research report on New York Labor Law § 240(1). It lists every source the report cites, and holds the government data, the court record, the history of the statute, and the small programs that rebuild our numbers.
 
 None of it is proprietary. It was made to be used by defense counsel, plaintiffs' counsel, judges, legislators, insurers, scholars, reporters, and anyone who wants to test what we found or go further. Take it, check it, build on it. If you find an error, tell us.
 
@@ -10,7 +10,7 @@ None of it is proprietary. It was made to be used by defense counsel, plaintiffs
 
 | If you want to... | Look here |
 |---|---|
-| Check the source behind a sentence in the report | **sources/SOURCES.md** lists every source note, chapter by chapter, with the citation, the page, a link and the quoted passage. The same list as a spreadsheet: **sources/sources.csv**. One line per document: **sources/documents.csv**. |
+| Check the source behind a sentence in the report | **sources/SOURCES.md** lists every source note, chapter by chapter, with the citation, the page, a link where there is one, and the quoted passage for most court decisions and statutes. The same list as a spreadsheet: **sources/sources.csv**. One line per document: **sources/documents.csv**. |
 | Find the data behind a figure marked "Our own research" | **data/OUR-RESEARCH-MAP.md** |
 | Re-run the government figures yourself | The program in **data/06-replication/replicate/** pulls the public workers' comp, Census and Labor Department data again and compares it to the numbers we published. |
 | Study the case law | **data/02-court-record/** (appellate decisions, Court of Appeals votes) and **data/03-legal-history/** (every version of the statute since 1885, the leading cases, the Legislature's bills) |

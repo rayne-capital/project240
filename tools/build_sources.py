@@ -1,7 +1,7 @@
-"""Build the Project 240 source index from the review site's data.js.
+"""Build the Project 240 source index from the report website's data.js.
 
 Usage: python3 build_sources.py <data.js or decoded .json> <out_dir>
-Re-run after the final chapter text is live so the index matches it.
+Re-run after each update to the report so the index matches it.
 """
 import base64, csv, gzip, html, json, re, sys, collections, os
 
@@ -61,7 +61,7 @@ with open(os.path.join(out, "documents.csv"), "w", newline="", encoding="utf-8")
 
 def esc(t): return t.replace("|", "\\|").replace("\n", " ")
 L = [f"# Project 240: sources by chapter\n",
-     f"Built from the review site as of {d.get('updated')} (build {d.get('built')}). "
+     f"Built from the report website as of {d.get('updated')} (build {d.get('built')}). "
      f"{len(set(n for _, n in order))} source notes, {len(rows)} source entries, {len(docs)} distinct documents.\n",
      "Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* "
      "are Project 240's own work; the data and method behind them are in `data/`.\n"]

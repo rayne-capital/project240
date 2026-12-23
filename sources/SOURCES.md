@@ -1,6 +1,6 @@
 # Project 240: sources by chapter
 
-Built from the review site as of December 22, 2026 (build 22 Dec 2026 16:55 UTC). 394 source notes, 910 source entries, 496 distinct documents.
+Built from the report website as of December 22, 2026 (build 23 Dec 2026 01:32 UTC). 394 source notes, 910 source entries, 496 distinct documents.
 
 Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* are Project 240's own work; the data and method behind them are in `data/`.
 
@@ -463,7 +463,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
   > "The due process claims were not stated in the complaint and were not considered by the magistrate judge; they were raised for the first time in the objections to the report and recommendation, and the district court did not address them. Because we consider such issues “only when necessary to avoid manifest injustice, or where there is some extraordinary need,” and because BBNY has not demonstrated manifest injustice or extraordinary need, we decline to consider them here."
 - Court decision: Businesses for a Better N.Y. v Smith, No. 1:09-cv-00891, 2010 WL 3703693 (WDNY Sept. 16, 2010), slip op., Conclusion (no reporter pages). <https://app.midpage.ai/document/businesses-for-a-better-new-1000017614461?lines=58-60>
   > "Because plaintiffs’ claims could have been raised in connection with the prior case, claim preclusion applies and the defendants' motion to dismiss must be granted."
-- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 - Court decision: Zimmer v Chemung County Performing Arts, 65 NY2d 513, 527 (Wachtler, C.J., dissenting) (1985), 65 NY2d at 527. <https://app.midpage.ai/document/zimmer-v-chemung-county-performing-2583743?lines=102-105>
   > "I believe the imposition of such liability, predicated upon generalized expressions of legislative intent, taken out of context, is an unwarranted usurpation of the legislative function by this court with which I cannot concur."
@@ -473,14 +473,14 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 141**
 
-- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 
 **Note 142**
 
 - Court decision: Cohen v State of New York, 94 NY2d 1, 11 (1999) (quoting Bourquin v Cuomo, 85 NY2d 781, 784 [1995]), 94 NY2d at 11. <https://app.midpage.ai/document/cohen-v-state-of-ny-2230136?lines=62-62>
   > "Article III, § 1, plainly declares: "The legislative power of this state shall be vested in the senate and assembly," which traditionally requires "that the Legislature make the critical policy decisions" (Bourquin v Cuomo, 85 NY2d 781, 784 ...)."
-- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 
 **Note 143**
@@ -584,11 +584,11 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 578**
 
-- Our own research: Project 240's coded set of New York appellate decisions citing Labor Law § 240(1) or § 241(6), 1985-2026 (6,568 decisions; 3,769 Appellate Division § 240(1) summary-judgment decisions, 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Whether a decision discusses the worker's negligence is identified from terms in its summary and was not separately checked. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of New York appellate decisions citing Labor Law § 240(1) or § 241(6), 1985-2026 (6,568 records; 3,674 Appellate Division § 240(1) summary-judgment decisions, 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Whether a decision discusses the worker's negligence is identified from terms in its summary and was not separately checked. Full method in Appendix C; data set on request.
 
 **Note 597**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,326 First Department and 1,310 Second Department decisions (3,769 statewide; 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 425 classified decisions whose summaries mention sole proximate cause, 44 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 44 were not read in full. Across all 1,055 classified dismissals, 47 summaries (44 sole proximate cause, 3 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 405 classified decisions whose summaries mention sole proximate cause, 42 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 42 were not read in full. Across all 1,030 classified dismissals, 44 summaries (42 sole proximate cause, 2 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.
 
 **Note 9100**
 
@@ -597,7 +597,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 591**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,326 First Department and 1,310 Second Department decisions (3,769 statewide; 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Full method in Appendix C; data set on request.
 
 
 ## Chapter 5: Let’s play a game. What would you do?
@@ -754,7 +754,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
   > "The JETF conducted 12 sweeps of construction sites in New York State in 2013."
 - Report or study: NYS Department of Labor, Annual Report of the Joint Enforcement Task Force on Employee Misclassification (Feb. 1, 2015). <https://dol.ny.gov/annual-report-joint-enforcement-task-force-employee-misclassification-february-1-2015>
   > "identified nearly 26,000 instances of employee misclassification [...] discovered nearly $316 million in unreported wages [...] discovered nearly $2.1 billion in unreported wages [...] DOL UI issued 40 employee determinations utilizing the employment tests under the Construction Industry Fair Play Act."
-- Government document: New York State, "About the Task Force" (web page): on July 21, 2016 the Governor announced the Joint Task Force on Employee Misclassification and Worker Exploitation, merging three task forces including the Joint Enforcement Task Force on Employee Misclassification. <https://www.ny.gov/task-force-combat-worker-exploitation>
+- Government document: New York State, "About the Task Force" (web page): on July 21, 2016 the Governor announced the Joint Task Force on Employee Misclassification and Worker Exploitation, merging three task forces including the Joint Enforcement Task Force on Employee Misclassification. <https://web.archive.org/web/20260413143948/https://www.ny.gov/task-force-combat-worker-exploitation>
   > "announced the creation of the Joint Task Force on Employee Misclassification and Worker Exploitation"
 - Public dataset: U.S. Department of Labor, Wage and Hour Division, Low Wage, High Violation Industries (data table), Construction: compliance actions FY2013 3,709; FY2025 1,802. <https://www.dol.gov/agencies/whd/data/charts/low-wage-high-violation-industries>
 
@@ -1262,7 +1262,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 1036**
 
-- Our own research: Project 240 analysis of General Obligations Law § 5-322.1; Brooks v Judlau Contr., Inc., 11 NY3d 204; Kinney v G.W. Lisk Co., 76 NY2d 215; Burlington Ins. Co. v NYC Tr. Auth., 29 NY3d 313. Our working file: Project 240 claim ledger, entry RT01; Project 240 claim ledger, entry RT03; Project 240 claim ledger, entry RT06; Project 240 claim ledger, entry RT07
+- Our own research: Project 240 analysis of General Obligations Law § 5-322.1; Brooks v Judlau Contr., Inc., 11 NY3d 204; Kinney v G.W. Lisk Co., 76 NY2d 215; Burlington Ins. Co. v NYC Tr. Auth., 29 NY3d 313.
 
 **Note 9231**
 
@@ -1437,7 +1437,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9255**
 
 - Report or study: NYSIF 2015 Annual Report, Statement of Surplus, p. 12 (balance at December 31, 2013, $3,590,711 thousand), and Financial Highlights (2013 net written premium $2.2 billion), p. 12
-- Report or study: DFS, Report on Examination of the State Insurance Fund as of Dec. 31, 2014, p. 7
+- Report or study: DFS, Report on Examination of the State Insurance Fund as of Dec. 31, 2014, p. 6
 - Government document: New York State Department of Financial Services, Report on Examination of the SIF Workers' Compensation Fund as of December 31, 2014: direct premiums written 2013 $2,283,286,622. <https://www.dfs.ny.gov/system/files/documents/2021/11/36102f14.pdf>
 
 **Note 9256**
@@ -1454,7 +1454,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: NYSIF, 2020 Annual Report, statutory statements: surplus $8,205,020 thousand (2019) and $8,953,538 thousand (2020); net written premium $1,996,372 thousand (2019) and $1,610,727 thousand (2020). <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2020AnnualReport.pdf>
 - Report or study: NYSIF, 2023 Annual Report, statutory statements: surplus $9,735,429 thousand at January 1, 2022 (end of 2021), $9,667,456 thousand (2022) and $10,451,551 thousand (2023); net written premium $1,565,502 thousand (2022) and $1,711,534 thousand (2023). <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/Annual-Report_2023_F_SECURE.pdf>
 - Report or study: NYSIF, 2025 Annual Report, Financial Highlights and statutory statements: surplus $11,407,165 thousand (2024) and $12,267,594 thousand (2025); net written premium $1,690,272 thousand (2024) and $1,604,770 thousand (2025). <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
-- Our own research: Our arithmetic from the reports above: $12,267,594K / $3,590,711K = 3.42 times (up about 240%); $1,604,770K / about $2.2B = 0.73 (down about 27%). 2021 premium is not in the reports on file.
+- Our own research: Our arithmetic from the reports above: $12,267,594K / $3,590,711K = 3.42 times (up about 240%); $1,604,770K / $2,283,287K (2013 direct premium written, DFS exam p. 6; NYSIF writes direct, so direct equals net) = 0.70 (down about 30%). 2021 premium is not in the reports on file.
 
 **Note 9257**
 
@@ -1585,8 +1585,8 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Report or study: The Costs of Labor Law 240 on New York's Economy and Public Infrastructure (Final Report to the New York Civil Justice Institute), Table 8, p. 16 (fatal falls per 100,000 construction workers, rows 1992-1995 and 2006-2011); narrative p. 18, p. 18. <https://static1.squarespace.com/static/5f7b782ef3c6c00939cc2381/t/5f7c7d313510c16a7078eea6/1601994034143/Final+Report+-+NYCCJI+++January+2014+RIG+%281%29.pdf>
   > "Considering the entire period, Illinois fatal falls in construction have fallen from an average of 8.92 per 100,000 construction workers to an average of 4.56 from 2006 to 2011. In New York, by contrast, fatal fall injuries decreased at a much lower rate. They fell from an average of 7.25 for 1992 to 1995, to 7.41 for 1996 to 2005, to 5.95 for 2006 to 2011."
-- News: Casey Seiler, "Documents: Read disputed Scaffold Law report, more", Times Union Capitol Confidential blog, funding: $82,800 from the New York Civil Justice Institute. <https://blog.timesunion.com/capitol/archives/211558/documents-read-disputed-scaffold-law-report-more/>
-- News: Times Union, Capitol Confidential blog (2014), on the Rockefeller Institute's partial withdrawal of the report's safety analysis. <https://blog.timesunion.com/capitol/archives/211729/scaffold-law-opponent-files-foil-request-over-colleges-backtracking-on-study/>
+- News: Casey Seiler, "Documents: Read disputed Scaffold Law report, more", Times Union Capitol Confidential blog, funding: $82,800 from the New York Civil Justice Institute. <https://web.archive.org/web/20250702225331/https://blog.timesunion.com/capitol/archives/211558/documents-read-disputed-scaffold-law-report-more/>
+- News: Times Union, Capitol Confidential blog (2014), on the Rockefeller Institute's partial withdrawal of the report's safety analysis. <https://web.archive.org/web/20181122190915/https://blog.timesunion.com/capitol/archives/211729/scaffold-law-opponent-files-foil-request-over-colleges-backtracking-on-study/>
   > "as the SUNY institute distances itself from parts of the study … the Rockefeller Institute’s director, Thomas Gais … telling the Chronicle of Higher Education on April 28 that the analysis had issues"
 
 **Note 9277**
@@ -1837,7 +1837,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9285**
 
-- Report or study: Judicial Conference report to the 1975 Legislature, comments (a) and (e), Legis Doc No. 90 (1976) at 240, 242. <https://ncjrs.gov/pdffiles1/Digitization/42768NCJRS.pdf>
+- Report or study: Judicial Conference report to the 1975 Legislature, comments (a) and (e), Legis Doc No. 90 (1976) at 240, 242. <https://www.ojp.gov/pdffiles1/Digitization/42768NCJRS.pdf>
 
 **Note 482**
 
@@ -2309,7 +2309,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 425**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 3,769 decisions statewide, 3,481 classified. Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Accident type (ladder, scaffold, falling object) is identified from terms in the summary; a hand check found it correct in 30 of 32. This figure: falling-object decisions, 1985-2009 against 2012-2026. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 3,674 decisions statewide, 3,398 classified. Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Accident type (ladder, scaffold, falling object) is identified from terms in the summary; a hand check found it correct in 30 of 32. This figure: falling-object decisions, 1985-2009 against 2012-2026. Full method in Appendix C; data set on request.
 - Court decision: Runner v New York Stock Exch., Inc., 13 NY3d 599, 603 (2009), 13 NY3d at 603. <https://app.midpage.ai/document/runner-v-new-york-stock-2560467?lines=17-17>
   > "Rather, the single decisive question is whether plaintiffs injuries were the direct consequence of a failure to provide adequate protection against a risk arising from a physically significant elevation differential."
 - Court decision: Wilinski v 334 E. 92nd Hous. Dev. Fund Corp., 18 NY3d 1, 10 (2011), 18 NY3d at 10. <https://app.midpage.ai/document/wilinski-v-334-east-92nd-5487086?lines=75-82>
@@ -2467,7 +2467,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
   > "The due process claims were not stated in the complaint and were not considered by the magistrate judge; they were raised for the first time in the objections to the report and recommendation, and the district court did not address them. Because we consider such issues “only when necessary to avoid manifest injustice, or where there is some extraordinary need,” and because BBNY has not demonstrated manifest injustice or extraordinary need, we decline to consider them here."
 - Court decision: Businesses for a Better N.Y. v Smith, No. 1:09-cv-00891, 2010 WL 3703693 (WDNY Sept. 16, 2010), slip op., Conclusion (no reporter pages). <https://app.midpage.ai/document/businesses-for-a-better-new-1000017614461?lines=58-60>
   > "Because plaintiffs’ claims could have been raised in connection with the prior case, claim preclusion applies and the defendants' motion to dismiss must be granted."
-- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 - Court decision: Zimmer v Chemung County Performing Arts, 65 NY2d 513, 527 (Wachtler, C.J., dissenting) (1985), 65 NY2d at 527. <https://app.midpage.ai/document/zimmer-v-chemung-county-performing-2583743?lines=102-105>
   > "I believe the imposition of such liability, predicated upon generalized expressions of legislative intent, taken out of context, is an unwarranted usurpation of the legislative function by this court with which I cannot concur."
@@ -2477,14 +2477,14 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 141**
 
-- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 
 **Note 142**
 
 - Court decision: Cohen v State of New York, 94 NY2d 1, 11 (1999) (quoting Bourquin v Cuomo, 85 NY2d 781, 784 [1995]), 94 NY2d at 11. <https://app.midpage.ai/document/cohen-v-state-of-ny-2230136?lines=62-62>
   > "Article III, § 1, plainly declares: "The legislative power of this state shall be vested in the senate and assembly," which traditionally requires "that the Legislature make the critical policy decisions" (Bourquin v Cuomo, 85 NY2d 781, 784 ...)."
-- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 
 **Note 143**
@@ -2556,7 +2556,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 211**
 
-- Statute or regulation: N.Y. Const. art. III, § 1; N.Y. Const. art. I, § 6, final sentence, art. III, § 1. <https://app.midpage.ai/laws/ny-constitution/A3/A3S1-953f42>
+- Statute or regulation: N.Y. Const. art. III, § 1; N.Y. Const. art. I, § 6, final sentence, art. III, § 1. <https://www.nysenate.gov/legislation/laws/CNS/A3S1>
   > "The legislative power of this state shall be vested in the senate and assembly."
 - Court decision: Cohen v State of New York, 94 NY2d 1, 11 (1999), 94 NY2d at 11. <https://app.midpage.ai/document/cohen-v-state-of-ny-2230136?lines=62-62>
   > "Article III, § 1, plainly declares: "The legislative power of this state shall be vested in the senate and assembly," which traditionally requires "that the Legislature make the critical policy decisions" (Bourquin v Cuomo, 85 NY2d 781, 784 ...)."
@@ -2626,15 +2626,15 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 597**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,326 First Department and 1,310 Second Department decisions (3,769 statewide; 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 425 classified decisions whose summaries mention sole proximate cause, 44 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 44 were not read in full. Across all 1,055 classified dismissals, 47 summaries (44 sole proximate cause, 3 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 405 classified decisions whose summaries mention sole proximate cause, 42 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 42 were not read in full. Across all 1,030 classified dismissals, 44 summaries (42 sole proximate cause, 2 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.
 
 **Note 591**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,326 First Department and 1,310 Second Department decisions (3,769 statewide; 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Full method in Appendix C; data set on request.
 
 **Note 578**
 
-- Our own research: Project 240's coded set of New York appellate decisions citing Labor Law § 240(1) or § 241(6), 1985-2026 (6,568 decisions; 3,769 Appellate Division § 240(1) summary-judgment decisions, 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Whether a decision discusses the worker's negligence is identified from terms in its summary and was not separately checked. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of New York appellate decisions citing Labor Law § 240(1) or § 241(6), 1985-2026 (6,568 records; 3,674 Appellate Division § 240(1) summary-judgment decisions, 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Whether a decision discusses the worker's negligence is identified from terms in its summary and was not separately checked. Full method in Appendix C; data set on request.
 
 **Note 670**
 
@@ -2659,7 +2659,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 594**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,326 First Department and 1,310 Second Department decisions (3,769 statewide; 3,481 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Decade figures: classified decisions by department in 1985-94, 1995-2004, 2005-14 and 2015-26; decisions with no year (117 First Department, 50 Second Department) are excluded. Full method in Appendix C; data set on request. Accident type (ladder, scaffold, falling object) is identified from terms in the summary; a hand check found it correct in 30 of 32.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Decade figures: classified decisions by department in 1985-94, 1995-2004, 2005-14 and 2015-26; decisions with no year (107 First Department, 50 Second Department) are excluded. Full method in Appendix C; data set on request. Accident type (ladder, scaffold, falling object) is identified from terms in the summary; a hand check found it correct in 30 of 32.
 
 **Note 601**
 
@@ -2674,7 +2674,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 614**
 
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 3,769 decisions statewide, 3,481 classified. Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. This figure: classified decisions by year, summed into five-year periods. Full method in Appendix C; data set on request.
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 3,674 decisions statewide, 3,398 classified. Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. This figure: classified decisions by year, summed into five-year periods. Full method in Appendix C; data set on request.
 
 
 ## Appendix E: The fifteen cases

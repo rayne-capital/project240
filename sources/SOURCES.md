@@ -1,6 +1,6 @@
 # Project 240: sources by chapter
 
-Built from the report website as of December 22, 2026 (build 23 Dec 2026 01:45 UTC). 394 source notes, 909 source entries, 494 distinct documents.
+Built from the report website as of December 23, 2026 (build 23 Dec 2026 16:51 UTC). 393 source notes, 906 source entries, 494 distinct documents.
 
 Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* are Project 240's own work; the data and method behind them are in `data/`. An *Explanatory note* is our comment on the sources beside it.
 
@@ -102,10 +102,6 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
   > "It was against this backdrop that the Legislature adopted the 1980 amendments to Labor Law § 240 (1) and § 241, which specifically excepted "owners of one and two-family dwellings who contract for but do not direct or control the work” from the duties imposed by those statutes (L 1980, ch 670, §§ 1-4). The amendments were recommended by the Law Revision Commission, which cited this Court’s decision in Haimes v New York Tel. Co. (supra) and stated its belief that the strict liability imposed by the statutes "should not apply to owners of one and two family homes who are not in a position to know about, or provide for the responsibilities of absolute liability” (Recommendation of NY Law Rev Commn, reprinted in 1980 McKinney’s Session Laws of NY, at 1658)."
 - Court decision: Runner v New York Stock Exch., Inc., 13 NY3d 599, 603 (2009). <https://app.midpage.ai/document/runner-v-new-york-stock-2560467?lines=17-17>
   > "Rather, the single decisive question is whether plaintiffs injuries were the direct consequence of a failure to provide adequate protection against a risk arising from a physically significant elevation differential."
-
-**Note 739**
-
-- Our own research: Project 240 count of New York Supreme Court cases whose case type includes both Torts and Labor Law, by filing year and county, from New York Supreme Court case records obtained through UniCourt, a commercial court-records service. The underlying case files are court records of the New York State Unified Court System. Repeat copies removed: UniCourt holds up to two copies of some cases, the e-filing copy and a court-calendar copy. We counted both, then removed calendar copies that duplicate a case already counted, estimating the share from samples of about 50 calendar records per year, so each yearly total is within about 1 to 2%. Statewide: 2016 1,504; 2017 1,654; 2018 2,054; 2019 2,373; 2020 2,543; 2021 2,883; 2022 3,319; 2023 4,060; 2024 2,783; 2025 2,322. Five city counties: 2019 1,974; 2020 2,153; 2021 2,528; 2022 2,938; 2023 3,559; 2024 2,308; 2025 1,862. The case type covers sections 200, 240(1) and 241(6) together. Re-counted 19 Dec 2026.
 
 
 ## Chapter 2: What did the Legislature intend?
@@ -586,14 +582,14 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Our own research: Project 240's coded set of New York appellate decisions citing Labor Law § 240(1) or § 241(6), 1985-2026 (6,568 records; 3,674 Appellate Division § 240(1) summary-judgment decisions, 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Whether a decision discusses the worker's negligence is identified from terms in its summary and was not separately checked. Full method in Appendix C; data set on request.
 
-**Note 597**
-
-- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 405 classified decisions whose summaries mention sole proximate cause, 42 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 42 were not read in full. Across all 1,030 classified dismissals, 44 summaries (42 sole proximate cause, 2 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.
-
 **Note 9100**
 
 - Court decision: Runner v New York Stock Exch., Inc., 13 NY3d 599, 603 (2009), 13 NY3d at 603. <https://app.midpage.ai/document/runner-v-new-york-stock-2560467?lines=17>
   > "Rather, the single decisive question is whether plaintiffs injuries were the direct consequence of a failure to provide adequate protection against a risk arising from a physically significant elevation differential."
+
+**Note 597**
+
+- Our own research: Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 405 classified decisions whose summaries mention sole proximate cause, 42 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 42 were not read in full. Across all 1,030 classified dismissals, 44 summaries (42 sole proximate cause, 2 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.
 
 **Note 591**
 
@@ -1025,8 +1021,8 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9194**
 
-- Report or study: Construction Safety Report 2024, p. 9: incidents 1,162 in 2016, 841 in 2023, 638 in 2024
-- Explanatory note: Injuries 603, 692, 482
+- Report or study: Construction Safety Report 2024, p. 9: incidents 1,011 in 2015, 841 in 2023, 638 in 2024
+- Explanatory note: Injuries 472, 692, 482
 - Explanatory note: Deaths 12, 7, 7
 
 **Note 9195**
@@ -1192,16 +1188,12 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Explanatory note: No unit stated
 - Court decision: The 1995 tort-reform law was later struck down, and insurance prices were already coming down: Best v Taylor Mach. Works, 179 Ill 2d 367 (1997). <https://app.midpage.ai/document/best-v-taylor-machine-works-2244731>
 
-**Note 9223**
-
-- Statute or regulation: Workers' Compensation Law § 29(1). <https://www.nysenate.gov/legislation/laws/WKC/29>
-
 **Note 945**
 
 - Report or study: Aon and Chubb, New York Labor Law § 240 (c. 2021-22; Chubb OCIP/CCIP data 2011-2019), companion-claim passage. <https://www.chubb.com/content/dam/chubb-sites/chubb-com/microsites/chubb-construction/construction-safety-week/documents/NY_LL_Aon_Chubb_ADA_Fnupqm.pdf>
   > "This review also found that more than 70% of New York workers' compensation losses result in companion Labor Law § 240 claims."
 
-**Note 9224**
+**Note 9223**
 
 - Explanatory note: Chubb publishes no claim counts or method
 
@@ -1214,18 +1206,18 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - News: Big I New York, NY Work Comp Loss Costs To Fall 22% (July 27, 2026). <https://www.biginy.org/news/industry-news/ny-work-comp-loss-costs-to-fall-22/>
   > "It is the tenth consecutive year in which New York Workers' Comp loss costs have decreased."
 
-**Note 9225**
+**Note 9224**
 
 - Report or study: NYCIRB, State of the System 2026, pp. 17-18: down 21.9% on October 1, 2026. <https://www.nycirb.org/state-of-the-system/2026/state-of-the-system-2026.pdf>
 - Explanatory note: Construction comp claims per worker statewide fell 27% from 2019 to 2025, Chart 12
 - Public dataset: NYCIRB R.C. 2438 (July 28, 2017) and R.C. 2659 (July 15, 2026), Exhibit A, loss cost per $100 of payroll before markup: sidewalk-bridge scaffold (9527) $33.73 to $19.50, demolition (5701) $23.63 to $11.06, carpentry (5403) $17.27 to $11.23
 - Explanatory note: Comp rates are built from comp’s own claims, fall claims among them, net of what comp takes back from § 240 awards
 
-**Note 9242**
+**Note 9241**
 
 - Explanatory note: No public liability price series has fallen; deductibles and surplus-lines premium have risen, below
 
-**Note 9226**
+**Note 9225**
 
 - Company filing: Form 10-K: CNA FY2003
 - Company filing: Arch Capital Group Ltd., Form 10-K for fiscal year 2014 (filed Feb. 27, 2015), p. 94. <https://www.sec.gov/Archives/edgar/data/947484/000094748415000010/a201410-k.htm>
@@ -1240,22 +1232,22 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
   > "excess line policies are often more costly for insureds than policies issued by licensed insurers"
 - Public dataset: Excess Line Association of New York, Summary Report (NY taxable calendar-year premium by risk type), Construction (2300) row: 2023 $1,574,826,244; 2024 $1,743,603,111; 2025 $2,056,475,429 of $10,258,926,132 total; YTD Nov. 2026 $1,909,257,071 of $10,117,793,517, Construction (2300) row. <https://www.elany.org/market-data-and-reports/premium-transactions/summary-report>
 
-**Note 9227**
+**Note 9226**
 
 - Statute or regulation: 11 NYCRR 27.17(b)
 - Report or study: NY DFS and HCR, report under L 2021, ch 790 (Nov. 22, 2022), at 7, p. 7. <https://www.dfs.ny.gov/system/files/documents/2022/12/affordable_housing_report_insurance_20221122.pdf>
   > "their policyholders are not protected by the state guaranty fund"
 
-**Note 9228**
+**Note 9227**
 
 - Report or study: ELANY, Construction Risks in the New York Excess & Surplus Line Market, YTD Nov. 2026: 42% of the market’s primary general-liability and other bodily-injury and property-damage premium
 - Our own research: $1,909,257,071 of construction-risk premium (ELANY, YTD Nov. 2026) x 3.6% = $68.7 million
 
-**Note 9229**
+**Note 9228**
 
 - Company filing: Tower Group Int’l, Form 8-K, Ex. 10.1 (Oct. 1, 2013), exclusion 28
 
-**Note 9230**
+**Note 9229**
 
 - Court decision: 385 Third Ave. Assoc. v Metropolitan Metals Corp., 81 AD3d 475 (1st Dept 2011): the insurer owed nothing on the owner’s indemnity claim, and the subcontractor owed it anyway. <https://app.midpage.ai/document/385-third-avenue-associates-l-5813670>
 - Court decision: Total Concept Carpentry v Tower Ins. Co., 95 AD3d 411 (1st Dept 2012): an endorsement excluding “liability imposed on the additional insured by statute” left the owner and the carpentry firm uncovered on a §§ 240(1) and 241(6) suit. <https://app.midpage.ai/document/total-concept-carpentry-inc-v-5853781>
@@ -1264,7 +1256,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Our own research: Project 240 analysis of General Obligations Law § 5-322.1; Brooks v Judlau Contr., Inc., 11 NY3d 204; Kinney v G.W. Lisk Co., 76 NY2d 215; Burlington Ins. Co. v NYC Tr. Auth., 29 NY3d 313.
 
-**Note 9231**
+**Note 9230**
 
 - Court decision: Burlington Ins. Co. v NYC Tr. Auth., 29 NY3d 313, 321-322 (2017). <https://app.midpage.ai/document/the-burlington-insurance-company-v-4174590>
 
@@ -1273,7 +1265,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: Aon and Chubb, New York Labor Law § 240: Preparing for the Statute's Outsized Impact on Liability Risks, Chubb Form 17-01-0304 (Ed. 5/22), "Impact on Today's New York Liability Insurance Market", Impact on Today's New York Liability Insurance Market. <https://www.chubb.com/content/dam/chubb-sites/chubb-com/microsites/chubb-construction/construction-safety-week/documents/NY_LL_Aon_Chubb_ADA_Fnupqm.pdf>
   > "In 2014, by comparison, insureds often purchased general liability insurance with deductibles in the $500,000 range."
 
-**Note 9232**
+**Note 9231**
 
 - Report or study: Aon and Chubb
 - Explanatory note: Baldwin: the primary layer of a New York wrap-up is now commonly written at $5 million per occurrence with a $4 million deductible
@@ -1287,15 +1279,15 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: HR&A Advisors for the BTEA (Dec. 2025), Table 1 and accompanying text, p. 10, p. 10. <https://www.bteany.com/wp-content/uploads/2025/12/BTEA-Economic-Impact-of-Scaffold-Law-Memorandum-External-1.pdf>
   > "NY Insurance Cost 8%  10%  Comparative State Insurance Cost 4%  2%"
 
-**Note 9233**
+**Note 9232**
 
 - Government document: MTA Finance Committee, Staff Summary, Owner Controlled Insurance Program (OCIP III), Second Avenue Subway Phase II (Finance Committee meeting, July 27, 2026), Master pp. 25-26. <https://mta.info/document/214871>
 
-**Note 9234**
+**Note 9233**
 
 - Government document: MTA Finance Committee, Staff Summary, pp. 25-26. <https://mta.info/document/214871>
 
-**Note 9235**
+**Note 9234**
 
 - Government document: MTA Finance Committee, Staff Summary, Owner Controlled Insurance Program (OCIP III), Second Avenue Subway Phase II (Finance Committee meeting, July 27, 2026), Master pp. 26-27. <https://mta.info/document/214871>
 - Explanatory note: Its wrap-up cost ran 3.50% to 4.55% of contract value in 2000-2004 and 7.14% in 2012-2014
@@ -1308,7 +1300,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: Metropolitan Transportation Authority, future.mta.info, "Introduction" page of its section on reducing construction costs (MTA Construction & Development; undated web document). <https://future.mta.info/documents/Intro_ReducingCosts.pdf>
   > "Moreover, regulations unique to New York lead to higher costs in areas like insurance."
 
-**Note 9236**
+**Note 9235**
 
 - Statute or regulation: Labor Law § 240(1) was last amended in 1981 (L 1981, ch 241, § 1, adding the exemption for architects and engineers who do not direct or control the work). <https://www.nysenate.gov/legislation/laws/LAB/240>
 
@@ -1319,20 +1311,20 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: Eric Goldwyn, Alon Levy and Elif Ensari, The New York Case (Transit Costs Project; NBER conference paper), Introduction, p. 5-6 (the word 'insurance' does not appear in the text). <https://conference.nber.org/conf_papers/f189970/f189970.pdf>
   > "we identified four broad areas that drove costs by adding schedule delay, calling for more expensive construction techniques, relying on costly inputs, and sacrificing productivity: Intergovernmental coordination and utilities; Labor wages and staffing; Procurement and risk; Station design"
 
-**Note 9237**
+**Note 9236**
 
 - Report or study: Transit Costs Project, Final Report (NYU Marron Institute)
 
-**Note 9238**
+**Note 9237**
 
 - Bill: Construction Insurance Transparency Act
 
-**Note 9239**
+**Note 9238**
 
 - Report or study: New York State Department of Financial Services and Homes and Community Renewal, report to the Legislature under L 2021, ch 790, as amended by L 2022, ch 158 (22 Nov 2022), pp. 6-7. <https://www.dfs.ny.gov/system/files/documents/2022/12/affordable_housing_report_insurance_20221122.pdf>
   > "A strict liability standard in New York that is imposed on property owners and contractors when employees become injured in gravity-related construction accidents."
 
-**Note 9243**
+**Note 9242**
 
 - Explanatory note: Only the owner of a one- or two-family home who doesn’t direct the work is exempt
 
@@ -1340,36 +1332,37 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Report or study: Enterprise Community Partners, A Crisis in Slow Motion: insurance costs for affordable housing (November 2026). <https://www.enterprisecommunity.org/sites/default/files/2026-11/Enterprise_Insurance_Brief.pdf>
 
-**Note 9240**
+**Note 9239**
 
 - Government document: N.Y.C. Council Res. 0387-2026, adopted Aug. 13, 2026. <https://intro.nyc/res-0387-2026>
 
-**Note 9241**
+**Note 9240**
 
 - Report or study: Enterprise, A Crisis in Slow Motion, p. 8
 
 
 ## Chapter 8: What does the State have at stake?
 
-**Note 9244**
+**Note 9243**
 
 - Report or study: NYSIF 2025 Annual Report, front matter. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 
-**Note 9252**
+**Note 9251**
 
 - Court decision: Methodist Hosp., 64 NY2d at 376. <https://app.midpage.ai/document/methodist-hospital-v-state-insurance-5536786>
 - Statute or regulation: Workers' Compensation Law § 11 (employer answers a third party for contribution or indemnity only for a "grave injury"). <https://app.midpage.ai/laws/ny-consolidated-laws/wkc/CH67/A2/11-38a39f>
   > "An employer shall not be liable for contribution or indemnity to any third person based upon liability for injuries sustained by an employee acting within the scope of his or her employment for such employer unless such third person proves through competent medical evidence that such employee has sustained a "grave injury""
 
-**Note 9223**
-
-- Statute or regulation: Workers' Compensation Law § 29(1). <https://www.nysenate.gov/legislation/laws/WKC/29>
-
 **Note 9249**
+
+- Statute or regulation: Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee. <https://www.nysenate.gov/legislation/laws/WKC/29>
+- Statute or regulation: § 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order
+
+**Note 9248**
 
 - Court decision: Workers' Compensation Law § 89(1), as quoted in Methodist Hosp. of Brooklyn v State Ins. Fund, 64 NY2d 365, 377 (1985). <https://www.nysenate.gov/legislation/laws/WKC/89>
 
-**Note 9266**
+**Note 9265**
 
 - Statute or regulation: Tax Law § 1502-a. <https://www.nysenate.gov/legislation/laws/TAX/1502-A>
 - Statute or regulation: Ins. Law § 2118(d)(1). <https://www.nysenate.gov/legislation/laws/ISC/2118>
@@ -1378,11 +1371,11 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Government document: MTA Finance Committee, Staff Summary, Second Avenue Subway Phase II insurance program, July 27, 2026, Master p. 26. <https://mta.info/document/214871>
 
-**Note 9269**
+**Note 9268**
 
 - Court decision: Dos Santos v State of New York, 169 AD3d 1328 (3d Dept 2019). <https://app.midpage.ai/document/santos-v-state-of-new--3e13a8b9-302b-4f2d-afdb-3171aca359d2>
 
-**Note 9245**
+**Note 9244**
 
 - Government document: WCB, Obtaining Insurance. <https://wcb.ny.gov/content/main/Employers/obtaining-insurance.jsp>
 
@@ -1391,16 +1384,16 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Our own research: WCB Assembled Workers' Compensation Claims, industry_code 23 (Construction), district_name NYC, by assembly year and carrier_type; causes = WCIO cause codes 25 (fall from different level), 26 (fall from ladder or scaffolding), 28 (fall into openings), 75 (struck by falling or flying object). Our count, rerun 17 Dec 2026: 2A. SIF 647 (2019), 818 (2023); all carriers 1,956 in 2023 (SIF 41.8%). <https://data.ny.gov/resource/jshw-gkgu.json>
   > "2019: '2A. SIF' 130 + 306 + 17 + 194 = 647; 2023: 184 + 444 + 13 + 177 = 818 of 1,956 four-cause NYC construction claims (our query of the dataset)"
 
-**Note 9246**
+**Note 9245**
 
 - Our own research: Our own research, WCB claims data, the Board’s New York City district: construction claims for falls and falling objects naming NYSIF rose from 647 in 2019 to 818 in 2023
 - Report or study: NYCIRB, State of the System 2026, Chart 3, p. 4, and State of the System 2021, Chart 4, p. 4: NYSIF wrote 33.0% of insured-market premium in 2025, down from 45.1% in 2014; it does not publish its construction share. <https://www.nycirb.org/state-of-the-system/2026/state-of-the-system-2026.pdf>
 
-**Note 9247**
+**Note 9246**
 
 - Public dataset: NY Compensation Insurance Rating Board, R.C. 2659. <https://nycirb.org/bulletins/rc2659.pdf>
 
-**Note 9248**
+**Note 9247**
 
 - Government document: WCB, Subject No. 046-1781. <https://wcb.ny.gov/content/main/SubjectNos/sn046_1781.jsp>
 - Statute or regulation: WCL § 151. <https://www.nysenate.gov/legislation/laws/WKC/151>
@@ -1416,31 +1409,26 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9250**
 
-- Statute or regulation: Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee. <https://www.nysenate.gov/legislation/laws/WKC/29>
-- Statute or regulation: § 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order
-
-**Note 9251**
-
 - Statute or regulation: Workers' Compensation Law § 29(4). <https://www.nysenate.gov/legislation/laws/WKC/29>
 - Court decision: Burns v Varriale, 9 NY3d 207, 214-215 (2007), 9 NY3d at 214-215. <https://app.midpage.ai/document/burns-v-varriale-2050729?lines=75-77>
   > "when a claimant recovers damages in a third-party action, a carrier benefits in two ways—i.e., the carrier recoups its lien (past benefits paid out to the claimant) and is relieved of its future obligation to make benefit payments to the claimant (due to its section 29 [4] credit)"
 
-**Note 9253**
+**Note 9252**
 
 - Court decision: Ilkhomov v 133 Greenwich St. Assoc., LLC, 2021 NY Slip Op 31173(U), *2 & n 1 (Sup Ct, Kings County 2021). <https://nycourts.gov/reporter/pdfs/2021/2021_31173.pdf>
 - Explanatory note: NYSIF does not publish its lien recoveries or how many of its claims have a § 240(1) suit behind them
 
-**Note 9254**
+**Note 9253**
 
 - Report or study: New York Compensation Insurance Rating Board, New York Workers’ Compensation Statistical Plan (2021 ed.), “Reporting Recoveries”
 
-**Note 9255**
+**Note 9254**
 
 - Report or study: NYSIF 2015 Annual Report, Statement of Surplus, p. 12 (balance at December 31, 2013, $3,590,711 thousand), and Financial Highlights (2013 net written premium $2.2 billion), p. 12
 - Government document: DFS, Report on Examination of the State Insurance Fund as of Dec. 31, 2014, p. 6
 - Government document: New York State Department of Financial Services, Report on Examination of the SIF Workers' Compensation Fund as of December 31, 2014: direct premiums written 2013 $2,283,286,622. <https://www.dfs.ny.gov/system/files/documents/2021/11/36102f14.pdf>
 
-**Note 9256**
+**Note 9255**
 
 - Report or study: NYSIF 2025 Annual Report, statutory statements and notes. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Our own research: $12,267,594K surplus / $1,604,770K net written premium (NYSIF 2025 Annual Report) = 7.6
@@ -1456,7 +1444,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: NYSIF, 2025 Annual Report, Financial Highlights and statutory statements: surplus $11,407,165 thousand (2024) and $12,267,594 thousand (2025); net written premium $1,690,272 thousand (2024) and $1,604,770 thousand (2025). <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Our own research: Our arithmetic from the reports above: $12,267,594K / $3,590,711K = 3.42 times (up about 240%); $1,604,770K / $2,283,287K (2013 direct premium written, DFS exam p. 6; NYSIF writes direct, so direct equals net) = 0.70 (down about 30%). 2021 premium is not in the reports on file.
 
-**Note 9257**
+**Note 9256**
 
 - Report or study: NYSIF 2025 Annual Report, Note 2A. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Report or study: NYSIF 2015 Annual Report, Note 2A, p. 14
@@ -1464,38 +1452,38 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Our own research: The rise is about $11.1 billion, by our calculation
 - Our own research: 2025 NAIC-basis surplus $6,820,291K less the $1,609,049K pension (tabular) reserve add-back not made in 2015 = $5,211,242K; minus the 2015 NAIC figure of $(4,291,156)K = $9,502,398K (NYSIF 2025 and 2015 Annual Reports, Note 2A)
 
-**Note 9258**
+**Note 9257**
 
 - Report or study: NYSIF 2025 Annual Report, Note 10. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Explanatory note: Claims experience, investment results, accounting and subrogation recoveries all feed that line, and the statements don’t separate them
 
-**Note 9259**
+**Note 9258**
 
 - Report or study: NYSIF 2025 Annual Report, statement of cash flows. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 
-**Note 9260**
+**Note 9259**
 
 - Court decision: Methodist Hosp. of Brooklyn v State Ins. Fund, 64 NY2d 365, 371-372, 376-377 (1985). <https://app.midpage.ai/document/methodist-hospital-v-state-insurance-5536786>
 
-**Note 9261**
+**Note 9260**
 
 - Court decision: Alliance of Am. Insurers v Chu, 77 NY2d 573, 589-590 (1991). <https://app.midpage.ai/document/alliance-of-american-insurers-v-5539704>
 
-**Note 9262**
+**Note 9261**
 
 - Report or study: NYSIF 2025 Annual Report, Note 6. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 
-**Note 9263**
+**Note 9262**
 
 - Report or study: NYSIF 2025 Annual Report, Note 6. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Statute or regulation: WCL § 87-f: it must repay only if the Fund ever lacks assets beyond its reserves to pay claims, and must appropriate the sum every year against that day. <https://www.nysenate.gov/legislation/laws/WKC/87-F>
 - Bill: S7380 (2015-2016), a bill to bar further transfers and budget repayment, whose sponsor’s memo said “over one billion dollars have been diverted from the state insurance fund to the general fund,” cleared the Labor Committee and died in Finance
 
-**Note 9264**
+**Note 9263**
 
 - Bill: S7177 (2021-2022), sponsor’s memorandum
 
-**Note 9265**
+**Note 9264**
 
 - Statute or regulation: Workers' Compensation Law § 151(11)(a)-(d). <https://www.nysenate.gov/legislation/laws/WKC/151>
 - Report or study: NYSIF 2015 Annual Report, Note 14, p. 29
@@ -1504,26 +1492,26 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Explanatory note: The Fund paid all but the last $250 million, most of which the State forgave in 2018
 - Explanatory note: These were reserves for assessments owed to the Board, not the Fund’s surplus
 
-**Note 9267**
+**Note 9266**
 
 - Report or study: ELANY, Construction Risks in the New York Excess & Surplus Line Market, YTD Nov. 2026
 - Our own research: $1,909,257,071 of construction-risk premium (ELANY, YTD Nov. 2026) x 3.6% = $68.7 million
 
-**Note 9268**
+**Note 9267**
 
 - Government document: MTA Finance Committee, Staff Summary, July 27, 2026. <https://mta.info/document/214871>
 
-**Note 9272**
+**Note 9271**
 
 - Explanatory note: We found no published total of what the State pays on its own § 240(1) claims; the Fund’s recoveries are not published
 
-**Note 9270**
+**Note 9269**
 
 - Bill: S8413-A/A8981 (2023-2024), Sen. Breslin (D). <https://nysenate.gov/legislation/bills/2023/S8413>
 - Bill: S5231/A3800 (2025-2026), Sen. Comrie (D). <https://nysenate.gov/legislation/bills/2025/S5231>
 - Bill: S.9135/A.10224 (2026). <https://www.nysenate.gov/legislation/bills/2025/S9135>
 
-**Note 9271**
+**Note 9270**
 
 - A conclusion we drew: A conclusion we drew: weaken the rule on the worker’s fault and less would come back to the Fund, but fewer falls might become worked-up comp claims
 - A conclusion we drew: Because rates already assume the recoveries, much of either change would pass through to employers’ rates, and which way the Fund’s own balance would move, nobody outside it can say
@@ -1531,7 +1519,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 ## Chapter 9: What have we accomplished for worker safety?
 
-**Note 9273**
+**Note 9272**
 
 - Public dataset: BLS, Census of Fatal Occupational Injuries, state rates 2011-2024. <https://www.bls.gov/iif/fatal-injuries-tables.htm>
 - Our own research: Mean of the 14 annual BLS CFOI construction fatality rates per 100,000 full-time workers, 2011-2024: New York 10.27, New Jersey 7.60; New York's rate was higher in 13 of the 14 years
@@ -1550,13 +1538,13 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Public dataset: BLS Census of Fatal Occupational Injuries, Fatal injury rates by state and industry, 2023, and by state of incident and industry, all ownerships, 2024 (released February 2026), Construction column, all state rows. <https://www.bls.gov/iif/fatal-injuries-tables.htm>
 - Our own research: Our median of states with a published construction rate in the BLS tables (DC and New York City excluded): 2023 median 9.7 against New York 10.4; 2024 median 9.25 against New York 8.9
 
-**Note 9274**
+**Note 9273**
 
 - Public dataset: BLS CFOI, fatal occupational injuries in New York State including New York City, annual tables 2011-2024 (2024 table linked; earlier years in the BLS state archive); national CFOI tables for the U.S. comparison. <https://www.bls.gov/iif/state-data/fatal-occupational-injuries-in-new-york-state-including-new-york-city-2024.htm>
 - Public dataset: BLS, State occupational injuries, illnesses, and fatalities, archive: New York. <https://www.bls.gov/iif/state-data/archive.htm#NY>
 - Our own research: Our count from the BLS CFOI state and national tables, private construction, event = falls, slips, trips; 2011-2024, 2019 excluded because no 2019 count was published
 
-**Note 9275**
+**Note 9274**
 
 - Public dataset: BLS CFOI, fatal occupational injuries in New Jersey, annual tables 2011-2024 (2024 table linked; earlier years in the BLS state archive). <https://www.bls.gov/iif/state-data/fatal-occupational-injuries-in-new-jersey-2024.htm>
 - Public dataset: BLS, State occupational injuries, illnesses, and fatalities, archive: New Jersey. <https://www.bls.gov/iif/state-data/archive.htm#NJ>
@@ -1576,7 +1564,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Konieczny v Kamin Builders, Inc., 304 Ill App 3d 131, 134 (1999), 304 Ill App 3d at 134. <https://app.midpage.ai/document/konieczny-v-kamin-builders-inc-2166729?lines=26-28>
   > "the plaintiff has the burden to prove several elements, including that: (1) the defendant had charge of the work; and (2) the defendant wilfully violated the Act's safety standard."
 
-**Note 9276**
+**Note 9275**
 
 - Report or study: Center for Justice & Democracy, Deadly Trade: Construction Safety in Illinois Since Repeal of the Structural Work Act (c. 2006), p. 12 and Table 4, p. 13, p. 12; Table 4, p. 13. <https://centerjd.org/sites/default/files/ckfinder/userfiles/files/ILConstrSafetyFinal.pdf>
   > "from 1996 to 2004, since repeal of the Structural Work Act, the construction industry averaged 17 deaths by falling per year"
@@ -1589,7 +1577,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - News: Times Union, Capitol Confidential blog (2014), on the Rockefeller Institute's partial withdrawal of the report's safety analysis. <https://web.archive.org/web/20181122190915/https://blog.timesunion.com/capitol/archives/211729/scaffold-law-opponent-files-foil-request-over-colleges-backtracking-on-study/>
   > "as the SUNY institute distances itself from parts of the study … the Rockefeller Institute’s director, Thomas Gais … telling the Chronicle of Higher Education on April 28 that the analysis had issues"
 
-**Note 9277**
+**Note 9276**
 
 - News: ISHN, “Accusations fly over controversial NY Scaffold Law study” (Aug. 4, 2014). <https://ishn.com/articles/99204>
 
@@ -1617,7 +1605,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: NYCOSH, Deadly Skyline (2024), printed pp. 3 and 10. <https://nycosh.org/wp-content/uploads/2026/01/NYCOSH-Deadly-Skyline-Report-2024.pdf>
   > "NYCOSH analyzed OSHA's 39 New York State-based construction fatality investigations in 2022 and found that in New York City, 90% of the construction workers who died were non-union and 79% of workers who died on private worksites were non-union."
 
-**Note 9278**
+**Note 9277**
 
 - Report or study: NYCOSH, Deadly Skyline (2026). <https://s3.amazonaws.com/worksafety247/pdfs/NYCOSH-Construction-Fatalities-Report-2026_final.pdf>
   > "NYCOSH analyzed OSHA's 31 New York State-based construction fatality investigations in 2024 and found that in New York State, 81% of the construction workers who died were non-union."
@@ -1651,7 +1639,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: The Costs of Labor Law 240 on New York's Economy and Public Infrastructure, Table 8, p. 16: average nonfatal falls (to lower level) injury rate per 10,000 construction workers, 1998-2011 (New York 31.35), Table 8, p. 16. <https://static1.squarespace.com/static/5f7b782ef3c6c00939cc2381/t/5f7c7d313510c16a7078eea6/1601994034143/Final+Report+-+NYCCJI+++January+2014+RIG+%281%29.pdf>
 - Public dataset: U.S. Bureau of Labor Statistics, Employer-reported workplace injuries and illnesses in New York (SOII state estimates, including construction). <https://www.bls.gov/regions/northeast/news-release/workplaceinjuriesandillnesses_newyork.htm>
 
-**Note 9279**
+**Note 9278**
 
 - Government document: NYC Department of Buildings, Construction Related Injuries and Fatalities, As of December 31, 2024. <https://www.nyc.gov/assets/buildings/pdf/cons_accident_summary_1224.pdf>
   > "Worker Fell ... 253; Grand Total ... 482 (Injuries, Calendar YTD 2024)"
@@ -1665,7 +1653,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Cahill v Triborough Bridge & Tunnel Auth., 4 NY3d 35, 39 (2004), 4 NY3d at 39-40. <https://app.midpage.ai/document/cahill-v-triborough-2041657?lines=40-47>
   > "Here, a jury could have found that plaintiff had adequate safety devices available; that he knew both that they were available and that he was expected to use them; that he chose for no good reason not to do so; and that had he not made that choice he would not have been injured. Those factual findings would lead to the conclusion that defendant has no liability under Labor Law § 240 (1), and therefore summary judgment should not have been granted in plaintiffs favor."
 
-**Note 9280**
+**Note 9279**
 
 - A conclusion we drew: A conclusion we drew: two studies would tell us more: rerun the Illinois study’s code on construction fall deaths alone, against more states than New York
 - A conclusion we drew: And compare uninsured-employer claims in New York City with northern New Jersey, which shares the labor market but not the statute
@@ -1683,13 +1671,6 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Statute or regulation: Labor Law § 240(1) as amended by L 1947, ch 683, quoted in Komar v Dun & Bradstreet Co., 284 AD 538, 541 (1st Dept 1954), 284 AD at 541. <https://app.midpage.ai/document/komar-v-dun-bradstreet-co-5398617?lines=14>
   > "1. A person employing or directing another to perform labor of any kind in the erection, demolition, repairing, altering, painting, cleaning or pointing of a building or structure shall furnish or erect, or cause to be furnished or erected for the performance of such labor, scaffolding, hoists, stays, ladders, slings, hangers, blocks, pulleys, braces, irons, ropes, and other devices which shall be so constructed, placed and operated as to give proper protection to a person so employed or directed."
 
-**Note 161**
-
-- Court decision: Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286 (2003), 1 NY3d at 286. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=49-52>
-  > "The 1897 statute was a giant step forward, but it still left employers free to invoke the plaintiffs contributory negligence (see Gombert v McKay, 201 NY 27, 31 [1911]; see also L 1910, ch 352). Indeed, throughout all the scaffold law’s amendments, including the present section 240 (1), the statutory language has never explicitly barred contributory negligence as a defense. Our Court, however, did so in 1948, reasoning that the statute should be interpreted that way if it is to meet its objective (see Koenig v Patrick Constr. Corp., 298 NY 313, 316-317 [1948])."
-- Court decision: Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286-287 (2003), 1 NY3d at 286-287. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=57-62>
-  > "In addressing this contention, we note that the words strict or absolute liability do not appear in Labor Law § 240 (1) or any of its predecessors. Indeed, it was the Court—and not the Legislature—that began to use this terminology in 1923 (under an earlier version of the statute [see L 1921, ch 50]), holding that employers had an “absolute duty” to furnish safe scaffolding and would be liable when they failed to do so and injury resulted (Maleeny v Standard Shipbuilding Corp., 237 NY 250, 253 [1923]; see also Amberg v Kinley, 214 NY 531, 545 [1915] [Collin, J., dissenting]). We used a similar phrase 25 years later in Koenig (298 NY at 318 [a duty “absolutely imposed”]). In Connors v Boorstein (4 NY2d 172, 175 [1958]) the Court, for the first time, worded the concept as “absolute liability” under section 240 (1)."
-
 **Note 356**
 
 - Court decision: Koenig v Patrick Constr. Corp., 298 NY 313, 319 (1948). <https://app.midpage.ai/document/koenig-v-patrick-construction-corp-3584337?lines=47>
@@ -1704,15 +1685,22 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Statute or regulation: N.Y. CPLR 1411, subd. (a), subd. (a). <https://www.nysenate.gov/legislation/laws/CVP/1411>
   > "(a) Except as provided in subsection (b) of this section, in any action to recover damages for personal injury, injury to property, or wrongful death, the culpable conduct attributable to the claimant or to the decedent, including contributory negligence or assumption of risk, shall not bar recovery. The amount of damages otherwise recoverable shall be diminished in the proportion which the culpable conduct attributable to the claimant or decedent bears to the culpable conduct which caused the damages."
 
-**Note 9281**
+**Note 161**
+
+- Court decision: Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286 (2003), 1 NY3d at 286. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=49-52>
+  > "The 1897 statute was a giant step forward, but it still left employers free to invoke the plaintiffs contributory negligence (see Gombert v McKay, 201 NY 27, 31 [1911]; see also L 1910, ch 352). Indeed, throughout all the scaffold law’s amendments, including the present section 240 (1), the statutory language has never explicitly barred contributory negligence as a defense. Our Court, however, did so in 1948, reasoning that the statute should be interpreted that way if it is to meet its objective (see Koenig v Patrick Constr. Corp., 298 NY 313, 316-317 [1948])."
+- Court decision: Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286-287 (2003), 1 NY3d at 286-287. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=57-62>
+  > "In addressing this contention, we note that the words strict or absolute liability do not appear in Labor Law § 240 (1) or any of its predecessors. Indeed, it was the Court—and not the Legislature—that began to use this terminology in 1923 (under an earlier version of the statute [see L 1921, ch 50]), holding that employers had an “absolute duty” to furnish safe scaffolding and would be liable when they failed to do so and injury resulted (Maleeny v Standard Shipbuilding Corp., 237 NY 250, 253 [1923]; see also Amberg v Kinley, 214 NY 531, 545 [1915] [Collin, J., dissenting]). We used a similar phrase 25 years later in Koenig (298 NY at 318 [a duty “absolutely imposed”]). In Connors v Boorstein (4 NY2d 172, 175 [1958]) the Court, for the first time, worded the concept as “absolute liability” under section 240 (1)."
+
+**Note 9280**
 
 - Court decision: Blake, 1 NY3d at 285-286. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829>
 
-**Note 9282**
+**Note 9281**
 
 - Broadcast: Saturday Night Live, NBC, Oct. 14, 2023, monologue, at 3:22-3:44
 
-**Note 9283**
+**Note 9282**
 
 - News: NBC News, Jan. 2022. <https://nbcnews.com/news/us-news/pete-davidson-colin-jost-buy-decommissioned-staten-island-ferry-280100-rcna13044>
 
@@ -1777,7 +1765,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Hall v New York Tel. Co., 220 NY 299, 300 (1917), 220 NY at 300. <https://app.midpage.ai/document/hall-v-new-york-telephone-3617759?lines=0-5>
   > "Is section 202-a of the Labor Law (Cons. Laws, ch. 31, amd. L. 1910, ch. 352) applicable in an action at common law brought by an employee against his employer to recover damages for negligence arising out of and in the course of the employment."
 
-**Note 9284**
+**Note 9283**
 
 - Report or study: Report to the Legislature by the Commission appointed under chapter 518 of the Laws of 1909, 1911, pp 5-6. <https://archive.org/details/reportstolegisl00waingoog>
 
@@ -1834,7 +1822,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Monroe v City of New York, 67 AD2d 89, 107 (2d Dept 1979) (Damiani, J.P.). <https://app.midpage.ai/document/monroe-v-city-of-new-5831638?lines=186-190>
   > "Several organizations of insurers recognized the implications of the 1969 amendment and opposed it upon the ground that it would frustrate the Workmen's Compensation Law and, by exposing owners and contractors who had no control over the work to liability, would add a very substantial insurance expense to construction costs. ... It thus appears from the legislative file that the major focus of the attention of the proponents and opponents of the bill was on "who" would owe the duties imposed thereby. There was no expressed intent to change the nature of the duty imposed by the 1962 language of the statute as transferred to subdivision 6 of section 241 of the amended version."
 
-**Note 9285**
+**Note 9284**
 
 - Report or study: Judicial Conference report to the 1975 Legislature, comments (a) and (e), Legis Doc No. 90 (1976) at 240, 242. <https://www.ojp.gov/pdffiles1/Digitization/42768NCJRS.pdf>
 
@@ -1894,7 +1882,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Statute or regulation: N.Y. Workers' Comp. Law § 11, final paragraph. <https://app.midpage.ai/laws/ny-consolidated-laws/wkc/CH67/A2/11-38a39f>
   > "For purposes of this section the terms "indemnity" and "contribution" shall not include a claim or cause of action for contribution or indemnification based upon a provision in a written contract entered into prior to the accident or occurrence by which the employer had expressly agreed to contribution to or indemnification of the claimant or person asserting the cause of action for the type of loss suffered."
 
-**Note 9286**
+**Note 9285**
 
 - Bill: N.Y. Assembly Bill A. 2303, 2025-2026 Regular Session: the bill recites Labor Law § 240, subdivision 1, as "amended by chapter 241 of the laws of 1981". <https://legislation.nysenate.gov/pdf/bills/2025/A2303>
 
@@ -2048,7 +2036,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Bill: NY State Senate, bill page for S1703, 2021-22 session: text, actions and sponsor memo, Sponsor memo, Justification. <https://www.nysenate.gov/legislation/bills/2021/S1703>
   > "The construction industry is currently facing a liability insurance crisis."
 
-**Note 9287**
+**Note 9286**
 
 - Court decision: Rodriguez v City of New York, 31 NY3d 312 (2018), quoting Desrosiers, 30 NY3d 488, 491 (2017), and Brooklyn Union Gas Co., 41 NY2d 84, 90 (1976), 31 NY3d 312, n 4. <https://app.midpage.ai/document/rodriguez-v-city-of-n-7084086?lines=108-111>
   > "However, “we have often been reluctant to ascribe persuasive significance to legislative inaction” (Desrosiers v. Perry Ellis Menswear, LLC, 30 N.Y.3d 488, 491 [2017] …). While at times, we have construed legislative inaction “to be some manifestation of legislative approbation” of a lower's court's interpretation of a particular statute, that is only the case in “instances in which the legislative inactivity has continued in the face of a prevailing statutory construction” (Brooklyn Union Gas Co. v. New York State Human Rights Appeal Bd., 41 N.Y.2d 84, 90 [1976]). That is not the case here, where the Appellate Division Departments have struggled to adopt a universal interpretation."
@@ -2069,7 +2057,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Report or study: New York County Lawyers' Association, Statement on the Issuance of Committee Reports Regarding New York's Scaffold Law (Nov. 6, 2014): Construction Law Committee report and Tort Law Section report. <https://www.nycla.org/resource/committee-report/publications1730_0/>
   > "the Tort Law Section believes that these bills would undermine workplace safety and allocate risk unfairly"
 
-**Note 9288**
+**Note 9287**
 
 - Report or study: NYCLA, statement of 6 Nov 2014. <https://www.nycla.org/resource/committee-report/publications1730_0/>
   > "… have not been approved by the New York County Lawyers' Association Board of Directors."
@@ -2347,7 +2335,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 - Court decision: Bland v Manocherian, 66 NY2d 452, 462 (Titone, J., dissenting) (1985), 66 NY2d at 462 (dissent); 66 NY2d at 462 (Titone, J., dissenting). <https://app.midpage.ai/document/bland-v-manocherian-5537121?lines=65-66>
   > "what amounts to an absolute duty to guarantee safety may not be extended to establish a right of recovery not envisioned by the Legislature [...] Labor Law § 240 is a "self-executing statute” containing specific standards with which owners and contractors must comply (Long v Forest-Fehlhaber, 55 NY2d 154, 160; see also, Monroe v City of New York, 67 AD2d 89). The duty is nondelegable and is not diminished by contributory fault (1 NY PJI2d 502)."
 
-**Note 9289**
+**Note 9288**
 
 - Court decision: Bland v Manocherian, 66 NY2d 452, 464 (1985) (Titone, J., dissenting), 66 NY2d at 464. <https://app.midpage.ai/document/bland-v-manocherian-5537121>
 
@@ -2678,22 +2666,26 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 ## Appendix E: The fifteen cases
 
-**Note 9290**
+**Note 9289**
 
 - Government document: Manhattan District Attorney and NYC DOI, “DA Vance, Partners Announce Criminal Charges in Multimillion Dollar Wage Theft and Insurance Fraud Case” (May 16, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/may/ParksideandAffinity_ManDARelease_51618.pdf>
 
-**Note 9291**
+**Note 9290**
 
 - Government document: Manhattan District Attorney, with NYS DOL and DOI, “Construction Company Pleads Guilty to Manslaughter, Pays Full Restitution to Workers” (July 13, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_SSCHighrise_7132018.pdf>
 
-**Note 9292**
+**Note 9291**
 
 - Government document: Manhattan District Attorney, with DOI, “Another Construction Company Indicted for Wage Theft, Insurance Fraud” (July 25, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_crv_precast_construction_72518.pdf>
 
-**Note 9293**
+**Note 9292**
 
 - Government document: Manhattan District Attorney, NYC DOI and NYS Inspector General, indictment of an unlicensed labor broker (Sept. 5, 2019). <https://www.nyc.gov/assets/doi/press-releases/2019/sep/2019-09-05-SouthsideRelease.pdf>
 - Government document: Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/Almonte%20Sentencing%20Release.pdf>
+
+**Note 9293**
+
+- Government document: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
 
 **Note 9294**
 
@@ -2701,79 +2693,75 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9295**
 
-- Government document: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
+- Government document: Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/October/10.14.22%20Dragonetti%20Brothers%20Plea%20Sentencing.pdf>
 
 **Note 9296**
 
-- Government document: Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/October/10.14.22%20Dragonetti%20Brothers%20Plea%20Sentencing.pdf>
+- Government document: NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/January/02Consolidated01.14.2022.pdf>
 
 **Note 9297**
 
-- Government document: NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/January/02Consolidated01.14.2022.pdf>
+- Government document: Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023). <https://manhattanda.org/d-a-bragg-announces-jail-sentence-400k-restitution-for-payroll-insurance-fraud-scheme/>
 
 **Note 9298**
 
-- Government document: Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023). <https://manhattanda.org/d-a-bragg-announces-jail-sentence-400k-restitution-for-payroll-insurance-fraud-scheme/>
-
-**Note 9299**
-
 - Government document: Manhattan District Attorney, “D.A. Bragg Announces Prison Sentences in Multi-Million Dollar Insurance Fraud; Returns $7.75M to NYSIF” (Dec. 14, 2023). <https://www.manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
 
-**Note 9300**
+**Note 9299**
 
 - Government document: Manhattan District Attorney, “D.A. Bragg Announces Indictments in Wide-Ranging Construction Industry Fraud Scheme” (May 2, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/5.2.23%20Construction%20Fraud%20Rackets.pdf>
 - Government document: Manhattan District Attorney, guilty plea of an executive and company in a wide-ranging construction fraud (Jan. 9, 2024). <https://www.nyc.gov/assets/doi/press-releases/2024/January/DANYConstructionFraud1.09.2024.pdf>
 
-**Note 9301**
+**Note 9300**
 
 - Government document: Manhattan District Attorney, indictment of construction companies for fraud (Sept. 12, 2025); allegations only. <https://www.nyc.gov/assets/bic/downloads/pdf/pr/dany-pr-constructioncompanies-indictionforfraud-millions-sep2025.pdf>
 
-**Note 9302**
+**Note 9301**
 
 - News: Insurance Journal, “Construction Firm Owner Pleads Guilty to $600K Workers’ Compensation Fraud” (Dec. 4, 2025), reporting a Nassau County District Attorney case. <https://www.insurancejournal.com/news/east/2025/12/04/849862.htm>
 
-**Note 9303**
+**Note 9302**
 
 - Court decision: U.S. District Court, E.D.N.Y., No. 24-cv-5033, opinions of June 19 and Sept. 16, 2025
 - Court decision: U.S. Court of Appeals, 2d Cir., No. 25-2560, summary order, July 22, 2026
 
-**Note 9304**
+**Note 9303**
 
 - Court decision: E.D.N.Y., No. 24-cv-6259, opinion, Sept. 29, 2026
 
-**Note 9305**
+**Note 9304**
 
 - Court record: E.D.N.Y., No. 24-cv-1549, opinion, Mar. 11, 2026, and docket
 
-**Note 9306**
+**Note 9305**
 
 - Court decision: E.D.N.Y., No. 25-cv-3386, opinion, Feb. 18, 2026
 - Court record: 2d Cir., No. 26-682
 
-**Note 9307**
+**Note 9306**
 
 - Court record: E.D.N.Y., No. 25-cv-300, docket
 
-**Note 9308**
+**Note 9307**
 
 - Court record: E.D.N.Y., No. 24-cv-7969, docket
 
-**Note 9309**
+**Note 9308**
 
 - Court record: E.D.N.Y., No. 26-cv-470, complaint, Jan. 27, 2026, amended July 13, 2026, and docket
 
-**Note 9310**
+**Note 9309**
 
 - Court record: U.S. District Court, S.D.N.Y., No. 26-cv-9232, order, Oct. 27, 2026, and docket
 
-**Note 9311**
+**Note 9310**
 
 - Court decision: S.D.N.Y., No. 23-cv-9100, opinion, Sept. 8, 2026
 
-**Note 9312**
+**Note 9311**
 
 - Court record: S.D.N.Y., No. 26-cv-8753, complaint, Oct. 4, 2026, and NYC Law Department release, Oct. 5, 2026
 
-**Note 9313**
+**Note 9312**
 
 - Court record: Sup. Ct. N.Y. County, Index No. 455658/2026, complaint, Dec. 7, 2026

@@ -1,6 +1,6 @@
 {
- "built": "23 Dec 2026 01:45 UTC",
- "updated": "December 22, 2026",
+ "built": "23 Dec 2026 16:51 UTC",
+ "updated": "December 23, 2026",
  "rows": [
   {
    "part": "Chapter 1",
@@ -433,18 +433,6 @@
    "url": "https://app.midpage.ai/document/runner-v-new-york-stock-2560467?lines=17-17",
    "pin": "",
    "passage": "Rather, the single decisive question is whether plaintiffs injuries were the direct consequence of a failure to provide adequate protection against a risk arising from a physically significant elevation differential."
-  },
-  {
-   "part": "Chapter 1",
-   "chapter_title": "How did we get here?",
-   "note": "739",
-   "seq": 1,
-   "kind": "Our own research",
-   "title": "Our count of Labor Law suits in Supreme Court records, repeat copies removed",
-   "citation": "Project 240 count of New York Supreme Court cases whose case type includes both Torts and Labor Law, by filing year and county, from New York Supreme Court case records obtained through UniCourt, a commercial court-records service. The underlying case files are court records of the New York State Unified Court System. Repeat copies removed: UniCourt holds up to two copies of some cases, the e-filing copy and a court-calendar copy. We counted both, then removed calendar copies that duplicate a case already counted, estimating the share from samples of about 50 calendar records per year, so each yearly total is within about 1 to 2%. Statewide: 2016 1,504; 2017 1,654; 2018 2,054; 2019 2,373; 2020 2,543; 2021 2,883; 2022 3,319; 2023 4,060; 2024 2,783; 2025 2,322. Five city counties: 2019 1,974; 2020 2,153; 2021 2,528; 2022 2,938; 2023 3,559; 2024 2,308; 2025 1,862. The case type covers sections 200, 240(1) and 241(6) together. Re-counted 19 Dec 2026.",
-   "url": "",
-   "pin": "",
-   "passage": ""
   },
   {
    "part": "Chapter 2",
@@ -2357,18 +2345,6 @@
   {
    "part": "Chapter 4",
    "chapter_title": "How does it get applied in real life?",
-   "note": "597",
-   "seq": 1,
-   "kind": "Our own research",
-   "title": "Coded appellate decisions, 1985-2026",
-   "citation": "Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 405 classified decisions whose summaries mention sole proximate cause, 42 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 42 were not read in full. Across all 1,030 classified dismissals, 44 summaries (42 sole proximate cause, 2 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.",
-   "url": "#report/12/where-these-numbers-come-from",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 4",
-   "chapter_title": "How does it get applied in real life?",
    "note": "9100",
    "seq": 1,
    "kind": "Court decision",
@@ -2377,6 +2353,18 @@
    "url": "https://app.midpage.ai/document/runner-v-new-york-stock-2560467?lines=17",
    "pin": "13 NY3d at 603",
    "passage": "Rather, the single decisive question is whether plaintiffs injuries were the direct consequence of a failure to provide adequate protection against a risk arising from a physically significant elevation differential."
+  },
+  {
+   "part": "Chapter 4",
+   "chapter_title": "How does it get applied in real life?",
+   "note": "597",
+   "seq": 1,
+   "kind": "Our own research",
+   "title": "Coded appellate decisions, 1985-2026",
+   "citation": "Project 240's coded set of Appellate Division summary-judgment decisions on Labor Law § 240(1), 1985-2026: 1,302 First Department and 1,308 Second Department decisions (3,674 statewide; 3,398 classified). Decisions were gathered mainly by a search of CourtListener's New York appellate opinions. Each decision's outcome was coded by fixed text rules (no AI model) from its machine-written disposition and summary, not from the full opinion. A hand check agreed on 53 of 55 classified decisions, and dispositions matched the court's decretal sentence in 118 of 127. Shares are of classified decisions. Of the 405 classified decisions whose summaries mention sole proximate cause, 42 (10.4%) ended with the claim dismissed, not necessarily on that defense; those 42 were not read in full. Across all 1,030 classified dismissals, 44 summaries (42 sole proximate cause, 2 recalcitrant worker) mention a defense based on the worker's conduct. Full method in Appendix C; data set on request.",
+   "url": "#report/12/where-these-numbers-come-from",
+   "pin": "",
+   "passage": ""
   },
   {
    "part": "Chapter 4",
@@ -3884,8 +3872,8 @@
    "note": "9194",
    "seq": 1,
    "kind": "Report or study",
-   "title": "Construction Safety Report 2024, p. 9: incidents 1,162 in 2016, 841 in 2023, 638 in 2024",
-   "citation": "Construction Safety Report 2024, p. 9: incidents 1,162 in 2016, 841 in 2023, 638 in 2024",
+   "title": "Construction Safety Report 2024, p. 9: incidents 1,011 in 2015, 841 in 2023, 638 in 2024",
+   "citation": "Construction Safety Report 2024, p. 9: incidents 1,011 in 2015, 841 in 2023, 638 in 2024",
    "url": "",
    "pin": "",
    "passage": ""
@@ -3896,8 +3884,8 @@
    "note": "9194",
    "seq": 2,
    "kind": "Explanatory note",
-   "title": "Injuries 603, 692, 482",
-   "citation": "Injuries 603, 692, 482",
+   "title": "Injuries 472, 692, 482",
+   "citation": "Injuries 472, 692, 482",
    "url": "",
    "pin": "",
    "passage": ""
@@ -4517,18 +4505,6 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9223",
-   "seq": 1,
-   "kind": "Statute or regulation",
-   "title": "Workers' Compensation Law § 29(1)",
-   "citation": "Workers' Compensation Law § 29(1)",
-   "url": "https://www.nysenate.gov/legislation/laws/WKC/29",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 7",
-   "chapter_title": "Who pays the bill?",
    "note": "945",
    "seq": 1,
    "kind": "Report or study",
@@ -4541,7 +4517,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9224",
+   "note": "9223",
    "seq": 1,
    "kind": "Explanatory note",
    "title": "Chubb publishes no claim counts or method",
@@ -4589,7 +4565,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9225",
+   "note": "9224",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYCIRB, State of the System 2026, pp. 17-18: down 21.9% on October 1, 2026",
@@ -4601,7 +4577,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9225",
+   "note": "9224",
    "seq": 2,
    "kind": "Explanatory note",
    "title": "Construction comp claims per worker statewide fell 27% from 2019 to 2025, Chart 12",
@@ -4613,7 +4589,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9225",
+   "note": "9224",
    "seq": 3,
    "kind": "Public dataset",
    "title": "NYCIRB R.C. 2438 (July 28, 2017) and R.C. 2659 (July 15, 2026), Exhibit A, loss cost per $100 of payroll before markup: sidewalk-bridge scaffold (9527) $33.73 to $19.50, demolition (5701) $23.63 to $11.06, carpentry (5403) $17.27 to $11.23",
@@ -4625,7 +4601,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9225",
+   "note": "9224",
    "seq": 4,
    "kind": "Explanatory note",
    "title": "Comp rates are built from comp’s own claims, fall claims among them, net of what comp takes back from § 240 awards",
@@ -4637,7 +4613,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9242",
+   "note": "9241",
    "seq": 1,
    "kind": "Explanatory note",
    "title": "No public liability price series has fallen; deductibles and surplus-lines premium have risen, below",
@@ -4649,7 +4625,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9226",
+   "note": "9225",
    "seq": 1,
    "kind": "Company filing",
    "title": "Form 10-K: CNA FY2003",
@@ -4661,7 +4637,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9226",
+   "note": "9225",
    "seq": 2,
    "kind": "Company filing",
    "title": "Arch Capital Group Ltd., Form 10-K for fiscal 2014 (filed Feb. 27, 2015), p. 94",
@@ -4673,7 +4649,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9226",
+   "note": "9225",
    "seq": 3,
    "kind": "Company filing",
    "title": "American International Group, Form 10-K for fiscal 2014 (filed Feb. 20, 2015), p. 129",
@@ -4685,7 +4661,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9226",
+   "note": "9225",
    "seq": 4,
    "kind": "Company filing",
    "title": "Enstar FY2022",
@@ -4733,7 +4709,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9227",
+   "note": "9226",
    "seq": 1,
    "kind": "Statute or regulation",
    "title": "11 NYCRR 27.17(b)",
@@ -4745,7 +4721,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9227",
+   "note": "9226",
    "seq": 2,
    "kind": "Report or study",
    "title": "NY DFS and HCR, report under L 2021, ch 790 (Nov. 22, 2022), at 7",
@@ -4757,7 +4733,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9228",
+   "note": "9227",
    "seq": 1,
    "kind": "Report or study",
    "title": "ELANY, Construction Risks in the New York Excess & Surplus Line Market, YTD Nov. 2026: 42% of the market’s primary general-liability and other bodily-injury and property-damage premium",
@@ -4769,7 +4745,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9228",
+   "note": "9227",
    "seq": 2,
    "kind": "Our own research",
    "title": "Our own research: construction excess line premium x 3.6% tax = about $68.7 million (Jan.-Nov. 2026)",
@@ -4781,7 +4757,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9229",
+   "note": "9228",
    "seq": 1,
    "kind": "Company filing",
    "title": "Tower Group Int’l, Form 8-K, Ex. 10.1 (Oct. 1, 2013), exclusion 28",
@@ -4793,7 +4769,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9230",
+   "note": "9229",
    "seq": 1,
    "kind": "Court decision",
    "title": "385 Third Ave. Assoc. v Metropolitan Metals Corp., 81 AD3d 475 (1st Dept 2011): the insurer owed nothing on the owner’s indemnity claim, and the subcontractor owed it anyway",
@@ -4805,7 +4781,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9230",
+   "note": "9229",
    "seq": 2,
    "kind": "Court decision",
    "title": "Total Concept Carpentry v Tower Ins. Co., 95 AD3d 411 (1st Dept 2012): an endorsement excluding “liability imposed on the additional insured by statute” left the owner and the carpentry firm uncovered on a §§ 240(1) and 241(6) suit",
@@ -4829,7 +4805,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9231",
+   "note": "9230",
    "seq": 1,
    "kind": "Court decision",
    "title": "Burlington Ins. Co. v NYC Tr. Auth., 29 NY3d 313, 321-322 (2017)",
@@ -4853,7 +4829,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9232",
+   "note": "9231",
    "seq": 1,
    "kind": "Report or study",
    "title": "Aon and Chubb",
@@ -4865,7 +4841,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9232",
+   "note": "9231",
    "seq": 2,
    "kind": "Explanatory note",
    "title": "Baldwin: the primary layer of a New York wrap-up is now commonly written at $5 million per occurrence with a $4 million deductible",
@@ -4913,7 +4889,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9233",
+   "note": "9232",
    "seq": 1,
    "kind": "Government document",
    "title": "MTA Finance Committee, Staff Summary, OCIP III SAS Phase II (July 27, 2026), Master pp. 25-26",
@@ -4925,7 +4901,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9234",
+   "note": "9233",
    "seq": 1,
    "kind": "Government document",
    "title": "MTA Finance Committee, Staff Summary, pp. 25-26",
@@ -4937,7 +4913,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9235",
+   "note": "9234",
    "seq": 1,
    "kind": "Government document",
    "title": "MTA Finance Committee, Staff Summary, OCIP III SAS Phase II (July 27, 2026), Master pp. 26-27",
@@ -4949,7 +4925,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9235",
+   "note": "9234",
    "seq": 2,
    "kind": "Explanatory note",
    "title": "Its wrap-up cost ran 3.50% to 4.55% of contract value in 2000-2004 and 7.14% in 2012-2014",
@@ -4997,7 +4973,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9236",
+   "note": "9235",
    "seq": 1,
    "kind": "Statute or regulation",
    "title": "Labor Law § 240(1) was last amended in 1981 (L 1981, ch 241, § 1, adding the exemption for architects and engineers who do not direct or control the work)",
@@ -5033,7 +5009,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9237",
+   "note": "9236",
    "seq": 1,
    "kind": "Report or study",
    "title": "Transit Costs Project, Final Report (NYU Marron Institute)",
@@ -5045,7 +5021,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9238",
+   "note": "9237",
    "seq": 1,
    "kind": "Bill",
    "title": "Construction Insurance Transparency Act",
@@ -5057,7 +5033,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9239",
+   "note": "9238",
    "seq": 1,
    "kind": "Report or study",
    "title": "NY DFS and HCR, report under L 2021, ch 790, as amended by L 2022, ch 158 (Nov. 22, 2022), at 6-7",
@@ -5069,7 +5045,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9243",
+   "note": "9242",
    "seq": 1,
    "kind": "Explanatory note",
    "title": "Only the owner of a one- or two-family home who doesn’t direct the work is exempt",
@@ -5093,7 +5069,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9240",
+   "note": "9239",
    "seq": 1,
    "kind": "Government document",
    "title": "N.Y.C. Council Res. 0387-2026, adopted Aug. 13, 2026",
@@ -5105,7 +5081,7 @@
   {
    "part": "Chapter 7",
    "chapter_title": "Who pays the bill?",
-   "note": "9241",
+   "note": "9240",
    "seq": 1,
    "kind": "Report or study",
    "title": "Enterprise, A Crisis in Slow Motion, p. 8",
@@ -5117,7 +5093,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9244",
+   "note": "9243",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYSIF 2025 Annual Report, front matter",
@@ -5129,7 +5105,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9252",
+   "note": "9251",
    "seq": 1,
    "kind": "Court decision",
    "title": "Methodist Hosp., 64 NY2d at 376",
@@ -5141,7 +5117,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9252",
+   "note": "9251",
    "seq": 2,
    "kind": "Statute or regulation",
    "title": "Workers' Compensation Law § 11",
@@ -5153,11 +5129,11 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9223",
+   "note": "9249",
    "seq": 1,
    "kind": "Statute or regulation",
-   "title": "Workers' Compensation Law § 29(1)",
-   "citation": "Workers' Compensation Law § 29(1)",
+   "title": "Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee",
+   "citation": "Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee",
    "url": "https://www.nysenate.gov/legislation/laws/WKC/29",
    "pin": "",
    "passage": ""
@@ -5166,6 +5142,18 @@
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
    "note": "9249",
+   "seq": 2,
+   "kind": "Statute or regulation",
+   "title": "§ 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order",
+   "citation": "§ 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order",
+   "url": "",
+   "pin": "",
+   "passage": ""
+  },
+  {
+   "part": "Chapter 8",
+   "chapter_title": "What does the State have at stake?",
+   "note": "9248",
    "seq": 1,
    "kind": "Court decision",
    "title": "Workers' Compensation Law § 89(1), as quoted in Methodist Hosp. of Brooklyn v State Ins. Fund, 64 NY2d 365, 377 (1985)",
@@ -5177,7 +5165,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9266",
+   "note": "9265",
    "seq": 1,
    "kind": "Statute or regulation",
    "title": "Tax Law § 1502-a",
@@ -5189,7 +5177,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9266",
+   "note": "9265",
    "seq": 2,
    "kind": "Statute or regulation",
    "title": "Ins. Law § 2118(d)(1)",
@@ -5213,7 +5201,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9269",
+   "note": "9268",
    "seq": 1,
    "kind": "Court decision",
    "title": "Dos Santos v State of New York, 169 AD3d 1328 (3d Dept 2019)",
@@ -5225,7 +5213,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9245",
+   "note": "9244",
    "seq": 1,
    "kind": "Government document",
    "title": "WCB, Obtaining Insurance",
@@ -5249,7 +5237,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9246",
+   "note": "9245",
    "seq": 1,
    "kind": "Our own research",
    "title": "Our own research, WCB claims data, the Board’s New York City district: construction claims for falls and falling objects naming NYSIF rose from 647 in 2019 to 818 in 2023",
@@ -5261,7 +5249,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9246",
+   "note": "9245",
    "seq": 2,
    "kind": "Report or study",
    "title": "NYCIRB, State of the System 2026, Chart 3, p. 4, and State of the System 2021, Chart 4, p. 4: NYSIF wrote 33.0% of insured-market premium in 2025, down from 45.1% in 2014; it does not publish its construction share",
@@ -5273,7 +5261,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9247",
+   "note": "9246",
    "seq": 1,
    "kind": "Public dataset",
    "title": "NY Compensation Insurance Rating Board, R.C. 2659",
@@ -5285,7 +5273,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9248",
+   "note": "9247",
    "seq": 1,
    "kind": "Government document",
    "title": "WCB, Subject No. 046-1781",
@@ -5297,7 +5285,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9248",
+   "note": "9247",
    "seq": 2,
    "kind": "Statute or regulation",
    "title": "WCL § 151",
@@ -5348,30 +5336,6 @@
    "note": "9250",
    "seq": 1,
    "kind": "Statute or regulation",
-   "title": "Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee",
-   "citation": "Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee",
-   "url": "https://www.nysenate.gov/legislation/laws/WKC/29",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 8",
-   "chapter_title": "What does the State have at stake?",
-   "note": "9250",
-   "seq": 2,
-   "kind": "Statute or regulation",
-   "title": "§ 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order",
-   "citation": "§ 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order",
-   "url": "",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 8",
-   "chapter_title": "What does the State have at stake?",
-   "note": "9251",
-   "seq": 1,
-   "kind": "Statute or regulation",
    "title": "Workers' Compensation Law § 29(4)",
    "citation": "Workers' Compensation Law § 29(4)",
    "url": "https://www.nysenate.gov/legislation/laws/WKC/29",
@@ -5381,7 +5345,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9251",
+   "note": "9250",
    "seq": 2,
    "kind": "Court decision",
    "title": "Burns v Varriale, 9 NY3d 207, 214-215 (2007)",
@@ -5393,7 +5357,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9253",
+   "note": "9252",
    "seq": 1,
    "kind": "Court decision",
    "title": "Ilkhomov v 133 Greenwich St. Assoc., LLC, 2021 NY Slip Op 31173(U), *2 & n 1 (Sup Ct, Kings County 2021)",
@@ -5405,7 +5369,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9253",
+   "note": "9252",
    "seq": 2,
    "kind": "Explanatory note",
    "title": "NYSIF does not publish its lien recoveries or how many of its claims have a § 240(1) suit behind them",
@@ -5417,7 +5381,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9254",
+   "note": "9253",
    "seq": 1,
    "kind": "Report or study",
    "title": "New York Compensation Insurance Rating Board, New York Workers’ Compensation Statistical Plan (2021 ed.), “Reporting Recoveries”",
@@ -5429,7 +5393,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9255",
+   "note": "9254",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYSIF 2015 Annual Report, Statement of Surplus, p. 12",
@@ -5441,7 +5405,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9255",
+   "note": "9254",
    "seq": 2,
    "kind": "Government document",
    "title": "DFS, Report on Examination of the State Insurance Fund as of Dec. 31, 2014, p. 6",
@@ -5453,7 +5417,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9255",
+   "note": "9254",
    "seq": 3,
    "kind": "Government document",
    "title": "DFS, Report on Examination of the State Insurance Fund Workers' Compensation Fund as of December 31, 2014",
@@ -5465,7 +5429,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9256",
+   "note": "9255",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYSIF 2025 Annual Report, statutory statements and notes",
@@ -5477,7 +5441,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9256",
+   "note": "9255",
    "seq": 2,
    "kind": "Our own research",
    "title": "Our own research: 2025 surplus is 7.6 times 2025 net written premium",
@@ -5585,7 +5549,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9257",
+   "note": "9256",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYSIF 2025 Annual Report, Note 2A",
@@ -5597,7 +5561,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9257",
+   "note": "9256",
    "seq": 2,
    "kind": "Report or study",
    "title": "NYSIF 2015 Annual Report, Note 2A, p. 14",
@@ -5609,7 +5573,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9257",
+   "note": "9256",
    "seq": 3,
    "kind": "Explanatory note",
    "title": "The NAIC basis does not apply the 5% discount to claim reserves and leaves out the $1.295 billion the State owes the Fund",
@@ -5621,7 +5585,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9257",
+   "note": "9256",
    "seq": 4,
    "kind": "Our own research",
    "title": "The rise is about $11.1 billion, by our calculation",
@@ -5633,7 +5597,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9257",
+   "note": "9256",
    "seq": 5,
    "kind": "Our own research",
    "title": "Our own research: same-method NAIC swing, end-2015 to 2025, about $9.5 billion",
@@ -5645,7 +5609,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9258",
+   "note": "9257",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYSIF 2025 Annual Report, Note 10",
@@ -5657,7 +5621,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9258",
+   "note": "9257",
    "seq": 2,
    "kind": "Explanatory note",
    "title": "Claims experience, investment results, accounting and subrogation recoveries all feed that line, and the statements don’t separate them",
@@ -5669,7 +5633,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9259",
+   "note": "9258",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYSIF 2025 Annual Report, statement of cash flows",
@@ -5681,7 +5645,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9260",
+   "note": "9259",
    "seq": 1,
    "kind": "Court decision",
    "title": "Methodist Hosp. of Brooklyn v State Ins. Fund, 64 NY2d 365, 371-372, 376-377 (1985)",
@@ -5693,12 +5657,24 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9261",
+   "note": "9260",
    "seq": 1,
    "kind": "Court decision",
    "title": "Alliance of Am. Insurers v Chu, 77 NY2d 573, 589-590 (1991)",
    "citation": "Alliance of Am. Insurers v Chu, 77 NY2d 573, 589-590 (1991)",
    "url": "https://app.midpage.ai/document/alliance-of-american-insurers-v-5539704",
+   "pin": "",
+   "passage": ""
+  },
+  {
+   "part": "Chapter 8",
+   "chapter_title": "What does the State have at stake?",
+   "note": "9261",
+   "seq": 1,
+   "kind": "Report or study",
+   "title": "NYSIF 2025 Annual Report, Note 6",
+   "citation": "NYSIF 2025 Annual Report, Note 6",
+   "url": "https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf",
    "pin": "",
    "passage": ""
   },
@@ -5717,19 +5693,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9263",
-   "seq": 1,
-   "kind": "Report or study",
-   "title": "NYSIF 2025 Annual Report, Note 6",
-   "citation": "NYSIF 2025 Annual Report, Note 6",
-   "url": "https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Chapter 8",
-   "chapter_title": "What does the State have at stake?",
-   "note": "9263",
+   "note": "9262",
    "seq": 2,
    "kind": "Statute or regulation",
    "title": "WCL § 87-f: it must repay only if the Fund ever lacks assets beyond its reserves to pay claims, and must appropriate the sum every year against that day",
@@ -5741,7 +5705,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9263",
+   "note": "9262",
    "seq": 3,
    "kind": "Bill",
    "title": "S7380 (2015-2016), a bill to bar further transfers and budget repayment, whose sponsor’s memo said “over one billion dollars have been diverted from the state insurance fund to the general fund,” cleared the Labor Committee and died in Finance",
@@ -5753,7 +5717,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9264",
+   "note": "9263",
    "seq": 1,
    "kind": "Bill",
    "title": "S7177 (2021-2022), sponsor’s memorandum",
@@ -5765,7 +5729,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9265",
+   "note": "9264",
    "seq": 1,
    "kind": "Statute or regulation",
    "title": "Workers' Compensation Law § 151(11)(a)-(d)",
@@ -5777,7 +5741,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9265",
+   "note": "9264",
    "seq": 2,
    "kind": "Report or study",
    "title": "NYSIF 2015 Annual Report, Note 14, p. 29",
@@ -5789,7 +5753,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9265",
+   "note": "9264",
    "seq": 3,
    "kind": "Report or study",
    "title": "NYSIF 2018 Annual Report, Note 8, p. 31: about $2.3 billion of reserves by the Fund’s estimate",
@@ -5801,7 +5765,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9265",
+   "note": "9264",
    "seq": 4,
    "kind": "Explanatory note",
    "title": "Four installments, 2013-2016",
@@ -5813,7 +5777,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9265",
+   "note": "9264",
    "seq": 5,
    "kind": "Explanatory note",
    "title": "The Fund paid all but the last $250 million, most of which the State forgave in 2018",
@@ -5825,7 +5789,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9265",
+   "note": "9264",
    "seq": 6,
    "kind": "Explanatory note",
    "title": "These were reserves for assessments owed to the Board, not the Fund’s surplus",
@@ -5837,7 +5801,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9267",
+   "note": "9266",
    "seq": 1,
    "kind": "Report or study",
    "title": "ELANY, Construction Risks in the New York Excess & Surplus Line Market, YTD Nov. 2026",
@@ -5849,7 +5813,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9267",
+   "note": "9266",
    "seq": 2,
    "kind": "Our own research",
    "title": "Our own research: construction excess line premium x 3.6% tax = about $68.7 million (Jan.-Nov. 2026)",
@@ -5861,7 +5825,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9268",
+   "note": "9267",
    "seq": 1,
    "kind": "Government document",
    "title": "MTA Finance Committee, Staff Summary, July 27, 2026",
@@ -5873,7 +5837,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9272",
+   "note": "9271",
    "seq": 1,
    "kind": "Explanatory note",
    "title": "We found no published total of what the State pays on its own § 240(1) claims; the Fund’s recoveries are not published",
@@ -5885,7 +5849,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9270",
+   "note": "9269",
    "seq": 1,
    "kind": "Bill",
    "title": "S8413-A/A8981 (2023-2024), Sen. Breslin (D)",
@@ -5897,7 +5861,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9270",
+   "note": "9269",
    "seq": 2,
    "kind": "Bill",
    "title": "S5231/A3800 (2025-2026), Sen. Comrie (D)",
@@ -5909,7 +5873,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9270",
+   "note": "9269",
    "seq": 3,
    "kind": "Bill",
    "title": "S.9135/A.10224 (2026)",
@@ -5921,7 +5885,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9271",
+   "note": "9270",
    "seq": 1,
    "kind": "A conclusion we drew",
    "title": "A conclusion we drew: weaken the rule on the worker’s fault and less would come back to the Fund, but fewer falls might become worked-up comp claims",
@@ -5933,7 +5897,7 @@
   {
    "part": "Chapter 8",
    "chapter_title": "What does the State have at stake?",
-   "note": "9271",
+   "note": "9270",
    "seq": 2,
    "kind": "A conclusion we drew",
    "title": "Because rates already assume the recoveries, much of either change would pass through to employers’ rates, and which way the Fund’s own balance would move, nobody outside it can say",
@@ -5945,7 +5909,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9273",
+   "note": "9272",
    "seq": 1,
    "kind": "Public dataset",
    "title": "BLS, Census of Fatal Occupational Injuries, state rates 2011-2024",
@@ -5957,7 +5921,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9273",
+   "note": "9272",
    "seq": 2,
    "kind": "Our own research",
    "title": "Our own research: 2011-2024 average construction fatality rate, New York 10.3 and New Jersey 7.6; New York higher in 13 of 14 years",
@@ -6017,7 +5981,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9274",
+   "note": "9273",
    "seq": 1,
    "kind": "Public dataset",
    "title": "BLS, Census of Fatal Occupational Injuries, New York State (including New York City), by event, private construction",
@@ -6029,7 +5993,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9274",
+   "note": "9273",
    "seq": 2,
    "kind": "Public dataset",
    "title": "BLS, CFOI state data archive (New York)",
@@ -6041,7 +6005,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9274",
+   "note": "9273",
    "seq": 3,
    "kind": "Our own research",
    "title": "Our own research: falls, slips and trips caused 323 of 687 New York private-construction deaths (47.0%) and 4,663 of 12,350 nationally (37.8%), 2011-2024 excluding 2019",
@@ -6053,7 +6017,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9275",
+   "note": "9274",
    "seq": 1,
    "kind": "Public dataset",
    "title": "BLS, Census of Fatal Occupational Injuries, New Jersey, by event, private construction",
@@ -6065,7 +6029,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9275",
+   "note": "9274",
    "seq": 2,
    "kind": "Public dataset",
    "title": "BLS, CFOI state data archive (New Jersey)",
@@ -6077,7 +6041,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9275",
+   "note": "9274",
    "seq": 3,
    "kind": "Our own research",
    "title": "Our own research: falls, slips and trips caused 113 of 249 New Jersey private-construction deaths (45.4%), 2011-2024 excluding 2019",
@@ -6137,7 +6101,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9276",
+   "note": "9275",
    "seq": 1,
    "kind": "Report or study",
    "title": "Center for Justice & Democracy, Deadly Trade, p. 12 and Table 4, p. 13",
@@ -6185,7 +6149,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9277",
+   "note": "9276",
    "seq": 1,
    "kind": "News",
    "title": "ISHN, “Accusations fly over controversial NY Scaffold Law study” (Aug. 4, 2014)",
@@ -6281,7 +6245,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9278",
+   "note": "9277",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYCOSH, Deadly Skyline (2026)",
@@ -6437,7 +6401,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9279",
+   "note": "9278",
    "seq": 1,
    "kind": "Government document",
    "title": "NYC DOB, Construction Related Injuries and Fatalities, as of December 31, 2024",
@@ -6497,7 +6461,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9280",
+   "note": "9279",
    "seq": 1,
    "kind": "A conclusion we drew",
    "title": "A conclusion we drew: two studies would tell us more: rerun the Illinois study’s code on construction fall deaths alone, against more states than New York",
@@ -6509,7 +6473,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9280",
+   "note": "9279",
    "seq": 2,
    "kind": "A conclusion we drew",
    "title": "And compare uninsured-employer claims in New York City with northern New Jersey, which shares the labor market but not the statute",
@@ -6581,30 +6545,6 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "161",
-   "seq": 1,
-   "kind": "Court decision",
-   "title": "Blake v Neighborhood Hous. Servs. of N.Y. City (2003)",
-   "citation": "Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286 (2003)",
-   "url": "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=49-52",
-   "pin": "1 NY3d at 286",
-   "passage": "The 1897 statute was a giant step forward, but it still left employers free to invoke the plaintiffs contributory negligence (see Gombert v McKay, 201 NY 27, 31 [1911]; see also L 1910, ch 352). Indeed, throughout all the scaffold law’s amendments, including the present section 240 (1), the statutory language has never explicitly barred contributory negligence as a defense. Our Court, however, did so in 1948, reasoning that the statute should be interpreted that way if it is to meet its objective (see Koenig v Patrick Constr. Corp., 298 NY 313, 316-317 [1948])."
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
-   "note": "161",
-   "seq": 2,
-   "kind": "Court decision",
-   "title": "Blake v Neighborhood Hous. Servs. of N.Y. City (2003)",
-   "citation": "Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286-287 (2003)",
-   "url": "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=57-62",
-   "pin": "1 NY3d at 286-287",
-   "passage": "In addressing this contention, we note that the words strict or absolute liability do not appear in Labor Law § 240 (1) or any of its predecessors. Indeed, it was the Court—and not the Legislature—that began to use this terminology in 1923 (under an earlier version of the statute [see L 1921, ch 50]), holding that employers had an “absolute duty” to furnish safe scaffolding and would be liable when they failed to do so and injury resulted (Maleeny v Standard Shipbuilding Corp., 237 NY 250, 253 [1923]; see also Amberg v Kinley, 214 NY 531, 545 [1915] [Collin, J., dissenting]). We used a similar phrase 25 years later in Koenig (298 NY at 318 [a duty “absolutely imposed”]). In Connors v Boorstein (4 NY2d 172, 175 [1958]) the Court, for the first time, worded the concept as “absolute liability” under section 240 (1)."
-  },
-  {
-   "part": "Chapter 9",
-   "chapter_title": "What have we accomplished for worker safety?",
    "note": "356",
    "seq": 1,
    "kind": "Court decision",
@@ -6653,7 +6593,31 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9281",
+   "note": "161",
+   "seq": 1,
+   "kind": "Court decision",
+   "title": "Blake v Neighborhood Hous. Servs. of N.Y. City (2003)",
+   "citation": "Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286 (2003)",
+   "url": "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=49-52",
+   "pin": "1 NY3d at 286",
+   "passage": "The 1897 statute was a giant step forward, but it still left employers free to invoke the plaintiffs contributory negligence (see Gombert v McKay, 201 NY 27, 31 [1911]; see also L 1910, ch 352). Indeed, throughout all the scaffold law’s amendments, including the present section 240 (1), the statutory language has never explicitly barred contributory negligence as a defense. Our Court, however, did so in 1948, reasoning that the statute should be interpreted that way if it is to meet its objective (see Koenig v Patrick Constr. Corp., 298 NY 313, 316-317 [1948])."
+  },
+  {
+   "part": "Chapter 9",
+   "chapter_title": "What have we accomplished for worker safety?",
+   "note": "161",
+   "seq": 2,
+   "kind": "Court decision",
+   "title": "Blake v Neighborhood Hous. Servs. of N.Y. City (2003)",
+   "citation": "Blake v Neighborhood Hous. Servs. of N.Y. City, 1 NY3d 280, 286-287 (2003)",
+   "url": "https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829?lines=57-62",
+   "pin": "1 NY3d at 286-287",
+   "passage": "In addressing this contention, we note that the words strict or absolute liability do not appear in Labor Law § 240 (1) or any of its predecessors. Indeed, it was the Court—and not the Legislature—that began to use this terminology in 1923 (under an earlier version of the statute [see L 1921, ch 50]), holding that employers had an “absolute duty” to furnish safe scaffolding and would be liable when they failed to do so and injury resulted (Maleeny v Standard Shipbuilding Corp., 237 NY 250, 253 [1923]; see also Amberg v Kinley, 214 NY 531, 545 [1915] [Collin, J., dissenting]). We used a similar phrase 25 years later in Koenig (298 NY at 318 [a duty “absolutely imposed”]). In Connors v Boorstein (4 NY2d 172, 175 [1958]) the Court, for the first time, worded the concept as “absolute liability” under section 240 (1)."
+  },
+  {
+   "part": "Chapter 9",
+   "chapter_title": "What have we accomplished for worker safety?",
+   "note": "9280",
    "seq": 1,
    "kind": "Court decision",
    "title": "Blake, 1 NY3d at 285-286",
@@ -6665,7 +6629,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9282",
+   "note": "9281",
    "seq": 1,
    "kind": "Broadcast",
    "title": "Saturday Night Live, NBC, Oct. 14, 2023, monologue, at 3:22-3:44",
@@ -6677,7 +6641,7 @@
   {
    "part": "Chapter 9",
    "chapter_title": "What have we accomplished for worker safety?",
-   "note": "9283",
+   "note": "9282",
    "seq": 1,
    "kind": "News",
    "title": "NBC News, Jan. 2022",
@@ -6929,7 +6893,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9284",
+   "note": "9283",
    "seq": 1,
    "kind": "Report or study",
    "title": "Report to the Legislature by the Commission appointed under chapter 518 of the Laws of 1909, 1911, pp 5-6",
@@ -7133,7 +7097,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9285",
+   "note": "9284",
    "seq": 1,
    "kind": "Report or study",
    "title": "Judicial Conference report to the 1975 Legislature, comments (a) and (e), Legis Doc No. 90 (1976) at 240, 242",
@@ -7397,7 +7361,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9286",
+   "note": "9285",
    "seq": 1,
    "kind": "Bill",
    "title": "Assembly Bill A. 2303 (2025-2026 Reg. Sess.), bill text",
@@ -8189,7 +8153,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9287",
+   "note": "9286",
    "seq": 1,
    "kind": "Court decision",
    "title": "Rodriguez v City of New York, 31 NY3d 312 (2018), quoting Desrosiers, 30 NY3d 488, 491 (2017), and Brooklyn Union Gas Co., 41 NY2d 84, 90 (1976)",
@@ -8261,7 +8225,7 @@
   {
    "part": "Appendix A",
    "chapter_title": "The Legislature, 1885 to 2026: the long form",
-   "note": "9288",
+   "note": "9287",
    "seq": 1,
    "kind": "Report or study",
    "title": "NYCLA, statement of 6 Nov 2014",
@@ -9305,7 +9269,7 @@
   {
    "part": "Appendix B",
    "chapter_title": "The courts, 1897 to 2026: the long form",
-   "note": "9289",
+   "note": "9288",
    "seq": 1,
    "kind": "Court decision",
    "title": "Bland v Manocherian (1985) (Titone, J., dissenting)",
@@ -10577,7 +10541,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9290",
+   "note": "9289",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney and NYC DOI, “DA Vance, Partners Announce Criminal Charges in Multimillion Dollar Wage Theft and Insurance Fraud Case” (May 16, 2018)",
@@ -10589,7 +10553,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9291",
+   "note": "9290",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, with NYS DOL and DOI, “Construction Company Pleads Guilty to Manslaughter, Pays Full Restitution to Workers” (July 13, 2018)",
@@ -10601,7 +10565,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9292",
+   "note": "9291",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, with DOI, “Another Construction Company Indicted for Wage Theft, Insurance Fraud” (July 25, 2018)",
@@ -10613,7 +10577,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9293",
+   "note": "9292",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, NYC DOI and NYS Inspector General, indictment of an unlicensed labor broker (Sept. 5, 2019)",
@@ -10625,12 +10589,24 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9293",
+   "note": "9292",
    "seq": 2,
    "kind": "Government document",
    "title": "Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023)",
    "citation": "Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023)",
    "url": "https://www.nyc.gov/assets/doi/press-releases/2023/May/Almonte%20Sentencing%20Release.pdf",
+   "pin": "",
+   "passage": ""
+  },
+  {
+   "part": "Appendix E",
+   "chapter_title": "The fifteen cases",
+   "note": "9293",
+   "seq": 1,
+   "kind": "Government document",
+   "title": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
+   "citation": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
+   "url": "https://queensda.org/?p=4166",
    "pin": "",
    "passage": ""
   },
@@ -10652,18 +10628,6 @@
    "note": "9295",
    "seq": 1,
    "kind": "Government document",
-   "title": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
-   "citation": "Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020)",
-   "url": "https://queensda.org/?p=4166",
-   "pin": "",
-   "passage": ""
-  },
-  {
-   "part": "Appendix E",
-   "chapter_title": "The fifteen cases",
-   "note": "9296",
-   "seq": 1,
-   "kind": "Government document",
    "title": "Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022)",
    "citation": "Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022)",
    "url": "https://www.nyc.gov/assets/doi/press-releases/2022/October/10.14.22%20Dragonetti%20Brothers%20Plea%20Sentencing.pdf",
@@ -10673,7 +10637,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9297",
+   "note": "9296",
    "seq": 1,
    "kind": "Government document",
    "title": "NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022)",
@@ -10685,7 +10649,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9298",
+   "note": "9297",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023)",
@@ -10697,7 +10661,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9299",
+   "note": "9298",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, “D.A. Bragg Announces Prison Sentences in Multi-Million Dollar Insurance Fraud; Returns $7.75M to NYSIF” (Dec. 14, 2023)",
@@ -10709,7 +10673,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9300",
+   "note": "9299",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, “D.A. Bragg Announces Indictments in Wide-Ranging Construction Industry Fraud Scheme” (May 2, 2023)",
@@ -10721,7 +10685,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9300",
+   "note": "9299",
    "seq": 2,
    "kind": "Government document",
    "title": "Manhattan District Attorney, guilty plea of an executive and company in a wide-ranging construction fraud (Jan. 9, 2024)",
@@ -10733,7 +10697,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9301",
+   "note": "9300",
    "seq": 1,
    "kind": "Government document",
    "title": "Manhattan District Attorney, indictment of construction companies for fraud (Sept. 12, 2025); allegations only",
@@ -10745,7 +10709,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9302",
+   "note": "9301",
    "seq": 1,
    "kind": "News",
    "title": "Insurance Journal, “Construction Firm Owner Pleads Guilty to $600K Workers’ Compensation Fraud” (Dec. 4, 2025), reporting a Nassau County District Attorney case",
@@ -10757,7 +10721,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9303",
+   "note": "9302",
    "seq": 1,
    "kind": "Court decision",
    "title": "U.S. District Court, E.D.N.Y., No. 24-cv-5033, opinions of June 19 and Sept. 16, 2025",
@@ -10769,7 +10733,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9303",
+   "note": "9302",
    "seq": 2,
    "kind": "Court decision",
    "title": "U.S. Court of Appeals, 2d Cir., No. 25-2560, summary order, July 22, 2026",
@@ -10781,7 +10745,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9304",
+   "note": "9303",
    "seq": 1,
    "kind": "Court decision",
    "title": "E.D.N.Y., No. 24-cv-6259, opinion, Sept. 29, 2026",
@@ -10793,7 +10757,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9305",
+   "note": "9304",
    "seq": 1,
    "kind": "Court record",
    "title": "E.D.N.Y., No. 24-cv-1549, opinion, Mar. 11, 2026, and docket",
@@ -10805,7 +10769,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9306",
+   "note": "9305",
    "seq": 1,
    "kind": "Court decision",
    "title": "E.D.N.Y., No. 25-cv-3386, opinion, Feb. 18, 2026",
@@ -10817,7 +10781,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9306",
+   "note": "9305",
    "seq": 2,
    "kind": "Court record",
    "title": "2d Cir., No. 26-682",
@@ -10829,7 +10793,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9307",
+   "note": "9306",
    "seq": 1,
    "kind": "Court record",
    "title": "E.D.N.Y., No. 25-cv-300, docket",
@@ -10841,7 +10805,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9308",
+   "note": "9307",
    "seq": 1,
    "kind": "Court record",
    "title": "E.D.N.Y., No. 24-cv-7969, docket",
@@ -10853,7 +10817,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9309",
+   "note": "9308",
    "seq": 1,
    "kind": "Court record",
    "title": "E.D.N.Y., No. 26-cv-470, complaint, Jan. 27, 2026, amended July 13, 2026, and docket",
@@ -10865,7 +10829,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9310",
+   "note": "9309",
    "seq": 1,
    "kind": "Court record",
    "title": "U.S. District Court, S.D.N.Y., No. 26-cv-9232, order, Oct. 27, 2026, and docket",
@@ -10877,7 +10841,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9311",
+   "note": "9310",
    "seq": 1,
    "kind": "Court decision",
    "title": "S.D.N.Y., No. 23-cv-9100, opinion, Sept. 8, 2026",
@@ -10889,7 +10853,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9312",
+   "note": "9311",
    "seq": 1,
    "kind": "Court record",
    "title": "S.D.N.Y., No. 26-cv-8753, complaint, Oct. 4, 2026, and NYC Law Department release, Oct. 5, 2026",
@@ -10901,7 +10865,7 @@
   {
    "part": "Appendix E",
    "chapter_title": "The fifteen cases",
-   "note": "9313",
+   "note": "9312",
    "seq": 1,
    "kind": "Court record",
    "title": "Sup. Ct. N.Y. County, Index No. 455658/2026, complaint, Dec. 7, 2026",

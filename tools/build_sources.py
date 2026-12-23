@@ -22,7 +22,7 @@ RELABEL = [(label_, re.compile(pattern)) for label_, pattern in [
     ("A conclusion we drew", r"^A conclusion we drew|^And compare uninsured-employer claims|^Because rates already assume"),
     ("Our own research", r"by our calculation$"),
     ("Explanatory note", r"^(Where the worker’s conduct is the sole|These bills leave that|The only recorded committee vote"
-        r"|The 1910 law, Labor Law|Injuries 603|Deaths 12|Stop-work orders 11,313|Each suit, its court|The other exception is"
+        r"|The 1910 law, Labor Law|Injuries \d|Deaths \d|Stop-work orders \d|Each suit, its court|The other exception is"
         r"|Smaller firms “would|\$75 in 1992|No unit stated|Chubb publishes no|Construction comp claims per worker"
         r"|Comp rates are built|No public liability price|Baldwin: the primary layer|Its wrap-up cost ran|Only the owner of a one-"
         r"|NYSIF does not publish|The NAIC basis does not|Claims experience, investment|Four installments"

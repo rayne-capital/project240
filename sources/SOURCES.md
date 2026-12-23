@@ -1,8 +1,8 @@
 # Project 240: sources by chapter
 
-Built from the report website as of December 22, 2026 (build 23 Dec 2026 01:32 UTC). 394 source notes, 910 source entries, 496 distinct documents.
+Built from the report website as of December 22, 2026 (build 23 Dec 2026 01:45 UTC). 394 source notes, 909 source entries, 494 distinct documents.
 
-Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* are Project 240's own work; the data and method behind them are in `data/`.
+Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* are Project 240's own work; the data and method behind them are in `data/`. An *Explanatory note* is our comment on the sources beside it.
 
 
 ## Chapter 1: How did we get here?
@@ -323,8 +323,8 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9103**
 
-- Report or study: Where the worker’s conduct is the sole proximate cause, the existing rule already bars recovery
-- Report or study: These bills leave that as it is.
+- Explanatory note: Where the worker’s conduct is the sole proximate cause, the existing rule already bars recovery
+- Explanatory note: These bills leave that as it is.
 
 **Note 547**
 
@@ -354,15 +354,15 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9105**
 
-- Report or study: The only recorded committee vote on the worker’s fault we found was in Washington: in 2018 the House Judiciary Committee voted 16-14 to report H.R. 3808, which would have required comparative fault for gravity injuries on federally assisted projects. It went no further.
+- Explanatory note: The only recorded committee vote on the worker’s fault we found was in Washington: in 2018 the House Judiciary Committee voted 16-14 to report H.R. 3808, which would have required comparative fault for gravity injuries on federally assisted projects. It went no further.
 
 **Note 503**
 
 - Bill: H.R. 3808, 115th Cong. (introduced Sept. 21, 2017, by Rep. Faso), Sec. 2(a) (introduced text, govinfo.gov), Sec. 2(a). <https://www.govinfo.gov/content/pkg/BILLS-115hr3808ih/html/BILLS-115hr3808ih.htm>
   > "a comparative negligence liability standard that considers the comparative negligence of the injured person"
-- Report or study: House Judiciary Committee, "House Judiciary Committee Passes Legislation to Improve America's Infrastructure" (Jan. 30, 2018). <https://judiciary.house.gov/media/press-releases/house-judiciary-committee-passes-legislation-to-improve-americas>
+- Government document: House Judiciary Committee, "House Judiciary Committee Passes Legislation to Improve America's Infrastructure" (Jan. 30, 2018). <https://judiciary.house.gov/media/press-releases/house-judiciary-committee-passes-legislation-to-improve-americas>
   > "The House Judiciary Committee today passed H.R. 3808, the Infrastructure Expansion Act of 2017, by a vote of 16-14."
-- Report or study: House Judiciary Committee, markup of H.R. 3808, Jan. 30, 2018: ordered reported, 16-14. <https://democrats-judiciary.house.gov/committee-activity/markups/hr-3808-the-infrastructure-expansion-act-of-2017>
+- Government document: House Judiciary Committee, markup of H.R. 3808, Jan. 30, 2018: ordered reported, 16-14. <https://democrats-judiciary.house.gov/committee-activity/markups/hr-3808-the-infrastructure-expansion-act-of-2017>
   > "H.R. 3808 Final Passage (passed 16-14)"
 - Bill: govinfo.gov, Bill Status, H.R. 3808 (115th Cong.). <https://www.govinfo.gov/bulkdata/BILLSTATUS/115/hr/BILLSTATUS-115hr3808.xml>
   > "Latest action Jan. 30, 2018: "Ordered to be Reported (Amended) by the Yeas and Nays: 16 - 14.""
@@ -394,7 +394,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9106**
 
-- Report or study: The 1910 law, Labor Law § 202-a, covered a worker’s suit against the worker’s own employer. It did not govern suits against owners and contractors (De Nisi v J. Krugman Co., 256 AD 567, 573 (2d Dept 1939)).
+- Explanatory note: The 1910 law, Labor Law § 202-a, covered a worker’s suit against the worker’s own employer. It did not govern suits against owners and contractors (De Nisi v J. Krugman Co., 256 AD 567, 573 (2d Dept 1939)).
 
 **Note 379**
 
@@ -604,23 +604,23 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9111**
 
-- Report or study: Manhattan District Attorney, press release, Dec. 14, 2023. <https://manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
+- Government document: Manhattan District Attorney, press release, Dec. 14, 2023. <https://manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
 
 **Note 9112**
 
-- Report or study: Manhattan District Attorney, press release, Dec. 14, 2023. <https://manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
+- Government document: Manhattan District Attorney, press release, Dec. 14, 2023. <https://manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
 
 **Note 9113**
 
-- Report or study: Manhattan District Attorney, press release, May 31, 2023. <https://manhattanda.org/d-a-bragg-doi-commissioner-strauber-i-g-lang-announced-sentencing-of-unlicensed-labor-broker/>
+- Government document: Manhattan District Attorney, press release, May 31, 2023. <https://manhattanda.org/d-a-bragg-doi-commissioner-strauber-i-g-lang-announced-sentencing-of-unlicensed-labor-broker/>
 
 **Note 9114**
 
-- Report or study: Hernando de Soto, interview by Terry Gross, Fresh Air, WHYY, Feb. 7, 1989, freshairarchive.org/segments/economics-perus-informal-market, at 3:50-4:47. <https://freshairarchive.org/segments/economics-perus-informal-market>
+- Broadcast: Hernando de Soto, interview by Terry Gross, Fresh Air, WHYY, Feb. 7, 1989, freshairarchive.org/segments/economics-perus-informal-market, at 3:50-4:47. <https://freshairarchive.org/segments/economics-perus-informal-market>
 
 **Note 9115**
 
-- Report or study: Hernando de Soto, interview by Terry Gross, Fresh Air, WHYY, Feb. 7, 1989, freshairarchive.org/segments/economics-perus-informal-market, at 1:29-1:55. <https://freshairarchive.org/segments/economics-perus-informal-market>
+- Broadcast: Hernando de Soto, interview by Terry Gross, Fresh Air, WHYY, Feb. 7, 1989, freshairarchive.org/segments/economics-perus-informal-market, at 1:29-1:55. <https://freshairarchive.org/segments/economics-perus-informal-market>
 
 **Note 9116**
 
@@ -632,23 +632,23 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9118**
 
-- Report or study: Workers' Compensation Law § 24. <https://www.nysenate.gov/legislation/laws/WKC/24>
+- Statute or regulation: Workers' Compensation Law § 24. <https://www.nysenate.gov/legislation/laws/WKC/24>
 
 **Note 9119**
 
-- Report or study: New York Compensation Insurance Rating Board (NYCIRB), R.C. 2659, loss costs eff. Oct. 1, 2026, classes 5701, 9527. <https://nycirb.org/bulletins/rc2659.pdf>
+- Public dataset: New York Compensation Insurance Rating Board (NYCIRB), R.C. 2659, loss costs eff. Oct. 1, 2026, classes 5701, 9527. <https://nycirb.org/bulletins/rc2659.pdf>
 
 **Note 9120**
 
-- Report or study: NYCIRB, R.C. 2438, loss costs eff. Oct. 1, 2017, classes 5059, 9527. <https://nycirb.org/bulletins/rc2438.pdf>
+- Public dataset: NYCIRB, R.C. 2438, loss costs eff. Oct. 1, 2017, classes 5059, 9527. <https://nycirb.org/bulletins/rc2438.pdf>
 
 **Note 9121**
 
-- Report or study: Manhattan District Attorney, press release, January 9, 2024. <https://manhattanda.org/d-a-bragg-announces-guilty-plea-of-executive-and-company-in-wide-ranging-construction-fraud/>
+- Government document: Manhattan District Attorney, press release, January 9, 2024. <https://manhattanda.org/d-a-bragg-announces-guilty-plea-of-executive-and-company-in-wide-ranging-construction-fraud/>
 
 **Note 9122**
 
-- Report or study: NY Attorney General, press release, Oct. 21, 2025. <https://ag.ny.gov/press-release/2025/attorney-general-james-delivers-14-million-new-york-city-construction-workers>
+- Government document: NY Attorney General, press release, Oct. 21, 2025. <https://ag.ny.gov/press-release/2025/attorney-general-james-delivers-14-million-new-york-city-construction-workers>
 
 **Note 9005**
 
@@ -657,7 +657,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9123**
 
-- Report or study: NY DFS, Workers Comp Loss Cost Multipliers, approved as of July 1, 2026. <https://dfs.ny.gov/apps_and_licensing/insurance_companies/wc_lcm_approved>
+- Public dataset: NY DFS, Workers Comp Loss Cost Multipliers, approved as of July 1, 2026. <https://dfs.ny.gov/apps_and_licensing/insurance_companies/wc_lcm_approved>
 - Our own research: Project 240 count: median of the 389 workers' compensation loss cost multipliers on the DFS approved list as of July 1, 2026 (1.316; range 0.789-1.919).
 
 **Note 9124**
@@ -666,7 +666,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9125**
 
-- Report or study: Labor Law § 861-a. <https://nysenate.gov/legislation/laws/LAB/861-A>
+- Statute or regulation: Labor Law § 861-a. <https://nysenate.gov/legislation/laws/LAB/861-A>
 
 **Note 1146**
 
@@ -689,11 +689,11 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9127**
 
-- Report or study: Barry Hirsch & David Macpherson, unionstats.com, New York private construction, three-year averages. <https://www.unionstats.com/>
+- Public dataset: Barry Hirsch & David Macpherson, unionstats.com, New York private construction, three-year averages. <https://www.unionstats.com/>
 
 **Note 9128**
 
-- Report or study: Manhattan District Attorney, press release, Dec. 14, 2023 (prison sentences in multi-million-dollar insurance fraud; $7.75M returned to NYSIF). <https://manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
+- Government document: Manhattan District Attorney, press release, Dec. 14, 2023 (prison sentences in multi-million-dollar insurance fraud; $7.75M returned to NYSIF). <https://manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
 
 **Note 9129**
 
@@ -701,7 +701,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9130**
 
-- Report or study: Manhattan District Attorney, press releases, 2023 and 2025. Each release is listed with its case in Appendix E.
+- Government document: Manhattan District Attorney, press releases, 2023 and 2025. Each release is listed with its case in Appendix E.
 
 **Note 1099**
 
@@ -723,11 +723,11 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9131**
 
-- Report or study: Workers’ Compensation Law §§ 26-a(2)(f), 151(3)
+- Statute or regulation: Workers’ Compensation Law §§ 26-a(2)(f), 151(3)
 
 **Note 9132**
 
-- Report or study: Workers' Compensation Law § 151(1). <https://www.nysenate.gov/legislation/laws/WKC/151>
+- Statute or regulation: Workers' Compensation Law § 151(1). <https://www.nysenate.gov/legislation/laws/WKC/151>
 
 **Note 9133**
 
@@ -781,14 +781,14 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9140**
 
-- Report or study: Insurance Law §§ 5102(d), 5104(a). <https://www.nysenate.gov/legislation/laws/ISC/5102>
+- Statute or regulation: Insurance Law §§ 5102(d), 5104(a). <https://www.nysenate.gov/legislation/laws/ISC/5102>
 - Court decision: Lolik v Big V Supermarkets, 86 NY2d 744 (1995). <https://app.midpage.ai/document/lolik-v-big-v-supermarkets-2053866>
-- Report or study: PJI 2:282
+- Jury instruction: PJI 2:282
 
 **Note 9141**
 
-- Report or study: Workers’ Compensation Law §§ 13-a(1), 29(1)
-- Report or study: CPLR 4545(a). <https://www.nysenate.gov/legislation/laws/CVP/4545>
+- Statute or regulation: Workers’ Compensation Law §§ 13-a(1), 29(1)
+- Statute or regulation: CPLR 4545(a). <https://www.nysenate.gov/legislation/laws/CVP/4545>
 
 **Note 9142**
 
@@ -800,7 +800,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9144**
 
-- Report or study: Financial Services Law § 1003(k). <https://www.nysenate.gov/legislation/laws/FIS/1003>
+- Statute or regulation: Financial Services Law § 1003(k). <https://www.nysenate.gov/legislation/laws/FIS/1003>
 - Government document: NY Department of Financial Services, Information and Resources for Litigation Funding Companies (web page): Financial Services Law Article 10 took effect June 17, 2026. <https://www.dfs.ny.gov/apps-and-licensing/litigation-funding>
   > "Article 10 took effect. Litigation funding contracts and arrangements must now comply with Article 10."
 - Statute or regulation: L 2026, ch 11, adding Financial Services Law article 10 (litigation funding) and amending the 2025 consumer litigation funding chapter (A804-C/S1104-A) to take effect on the 180th day after it became law. <https://app.midpage.ai/laws/ny-session-laws/2026/ch11-8887f7>
@@ -824,15 +824,15 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9149**
 
-- Report or study: A. Damodaran, NYU Stern, “Operating and Net Margins by Industry (US),” Jan. 2026. <https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html>
+- Public dataset: A. Damodaran, NYU Stern, “Operating and Net Margins by Industry (US),” Jan. 2026. <https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/margin.html>
 
 **Note 9150**
 
-- Report or study: Workers’ Compensation Law § 26-a
+- Statute or regulation: Workers’ Compensation Law § 26-a
 
 **Note 9151**
 
-- Report or study: Workers’ Compensation Law § 151
+- Statute or regulation: Workers’ Compensation Law § 151
 
 **Note 9152**
 
@@ -845,7 +845,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9154**
 
 - Statute or regulation: Judiciary Law § 474-a. <https://app.midpage.ai/laws/ny-consolidated-laws/jud/CH30/A15/474_A-2706ca>
-- Report or study: 22 NYCRR 603.25(e)(2)
+- Statute or regulation: 22 NYCRR 603.25(e)(2)
 
 **Note 9155**
 
@@ -880,7 +880,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9162**
 
-- Report or study: P.L. 2009, c. 24
+- Statute or regulation: P.L. 2009, c. 24
 - Statute or regulation: N.J.S.A. 45:9-22.5(c)(3). <https://app.midpage.ai/laws/nj-statutes/t45/s45_9_22_5-6a1990>
 
 **Note 9163**
@@ -899,7 +899,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Statute or regulation: General Obligations Law § 5-501. <https://app.midpage.ai/laws/ny-consolidated-laws/gob/CH24_A/A5/A5T5/5_501-9aae8e>
 - Statute or regulation: Banking Law § 14-a(1). <https://app.midpage.ai/laws/ny-consolidated-laws/bnk/CH2/A2/14_A-42d79e>
-- Report or study: Penal Law § 190.40. <https://www.nysenate.gov/legislation/laws/PEN/190.40>
+- Statute or regulation: Penal Law § 190.40. <https://www.nysenate.gov/legislation/laws/PEN/190.40>
 
 **Note 9167**
 
@@ -928,7 +928,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9173**
 
 - Statute or regulation: 22 NYCRR 100.4(H)(1)(a). <https://app.midpage.ai/laws/ny-court-rules/part_100/r100_4-4daab1>
-- Report or study: Advisory Committee on Judicial Ethics, Op. 92-83
+- Government document: Advisory Committee on Judicial Ethics, Op. 92-83
 
 **Note 9174**
 
@@ -936,7 +936,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9175**
 
-- Report or study: Workers’ Compensation Law § 29(1)
+- Statute or regulation: Workers’ Compensation Law § 29(1)
 - Court decision: Kelly v State Ins. Fund, 60 NY2d 131 (1983). <https://app.midpage.ai/document/kelly-v-state-insurance-fund-5535759>
 
 **Note 9176**
@@ -992,16 +992,16 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9186**
 
-- Report or study: U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages, NAICS 23, private, five city counties: 141,896 in 2016, 156,853 in 2019, 140,027 in 2023. <https://www.bls.gov/cew/>
-- Report or study: BLS Current Employment Statistics: construction hours statewide up about 7%, 2016-2023
+- Public dataset: U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages, NAICS 23, private, five city counties: 141,896 in 2016, 156,853 in 2019, 140,027 in 2023. <https://www.bls.gov/cew/>
+- Public dataset: BLS Current Employment Statistics: construction hours statewide up about 7%, 2016-2023
 
 **Note 9187**
 
-- Report or study: NYC Department of Buildings, press release, May 6, 2024. Its permit counts rose somewhat: initial permits 93,200 in 2021, 99,787 in 2023 and 103,592 in 2024, a five-year high, the year injuries fell to their lowest since 2015 (Construction Safety Report 2024, pp. 5-6). <https://www.nyc.gov/site/buildings/dob/pr-cons-safety-week-2024.page>
+- Government document: NYC Department of Buildings, press release, May 6, 2024. Its permit counts rose somewhat: initial permits 93,200 in 2021, 99,787 in 2023 and 103,592 in 2024, a five-year high, the year injuries fell to their lowest since 2015 (Construction Safety Report 2024, pp. 5-6). <https://www.nyc.gov/site/buildings/dob/pr-cons-safety-week-2024.page>
 
 **Note 9188**
 
-- Report or study: National Weather Service, Central Park, days at 90 degrees or hotter: 21 in 2016, 20 in 2018, 15 in 2019, 20 in 2020, 16 in 2021, 24 in 2022, 12 in 2023; average 15
+- Public dataset: National Weather Service, Central Park, days at 90 degrees or hotter: 21 in 2016, 20 in 2018, 15 in 2019, 20 in 2020, 16 in 2021, 24 in 2022, 12 in 2023; average 15
 
 **Note 9189**
 
@@ -1009,11 +1009,11 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9190**
 
-- Report or study: BLS, Census of Fatal Occupational Injuries, fatal injury rates by state and industry, New York: construction 14.2 per 100,000 full-time workers in 2016, 10.4 in 2023, 8.9 in 2024; all industries 3.1 in 2016, 2.8 in 2023. BLS, Survey of Occupational Injuries and Illnesses, New York, Table 1: construction recordable injuries 2.9 per 100 full-time workers in 2016, 1.8 in 2023. <https://www.bls.gov/iif/fatal-injuries-tables.htm>
+- Public dataset: BLS, Census of Fatal Occupational Injuries, fatal injury rates by state and industry, New York: construction 14.2 per 100,000 full-time workers in 2016, 10.4 in 2023, 8.9 in 2024; all industries 3.1 in 2016, 2.8 in 2023. BLS, Survey of Occupational Injuries and Illnesses, New York, Table 1: construction recordable injuries 2.9 per 100 full-time workers in 2016, 1.8 in 2023. <https://www.bls.gov/iif/fatal-injuries-tables.htm>
 
 **Note 9191**
 
-- Report or study: Barry Hirsch & David Macpherson, unionstats.com, New York private construction, three-year averages; single years swing on small samples. <https://www.unionstats.com/>
+- Public dataset: Barry Hirsch & David Macpherson, unionstats.com, New York private construction, three-year averages; single years swing on small samples. <https://www.unionstats.com/>
 
 **Note 9192**
 
@@ -1026,13 +1026,13 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9194**
 
 - Report or study: Construction Safety Report 2024, p. 9: incidents 1,162 in 2016, 841 in 2023, 638 in 2024
-- Report or study: Injuries 603, 692, 482
-- Report or study: Deaths 12, 7, 7
+- Explanatory note: Injuries 603, 692, 482
+- Explanatory note: Deaths 12, 7, 7
 
 **Note 9195**
 
 - Report or study: Construction Safety Report 2024, pp. 20-21: OATH violations 68,540 in 2020, 43,857 in 2023, 49,716 in 2024
-- Report or study: Stop-work orders 11,313, 6,747, 7,038. In 2024 both rose (violations 13%, stop-work orders 4%), in a year the Department made a record 416,290 inspections, up 11%
+- Explanatory note: Stop-work orders 11,313, 6,747, 7,038. In 2024 both rose (violations 13%, stop-work orders 4%), in a year the Department made a record 416,290 inspections, up 11%
 
 **Note 9196**
 
@@ -1056,7 +1056,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9201**
 
-- Report or study: Labor Law § 240(1): “in the erection, demolition, repairing, altering, painting, cleaning or pointing of a building or structure”
+- Statute or regulation: Labor Law § 240(1): “in the erection, demolition, repairing, altering, painting, cleaning or pointing of a building or structure”
 
 **Note 9202**
 
@@ -1080,7 +1080,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9207**
 
-- Report or study: U.S. Census Bureau, American Community Survey, 2010-2024; the survey likely misses the newest arrivals. <https://data.census.gov/>
+- Public dataset: U.S. Census Bureau, American Community Survey, 2010-2024; the survey likely misses the newest arrivals. <https://data.census.gov/>
 
 **Note 9208**
 
@@ -1088,23 +1088,23 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9209**
 
-- Report or study: Each suit, its court and where it stands, from the court records, is listed in Appendix E
+- Explanatory note: Each suit, its court and where it stands, from the court records, is listed in Appendix E
 
 **Note 9210**
 
-- Report or study: ABC7 New York, Sept. 6, 2024
+- News: ABC7 New York, Sept. 6, 2024
 
 **Note 9211**
 
-- Report or study: City of New York complaints, Oct. and Dec. 2026, listed in Appendix E
+- Court record: City of New York complaints, Oct. and Dec. 2026, listed in Appendix E
 
 **Note 9212**
 
-- Report or study: Court records, listed in Appendix E
+- Court record: Court records, listed in Appendix E
 
 **Note 9213**
 
-- Report or study: U.S. Court of Appeals for the Second Circuit, summary order, No. 25-2560 (July 22, 2026)
+- Court decision: U.S. Court of Appeals for the Second Circuit, summary order, No. 25-2560 (July 22, 2026)
 
 **Note 9214**
 
@@ -1124,14 +1124,14 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9216**
 
-- Report or study: L 1996, ch 635, § 2
-- Report or study: WCL § 11. <https://www.nysenate.gov/legislation/laws/WKC/11>
-- Report or study: The other exception is a “grave injury,” a short statutory list that includes death and amputation
+- Statute or regulation: L 1996, ch 635, § 2
+- Statute or regulation: WCL § 11. <https://www.nysenate.gov/legislation/laws/WKC/11>
+- Explanatory note: The other exception is a “grave injury,” a short statutory list that includes death and amputation
 
 **Note 9217**
 
 - Court decision: Brown v Two Exch. Plaza Partners, 76 NY2d 172 (1990) (Simons, J.): “We hold that the indemnification agreement is enforceable under these circumstances, in which there has been no finding of negligence on the part of the general contractor”
-- Report or study: GOL § 5-322.1
+- Statute or regulation: GOL § 5-322.1
 
 **Note 1028**
 
@@ -1140,7 +1140,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9218**
 
-- Report or study: MTA Finance Committee, Staff Summary, Second Avenue Subway Phase II insurance program, July 27, 2026, Master p. 26. <https://mta.info/document/214871>
+- Government document: MTA Finance Committee, Staff Summary, Second Avenue Subway Phase II insurance program, July 27, 2026, Master p. 26. <https://mta.info/document/214871>
 
 **Note 922**
 
@@ -1150,7 +1150,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9219**
 
 - Report or study: HR&A Advisors for the BTEA, Economic Impact of Scaffold Law (Dec. 2025), p. 22: 14 New Jersey projects at 1.78% against 12.06% for 13 in New York, appendix table, p. 22. <https://www.bteany.com/wp-content/uploads/2025/12/BTEA-Economic-Impact-of-Scaffold-Law-Memorandum-External-1.pdf>
-- Report or study: Smaller firms “would be expected to experience insurance cost shares above 10 percent”
+- Explanatory note: Smaller firms “would be expected to experience insurance cost shares above 10 percent”
 
 **Note 936**
 
@@ -1188,13 +1188,13 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9222**
 
 - Report or study: Rockefeller Institute, in a study paid for by a reform advocate, Figure 11, ISO loss costs for classes “presumed having significant exposure to scaffolding claims,” accident years 1993-1995 against 1996-2000
-- Report or study: $75 in 1992
-- Report or study: No unit stated
+- Explanatory note: $75 in 1992
+- Explanatory note: No unit stated
 - Court decision: The 1995 tort-reform law was later struck down, and insurance prices were already coming down: Best v Taylor Mach. Works, 179 Ill 2d 367 (1997). <https://app.midpage.ai/document/best-v-taylor-machine-works-2244731>
 
 **Note 9223**
 
-- Report or study: Workers' Compensation Law § 29(1). <https://www.nysenate.gov/legislation/laws/WKC/29>
+- Statute or regulation: Workers' Compensation Law § 29(1). <https://www.nysenate.gov/legislation/laws/WKC/29>
 
 **Note 945**
 
@@ -1203,7 +1203,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9224**
 
-- Report or study: Chubb publishes no claim counts or method
+- Explanatory note: Chubb publishes no claim counts or method
 
 **Note 1009**
 
@@ -1217,20 +1217,20 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9225**
 
 - Report or study: NYCIRB, State of the System 2026, pp. 17-18: down 21.9% on October 1, 2026. <https://www.nycirb.org/state-of-the-system/2026/state-of-the-system-2026.pdf>
-- Report or study: Construction comp claims per worker statewide fell 27% from 2019 to 2025, Chart 12
-- Report or study: NYCIRB R.C. 2438 (July 28, 2017) and R.C. 2659 (July 15, 2026), Exhibit A, loss cost per $100 of payroll before markup: sidewalk-bridge scaffold (9527) $33.73 to $19.50, demolition (5701) $23.63 to $11.06, carpentry (5403) $17.27 to $11.23
-- Report or study: Comp rates are built from comp’s own claims, fall claims among them, net of what comp takes back from § 240 awards
+- Explanatory note: Construction comp claims per worker statewide fell 27% from 2019 to 2025, Chart 12
+- Public dataset: NYCIRB R.C. 2438 (July 28, 2017) and R.C. 2659 (July 15, 2026), Exhibit A, loss cost per $100 of payroll before markup: sidewalk-bridge scaffold (9527) $33.73 to $19.50, demolition (5701) $23.63 to $11.06, carpentry (5403) $17.27 to $11.23
+- Explanatory note: Comp rates are built from comp’s own claims, fall claims among them, net of what comp takes back from § 240 awards
 
 **Note 9242**
 
-- Report or study: No public liability price series has fallen; deductibles and surplus-lines premium have risen, below
+- Explanatory note: No public liability price series has fallen; deductibles and surplus-lines premium have risen, below
 
 **Note 9226**
 
-- Report or study: Form 10-K: CNA FY2003
-- Report or study: Arch Capital Group Ltd., Form 10-K for fiscal year 2014 (filed Feb. 27, 2015), p. 94. <https://www.sec.gov/Archives/edgar/data/947484/000094748415000010/a201410-k.htm>
-- Report or study: American International Group, Inc., Form 10-K for fiscal year 2014 (filed Feb. 20, 2015), p. 129. <https://www.sec.gov/Archives/edgar/data/5272/000000527215000002/maindocument001.htm>
-- Report or study: Enstar FY2022
+- Company filing: Form 10-K: CNA FY2003
+- Company filing: Arch Capital Group Ltd., Form 10-K for fiscal year 2014 (filed Feb. 27, 2015), p. 94. <https://www.sec.gov/Archives/edgar/data/947484/000094748415000010/a201410-k.htm>
+- Company filing: American International Group, Inc., Form 10-K for fiscal year 2014 (filed Feb. 20, 2015), p. 129. <https://www.sec.gov/Archives/edgar/data/5272/000000527215000002/maindocument001.htm>
+- Company filing: Enstar FY2022
 
 **Note 976**
 
@@ -1242,7 +1242,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9227**
 
-- Report or study: 11 NYCRR 27.17(b)
+- Statute or regulation: 11 NYCRR 27.17(b)
 - Report or study: NY DFS and HCR, report under L 2021, ch 790 (Nov. 22, 2022), at 7, p. 7. <https://www.dfs.ny.gov/system/files/documents/2022/12/affordable_housing_report_insurance_20221122.pdf>
   > "their policyholders are not protected by the state guaranty fund"
 
@@ -1253,7 +1253,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9229**
 
-- Report or study: Tower Group Int’l, Form 8-K, Ex. 10.1 (Oct. 1, 2013), exclusion 28
+- Company filing: Tower Group Int’l, Form 8-K, Ex. 10.1 (Oct. 1, 2013), exclusion 28
 
 **Note 9230**
 
@@ -1276,7 +1276,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9232**
 
 - Report or study: Aon and Chubb
-- Report or study: Baldwin: the primary layer of a New York wrap-up is now commonly written at $5 million per occurrence with a $4 million deductible
+- Explanatory note: Baldwin: the primary layer of a New York wrap-up is now commonly written at $5 million per occurrence with a $4 million deductible
 
 **Note 933**
 
@@ -1289,28 +1289,28 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9233**
 
-- Report or study: MTA Finance Committee, Staff Summary, Owner Controlled Insurance Program (OCIP III), Second Avenue Subway Phase II (Finance Committee meeting, July 27, 2026), Master pp. 25-26. <https://mta.info/document/214871>
+- Government document: MTA Finance Committee, Staff Summary, Owner Controlled Insurance Program (OCIP III), Second Avenue Subway Phase II (Finance Committee meeting, July 27, 2026), Master pp. 25-26. <https://mta.info/document/214871>
 
 **Note 9234**
 
-- Report or study: MTA Finance Committee, Staff Summary, pp. 25-26. <https://mta.info/document/214871>
+- Government document: MTA Finance Committee, Staff Summary, pp. 25-26. <https://mta.info/document/214871>
 
 **Note 9235**
 
-- Report or study: MTA Finance Committee, Staff Summary, Owner Controlled Insurance Program (OCIP III), Second Avenue Subway Phase II (Finance Committee meeting, July 27, 2026), Master pp. 26-27. <https://mta.info/document/214871>
-- Report or study: Its wrap-up cost ran 3.50% to 4.55% of contract value in 2000-2004 and 7.14% in 2012-2014
+- Government document: MTA Finance Committee, Staff Summary, Owner Controlled Insurance Program (OCIP III), Second Avenue Subway Phase II (Finance Committee meeting, July 27, 2026), Master pp. 26-27. <https://mta.info/document/214871>
+- Explanatory note: Its wrap-up cost ran 3.50% to 4.55% of contract value in 2000-2004 and 7.14% in 2012-2014
 
 **Note 899**
 
-- Report or study: Metropolitan Transportation Authority, "MTA Construction & Development Achieves Insurance Costs and Risk Assessment Savings of Nearly $400 Million" (press release, Sept. 20, 2023). <https://www.mta.info/press-release/mta-construction-development-achieves-insurance-costs-and-risk-assessment-savings-of>
+- Government document: Metropolitan Transportation Authority, "MTA Construction & Development Achieves Insurance Costs and Risk Assessment Savings of Nearly $400 Million" (press release, Sept. 20, 2023). <https://www.mta.info/press-release/mta-construction-development-achieves-insurance-costs-and-risk-assessment-savings-of>
   > "The lower insurance costs reflect C&D's enhanced safety measures to improve safety records on project delivery."
-- Report or study: Staff Summary: LIRR Expansion OCIP (Finance Committee), Staff Summary, Finance Committee, Jan. 22, 2018. <https://www.mta.info/document/70441>
+- Government document: Staff Summary: LIRR Expansion OCIP (Finance Committee), Staff Summary, Finance Committee, Jan. 22, 2018. <https://www.mta.info/document/70441>
 - Report or study: Metropolitan Transportation Authority, future.mta.info, "Introduction" page of its section on reducing construction costs (MTA Construction & Development; undated web document). <https://future.mta.info/documents/Intro_ReducingCosts.pdf>
   > "Moreover, regulations unique to New York lead to higher costs in areas like insurance."
 
 **Note 9236**
 
-- Report or study: Workers' Compensation Law § 240(1)’s subdivision 1 was last amended in 1981. <https://www.nysenate.gov/legislation/laws/WKC/240>
+- Statute or regulation: Labor Law § 240(1) was last amended in 1981 (L 1981, ch 241, § 1, adding the exemption for architects and engineers who do not direct or control the work). <https://www.nysenate.gov/legislation/laws/LAB/240>
 
 **Note 969**
 
@@ -1325,7 +1325,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9238**
 
-- Report or study: Construction Insurance Transparency Act
+- Bill: Construction Insurance Transparency Act
 
 **Note 9239**
 
@@ -1334,7 +1334,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9243**
 
-- Report or study: Only the owner of a one- or two-family home who doesn’t direct the work is exempt
+- Explanatory note: Only the owner of a one- or two-family home who doesn’t direct the work is exempt
 
 **Note 9001**
 
@@ -1342,7 +1342,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9240**
 
-- Report or study: N.Y.C. Council Res. 0387-2026, adopted Aug. 13, 2026. <https://intro.nyc/res-0387-2026>
+- Government document: N.Y.C. Council Res. 0387-2026, adopted Aug. 13, 2026. <https://intro.nyc/res-0387-2026>
 
 **Note 9241**
 
@@ -1363,7 +1363,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9223**
 
-- Report or study: Workers' Compensation Law § 29(1). <https://www.nysenate.gov/legislation/laws/WKC/29>
+- Statute or regulation: Workers' Compensation Law § 29(1). <https://www.nysenate.gov/legislation/laws/WKC/29>
 
 **Note 9249**
 
@@ -1376,7 +1376,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9218**
 
-- Report or study: MTA Finance Committee, Staff Summary, Second Avenue Subway Phase II insurance program, July 27, 2026, Master p. 26. <https://mta.info/document/214871>
+- Government document: MTA Finance Committee, Staff Summary, Second Avenue Subway Phase II insurance program, July 27, 2026, Master p. 26. <https://mta.info/document/214871>
 
 **Note 9269**
 
@@ -1384,7 +1384,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9245**
 
-- Report or study: WCB, Obtaining Insurance. <https://wcb.ny.gov/content/main/Employers/obtaining-insurance.jsp>
+- Government document: WCB, Obtaining Insurance. <https://wcb.ny.gov/content/main/Employers/obtaining-insurance.jsp>
 
 **Note 797**
 
@@ -1398,11 +1398,11 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9247**
 
-- Report or study: NY Compensation Insurance Rating Board, R.C. 2659. <https://nycirb.org/bulletins/rc2659.pdf>
+- Public dataset: NY Compensation Insurance Rating Board, R.C. 2659. <https://nycirb.org/bulletins/rc2659.pdf>
 
 **Note 9248**
 
-- Report or study: WCB, Subject No. 046-1781. <https://wcb.ny.gov/content/main/SubjectNos/sn046_1781.jsp>
+- Government document: WCB, Subject No. 046-1781. <https://wcb.ny.gov/content/main/SubjectNos/sn046_1781.jsp>
 - Statute or regulation: WCL § 151. <https://www.nysenate.gov/legislation/laws/WKC/151>
 
 **Note 1009**
@@ -1416,8 +1416,8 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9250**
 
-- Report or study: Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee. <https://www.nysenate.gov/legislation/laws/WKC/29>
-- Report or study: § 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order
+- Statute or regulation: Workers' Compensation Law § 29(1): less its share of the cost of obtaining the recovery, chiefly the lawyer’s fee. <https://www.nysenate.gov/legislation/laws/WKC/29>
+- Statute or regulation: § 29(5): the worker can’t settle for less than the benefits paid without the carrier’s consent or a court’s order
 
 **Note 9251**
 
@@ -1428,7 +1428,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9253**
 
 - Court decision: Ilkhomov v 133 Greenwich St. Assoc., LLC, 2021 NY Slip Op 31173(U), *2 & n 1 (Sup Ct, Kings County 2021). <https://nycourts.gov/reporter/pdfs/2021/2021_31173.pdf>
-- Report or study: NYSIF does not publish its lien recoveries or how many of its claims have a § 240(1) suit behind them
+- Explanatory note: NYSIF does not publish its lien recoveries or how many of its claims have a § 240(1) suit behind them
 
 **Note 9254**
 
@@ -1437,7 +1437,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 **Note 9255**
 
 - Report or study: NYSIF 2015 Annual Report, Statement of Surplus, p. 12 (balance at December 31, 2013, $3,590,711 thousand), and Financial Highlights (2013 net written premium $2.2 billion), p. 12
-- Report or study: DFS, Report on Examination of the State Insurance Fund as of Dec. 31, 2014, p. 6
+- Government document: DFS, Report on Examination of the State Insurance Fund as of Dec. 31, 2014, p. 6
 - Government document: New York State Department of Financial Services, Report on Examination of the SIF Workers' Compensation Fund as of December 31, 2014: direct premiums written 2013 $2,283,286,622. <https://www.dfs.ny.gov/system/files/documents/2021/11/36102f14.pdf>
 
 **Note 9256**
@@ -1460,14 +1460,14 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Report or study: NYSIF 2025 Annual Report, Note 2A. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Report or study: NYSIF 2015 Annual Report, Note 2A, p. 14
-- Report or study: The NAIC basis does not apply the 5% discount to claim reserves and leaves out the $1.295 billion the State owes the Fund
-- Report or study: The rise is about $11.1 billion, by our calculation
+- Explanatory note: The NAIC basis does not apply the 5% discount to claim reserves and leaves out the $1.295 billion the State owes the Fund
+- Our own research: The rise is about $11.1 billion, by our calculation
 - Our own research: 2025 NAIC-basis surplus $6,820,291K less the $1,609,049K pension (tabular) reserve add-back not made in 2015 = $5,211,242K; minus the 2015 NAIC figure of $(4,291,156)K = $9,502,398K (NYSIF 2025 and 2015 Annual Reports, Note 2A)
 
 **Note 9258**
 
 - Report or study: NYSIF 2025 Annual Report, Note 10. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
-- Report or study: Claims experience, investment results, accounting and subrogation recoveries all feed that line, and the statements don’t separate them
+- Explanatory note: Claims experience, investment results, accounting and subrogation recoveries all feed that line, and the statements don’t separate them
 
 **Note 9259**
 
@@ -1489,20 +1489,20 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Report or study: NYSIF 2025 Annual Report, Note 6. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/2025_Annual_Report.pdf>
 - Statute or regulation: WCL § 87-f: it must repay only if the Fund ever lacks assets beyond its reserves to pay claims, and must appropriate the sum every year against that day. <https://www.nysenate.gov/legislation/laws/WKC/87-F>
-- Report or study: S7380 (2015-2016), a bill to bar further transfers and budget repayment, whose sponsor’s memo said “over one billion dollars have been diverted from the state insurance fund to the general fund,” cleared the Labor Committee and died in Finance
+- Bill: S7380 (2015-2016), a bill to bar further transfers and budget repayment, whose sponsor’s memo said “over one billion dollars have been diverted from the state insurance fund to the general fund,” cleared the Labor Committee and died in Finance
 
 **Note 9264**
 
-- Report or study: S7177 (2021-2022), sponsor’s memorandum
+- Bill: S7177 (2021-2022), sponsor’s memorandum
 
 **Note 9265**
 
 - Statute or regulation: Workers' Compensation Law § 151(11)(a)-(d). <https://www.nysenate.gov/legislation/laws/WKC/151>
 - Report or study: NYSIF 2015 Annual Report, Note 14, p. 29
 - Report or study: NYSIF 2018 Annual Report, Note 8, p. 31: about $2.3 billion of reserves by the Fund’s estimate. <https://ww3.nysif.com/-/media/Files/NYSIF_Publications/PDF/ANNUAL_REPORTS/NYSIF2018AnnualReport.pdf>
-- Report or study: Four installments, 2013-2016
-- Report or study: The Fund paid all but the last $250 million, most of which the State forgave in 2018
-- Report or study: These were reserves for assessments owed to the Board, not the Fund’s surplus
+- Explanatory note: Four installments, 2013-2016
+- Explanatory note: The Fund paid all but the last $250 million, most of which the State forgave in 2018
+- Explanatory note: These were reserves for assessments owed to the Board, not the Fund’s surplus
 
 **Note 9267**
 
@@ -1511,22 +1511,22 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9268**
 
-- Report or study: MTA Finance Committee, Staff Summary, July 27, 2026. <https://mta.info/document/214871>
+- Government document: MTA Finance Committee, Staff Summary, July 27, 2026. <https://mta.info/document/214871>
 
 **Note 9272**
 
-- Report or study: We found no published total of what the State pays on its own § 240(1) claims; the Fund’s recoveries are not published
+- Explanatory note: We found no published total of what the State pays on its own § 240(1) claims; the Fund’s recoveries are not published
 
 **Note 9270**
 
-- Report or study: S8413-A/A8981 (2023-2024), Sen. Breslin (D). <https://nysenate.gov/legislation/bills/2023/S8413>
-- Report or study: S5231/A3800 (2025-2026), Sen. Comrie (D). <https://nysenate.gov/legislation/bills/2025/S5231>
-- Report or study: S.9135/A.10224 (2026). <https://www.nysenate.gov/legislation/bills/2025/S9135>
+- Bill: S8413-A/A8981 (2023-2024), Sen. Breslin (D). <https://nysenate.gov/legislation/bills/2023/S8413>
+- Bill: S5231/A3800 (2025-2026), Sen. Comrie (D). <https://nysenate.gov/legislation/bills/2025/S5231>
+- Bill: S.9135/A.10224 (2026). <https://www.nysenate.gov/legislation/bills/2025/S9135>
 
 **Note 9271**
 
-- Report or study: A conclusion we drew: weaken the rule on the worker’s fault and less would come back to the Fund, but fewer falls might become worked-up comp claims
-- Report or study: Because rates already assume the recoveries, much of either change would pass through to employers’ rates, and which way the Fund’s own balance would move, nobody outside it can say
+- A conclusion we drew: A conclusion we drew: weaken the rule on the worker’s fault and less would come back to the Fund, but fewer falls might become worked-up comp claims
+- A conclusion we drew: Because rates already assume the recoveries, much of either change would pass through to employers’ rates, and which way the Fund’s own balance would move, nobody outside it can say
 
 
 ## Chapter 9: What have we accomplished for worker safety?
@@ -1569,7 +1569,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 1195**
 
-- Report or study: Illinois Supreme Court Committee on Pattern Jury Instructions in Civil Cases, IPI 55.00 Series, Introduction: Structural Work Act 'repealed by P.A. 89-2 § 5, effective Feb. 14, 1995', Introduction. <https://www.illinoiscourts.gov/resources/286ab8ed-592c-477e-8364-febf7d1a9e4c/file>
+- Jury instruction: Illinois Supreme Court Committee on Pattern Jury Instructions in Civil Cases, IPI 55.00 Series, Introduction: Structural Work Act 'repealed by P.A. 89-2 § 5, effective Feb. 14, 1995', Introduction. <https://www.illinoiscourts.gov/resources/286ab8ed-592c-477e-8364-febf7d1a9e4c/file>
   > "repealed by P.A. 89-2 § 5, effective Feb. 14, 1995"
 - Court decision: Atkins v Deere & Co., 177 Ill 2d 222 (1997), 177 Ill 2d at 224. <https://app.midpage.ai/document/atkins-v-deere-co-2241907?lines=5-10>
   > "During the pendency of these actions, the Illinois General Assembly repealed the Structural Work Act, effective February 14, 1995."
@@ -1591,7 +1591,7 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9277**
 
-- Report or study: ISHN, “Accusations fly over controversial NY Scaffold Law study” (Aug. 4, 2014). <https://ishn.com/articles/99204>
+- News: ISHN, “Accusations fly over controversial NY Scaffold Law study” (Aug. 4, 2014). <https://ishn.com/articles/99204>
 
 **Note 1228**
 
@@ -1667,8 +1667,8 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9280**
 
-- Report or study: A conclusion we drew: two studies would tell us more: rerun the Illinois study’s code on construction fall deaths alone, against more states than New York
-- Report or study: And compare uninsured-employer claims in New York City with northern New Jersey, which shares the labor market but not the statute
+- A conclusion we drew: A conclusion we drew: two studies would tell us more: rerun the Illinois study’s code on construction fall deaths alone, against more states than New York
+- A conclusion we drew: And compare uninsured-employer claims in New York City with northern New Jersey, which shares the labor market but not the statute
 
 **Note 339**
 
@@ -1706,16 +1706,15 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9281**
 
-- Report or study: 1296
 - Court decision: Blake, 1 NY3d at 285-286. <https://app.midpage.ai/document/blake-v-neighborhood-housing-services-2022829>
 
 **Note 9282**
 
-- Report or study: Saturday Night Live, NBC, Oct. 14, 2023, monologue, at 3:22-3:44
+- Broadcast: Saturday Night Live, NBC, Oct. 14, 2023, monologue, at 3:22-3:44
 
 **Note 9283**
 
-- Report or study: NBC News, Jan. 2022. <https://nbcnews.com/news/us-news/pete-davidson-colin-jost-buy-decommissioned-staten-island-ferry-280100-rcna13044>
+- News: NBC News, Jan. 2022. <https://nbcnews.com/news/us-news/pete-davidson-colin-jost-buy-decommissioned-staten-island-ferry-280100-rcna13044>
 
 
 ## Appendix A: The Legislature, 1885 to 2026: the long form
@@ -2079,9 +2078,9 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 - Bill: H.R. 3808, 115th Cong. (introduced Sept. 21, 2017, by Rep. Faso), Sec. 2(a) (introduced text, govinfo.gov), Sec. 2(a). <https://www.govinfo.gov/content/pkg/BILLS-115hr3808ih/html/BILLS-115hr3808ih.htm>
   > "a comparative negligence liability standard that considers the comparative negligence of the injured person"
-- Report or study: House Judiciary Committee, "House Judiciary Committee Passes Legislation to Improve America's Infrastructure" (Jan. 30, 2018). <https://judiciary.house.gov/media/press-releases/house-judiciary-committee-passes-legislation-to-improve-americas>
+- Government document: House Judiciary Committee, "House Judiciary Committee Passes Legislation to Improve America's Infrastructure" (Jan. 30, 2018). <https://judiciary.house.gov/media/press-releases/house-judiciary-committee-passes-legislation-to-improve-americas>
   > "The House Judiciary Committee today passed H.R. 3808, the Infrastructure Expansion Act of 2017, by a vote of 16-14."
-- Report or study: House Judiciary Committee, markup of H.R. 3808, Jan. 30, 2018: ordered reported, 16-14. <https://democrats-judiciary.house.gov/committee-activity/markups/hr-3808-the-infrastructure-expansion-act-of-2017>
+- Government document: House Judiciary Committee, markup of H.R. 3808, Jan. 30, 2018: ordered reported, 16-14. <https://democrats-judiciary.house.gov/committee-activity/markups/hr-3808-the-infrastructure-expansion-act-of-2017>
   > "H.R. 3808 Final Passage (passed 16-14)"
 - Bill: govinfo.gov, Bill Status, H.R. 3808 (115th Cong.). <https://www.govinfo.gov/bulkdata/BILLSTATUS/115/hr/BILLSTATUS-115hr3808.xml>
   > "Latest action Jan. 30, 2018: "Ordered to be Reported (Amended) by the Yeas and Nays: 16 - 14.""
@@ -2681,100 +2680,100 @@ Each numbered note is the source marker in the text. Entries marked *Our own res
 
 **Note 9290**
 
-- Report or study: Manhattan District Attorney and NYC DOI, “DA Vance, Partners Announce Criminal Charges in Multimillion Dollar Wage Theft and Insurance Fraud Case” (May 16, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/may/ParksideandAffinity_ManDARelease_51618.pdf>
+- Government document: Manhattan District Attorney and NYC DOI, “DA Vance, Partners Announce Criminal Charges in Multimillion Dollar Wage Theft and Insurance Fraud Case” (May 16, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/may/ParksideandAffinity_ManDARelease_51618.pdf>
 
 **Note 9291**
 
-- Report or study: Manhattan District Attorney, with NYS DOL and DOI, “Construction Company Pleads Guilty to Manslaughter, Pays Full Restitution to Workers” (July 13, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_SSCHighrise_7132018.pdf>
+- Government document: Manhattan District Attorney, with NYS DOL and DOI, “Construction Company Pleads Guilty to Manslaughter, Pays Full Restitution to Workers” (July 13, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_SSCHighrise_7132018.pdf>
 
 **Note 9292**
 
-- Report or study: Manhattan District Attorney, with DOI, “Another Construction Company Indicted for Wage Theft, Insurance Fraud” (July 25, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_crv_precast_construction_72518.pdf>
+- Government document: Manhattan District Attorney, with DOI, “Another Construction Company Indicted for Wage Theft, Insurance Fraud” (July 25, 2018). <https://www.nyc.gov/assets/doi/press-releases/2018/jul/pr_crv_precast_construction_72518.pdf>
 
 **Note 9293**
 
-- Report or study: Manhattan District Attorney, NYC DOI and NYS Inspector General, indictment of an unlicensed labor broker (Sept. 5, 2019). <https://www.nyc.gov/assets/doi/press-releases/2019/sep/2019-09-05-SouthsideRelease.pdf>
-- Report or study: Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/Almonte%20Sentencing%20Release.pdf>
+- Government document: Manhattan District Attorney, NYC DOI and NYS Inspector General, indictment of an unlicensed labor broker (Sept. 5, 2019). <https://www.nyc.gov/assets/doi/press-releases/2019/sep/2019-09-05-SouthsideRelease.pdf>
+- Government document: Manhattan District Attorney, NYC DOI and NYS Inspector General, sentencing of an unlicensed labor broker (May 31, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/Almonte%20Sentencing%20Release.pdf>
 
 **Note 9294**
 
-- Report or study: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
+- Government document: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
 
 **Note 9295**
 
-- Report or study: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
+- Government document: Queens District Attorney, with NYS DFS and NYS Inspector General, “Two Business Owners Charged With $2.6 Million Fraud Against New York State Insurance Fund” (Dec. 23, 2020). <https://queensda.org/?p=4166>
 
 **Note 9296**
 
-- Report or study: Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/October/10.14.22%20Dragonetti%20Brothers%20Plea%20Sentencing.pdf>
+- Government document: Manhattan District Attorney, with DOI, “Longtime City Contractor Pleads Guilty to $1 Million Insurance Fraud” (Oct. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/October/10.14.22%20Dragonetti%20Brothers%20Plea%20Sentencing.pdf>
 
 **Note 9297**
 
-- Report or study: NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/January/02Consolidated01.14.2022.pdf>
+- Government document: NYC Department of Investigation, “Labor Broker Convicted of Insurance Fraud in Procuring Workers’ Compensation Insurance” (Jan. 14, 2022). <https://www.nyc.gov/assets/doi/press-releases/2022/January/02Consolidated01.14.2022.pdf>
 
 **Note 9298**
 
-- Report or study: Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023). <https://manhattanda.org/d-a-bragg-announces-jail-sentence-400k-restitution-for-payroll-insurance-fraud-scheme/>
+- Government document: Manhattan District Attorney, “D.A. Bragg Announces Jail Sentence, $400k Restitution for Payroll Insurance Fraud Scheme” (Sept. 19, 2023). <https://manhattanda.org/d-a-bragg-announces-jail-sentence-400k-restitution-for-payroll-insurance-fraud-scheme/>
 
 **Note 9299**
 
-- Report or study: Manhattan District Attorney, “D.A. Bragg Announces Prison Sentences in Multi-Million Dollar Insurance Fraud; Returns $7.75M to NYSIF” (Dec. 14, 2023). <https://www.manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
+- Government document: Manhattan District Attorney, “D.A. Bragg Announces Prison Sentences in Multi-Million Dollar Insurance Fraud; Returns $7.75M to NYSIF” (Dec. 14, 2023). <https://www.manhattanda.org/d-a-bragg-announces-prison-sentences-in-multi-million-dollar-insurance-fraud-returns-7-75m-to-nysif/>
 
 **Note 9300**
 
-- Report or study: Manhattan District Attorney, “D.A. Bragg Announces Indictments in Wide-Ranging Construction Industry Fraud Scheme” (May 2, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/5.2.23%20Construction%20Fraud%20Rackets.pdf>
-- Report or study: Manhattan District Attorney, guilty plea of an executive and company in a wide-ranging construction fraud (Jan. 9, 2024). <https://www.nyc.gov/assets/doi/press-releases/2024/January/DANYConstructionFraud1.09.2024.pdf>
+- Government document: Manhattan District Attorney, “D.A. Bragg Announces Indictments in Wide-Ranging Construction Industry Fraud Scheme” (May 2, 2023). <https://www.nyc.gov/assets/doi/press-releases/2023/May/5.2.23%20Construction%20Fraud%20Rackets.pdf>
+- Government document: Manhattan District Attorney, guilty plea of an executive and company in a wide-ranging construction fraud (Jan. 9, 2024). <https://www.nyc.gov/assets/doi/press-releases/2024/January/DANYConstructionFraud1.09.2024.pdf>
 
 **Note 9301**
 
-- Report or study: Manhattan District Attorney, indictment of construction companies for fraud (Sept. 12, 2025); allegations only. <https://www.nyc.gov/assets/bic/downloads/pdf/pr/dany-pr-constructioncompanies-indictionforfraud-millions-sep2025.pdf>
+- Government document: Manhattan District Attorney, indictment of construction companies for fraud (Sept. 12, 2025); allegations only. <https://www.nyc.gov/assets/bic/downloads/pdf/pr/dany-pr-constructioncompanies-indictionforfraud-millions-sep2025.pdf>
 
 **Note 9302**
 
-- Report or study: Insurance Journal, “Construction Firm Owner Pleads Guilty to $600K Workers’ Compensation Fraud” (Dec. 4, 2025), reporting a Nassau County District Attorney case. <https://www.insurancejournal.com/news/east/2025/12/04/849862.htm>
+- News: Insurance Journal, “Construction Firm Owner Pleads Guilty to $600K Workers’ Compensation Fraud” (Dec. 4, 2025), reporting a Nassau County District Attorney case. <https://www.insurancejournal.com/news/east/2025/12/04/849862.htm>
 
 **Note 9303**
 
-- Report or study: U.S. District Court, E.D.N.Y., No. 24-cv-5033, opinions of June 19 and Sept. 16, 2025
-- Report or study: U.S. Court of Appeals, 2d Cir., No. 25-2560, summary order, July 22, 2026
+- Court decision: U.S. District Court, E.D.N.Y., No. 24-cv-5033, opinions of June 19 and Sept. 16, 2025
+- Court decision: U.S. Court of Appeals, 2d Cir., No. 25-2560, summary order, July 22, 2026
 
 **Note 9304**
 
-- Report or study: E.D.N.Y., No. 24-cv-6259, opinion, Sept. 29, 2026
+- Court decision: E.D.N.Y., No. 24-cv-6259, opinion, Sept. 29, 2026
 
 **Note 9305**
 
-- Report or study: E.D.N.Y., No. 24-cv-1549, opinion, Mar. 11, 2026, and docket
+- Court record: E.D.N.Y., No. 24-cv-1549, opinion, Mar. 11, 2026, and docket
 
 **Note 9306**
 
-- Report or study: E.D.N.Y., No. 25-cv-3386, opinion, Feb. 18, 2026
-- Report or study: 2d Cir., No. 26-682
+- Court decision: E.D.N.Y., No. 25-cv-3386, opinion, Feb. 18, 2026
+- Court record: 2d Cir., No. 26-682
 
 **Note 9307**
 
-- Report or study: E.D.N.Y., No. 25-cv-300, docket
+- Court record: E.D.N.Y., No. 25-cv-300, docket
 
 **Note 9308**
 
-- Report or study: E.D.N.Y., No. 24-cv-7969, docket
+- Court record: E.D.N.Y., No. 24-cv-7969, docket
 
 **Note 9309**
 
-- Report or study: E.D.N.Y., No. 26-cv-470, complaint, Jan. 27, 2026, amended July 13, 2026, and docket
+- Court record: E.D.N.Y., No. 26-cv-470, complaint, Jan. 27, 2026, amended July 13, 2026, and docket
 
 **Note 9310**
 
-- Report or study: U.S. District Court, S.D.N.Y., No. 26-cv-9232, order, Oct. 27, 2026, and docket
+- Court record: U.S. District Court, S.D.N.Y., No. 26-cv-9232, order, Oct. 27, 2026, and docket
 
 **Note 9311**
 
-- Report or study: S.D.N.Y., No. 23-cv-9100, opinion, Sept. 8, 2026
+- Court decision: S.D.N.Y., No. 23-cv-9100, opinion, Sept. 8, 2026
 
 **Note 9312**
 
-- Report or study: S.D.N.Y., No. 26-cv-8753, complaint, Oct. 4, 2026, and NYC Law Department release, Oct. 5, 2026
+- Court record: S.D.N.Y., No. 26-cv-8753, complaint, Oct. 4, 2026, and NYC Law Department release, Oct. 5, 2026
 
 **Note 9313**
 
-- Report or study: Sup. Ct. N.Y. County, Index No. 455658/2026, complaint, Dec. 7, 2026
+- Court record: Sup. Ct. N.Y. County, Index No. 455658/2026, complaint, Dec. 7, 2026

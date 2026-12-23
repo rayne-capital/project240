@@ -16,6 +16,40 @@ KIND = {"case": "Court decision", "report": "Report or study", "statute": "Statu
         "our-analysis": "Our own research", "our-conclusion": "A conclusion we drew", "dataset": "Public dataset",
         "bill": "Bill", "government": "Government document", "news": "News", "constitution": "Constitution"}
 
+# The report's data marks many different things "report". These rules give each its own label.
+# The first match wins; anything unmatched stays "Report or study".
+RELABEL = [(label_, re.compile(pattern)) for label_, pattern in [
+    ("A conclusion we drew", r"^A conclusion we drew|^And compare uninsured-employer claims|^Because rates already assume"),
+    ("Our own research", r"by our calculation$"),
+    ("Explanatory note", r"^(Where the worker’s conduct is the sole|These bills leave that|The only recorded committee vote"
+        r"|The 1910 law, Labor Law|Injuries 603|Deaths 12|Stop-work orders 11,313|Each suit, its court|The other exception is"
+        r"|Smaller firms “would|\$75 in 1992|No unit stated|Chubb publishes no|Construction comp claims per worker"
+        r"|Comp rates are built|No public liability price|Baldwin: the primary layer|Its wrap-up cost ran|Only the owner of a one-"
+        r"|NYSIF does not publish|The NAIC basis does not|Claims experience, investment|Four installments"
+        r"|The Fund paid all but|These were reserves for|We found no published)"),
+    ("Bill", r"^S\.?\d+[-/ ]|^Construction Insurance Transparency Act"),
+    ("Jury instruction", r"^PJI |Pattern Jury Instructions"),
+    ("Statute or regulation", r"^(Workers['’] Compensation Law|Labor Law|Insurance Law|Financial Services Law|Penal Law|WCL|GOL|CPLR"
+        r"|L \d{4}, ch|P\.L\. |\d+ NYCRR|§)"),
+    ("Court record", r"complaint|docket$|^Court records|^2d Cir\., No\. [\d-]+$|and docket"),
+    ("Court decision", r"(E\.D\.N\.Y\.|S\.D\.N\.Y\.|2d Cir\.|Second Circuit).*(opinion|order)"),
+    ("Company filing", r"Form (10-K|8-K)|^Enstar FY"),
+    ("Broadcast", r"Fresh Air, WHYY|^Saturday Night Live"),
+    ("News", r"^(ABC7 New York|NBC News|ISHN|Insurance Journal)"),
+    ("Public dataset", r"unionstats\.com|^U\.S\. Bureau of Labor Statistics, Quarterly|^BLS |^BLS, Census|American Community Survey"
+        r"|^National Weather Service|R\.C\. 2(438|659)|Loss Cost Multipliers|^A\. Damodaran"),
+    ("Government document", r"District Attorney|^Manhattan DA|Attorney General, press release|Department of Investigation|press release"
+        r"|^House Judiciary Committee|^DFS, Report on Examination|MTA (Finance Committee|Board)|^WCB, |Council Res\.|^Advisory Committee on Judicial"),
+]]
+
+def kind(s):
+    k = KIND.get(s.get("k"), s.get("k"))
+    if s.get("k") == "report":
+        for label_, pattern in RELABEL:
+            if pattern.search(s.get("t", "")):
+                return label_
+    return k
+
 def label(c):
     return f"Appendix {chr(ord('A') + c['n'] - 10)}" if c["n"] >= 10 else f"Chapter {c['n']}"
 
@@ -36,7 +70,7 @@ for c, n in order:
         continue
     for i, s in enumerate(note.get("s", []), 1):
         rows.append({"part": label(c), "chapter_title": c["title"], "note": n, "seq": i,
-                     "kind": KIND.get(s.get("k"), s.get("k")), "title": s.get("t", ""),
+                     "kind": kind(s), "title": s.get("t", ""),
                      "citation": s.get("c", ""), "url": s.get("u", ""), "pin": s.get("pin", ""),
                      "passage": s.get("p", "")})
 
@@ -64,7 +98,8 @@ L = [f"# Project 240: sources by chapter\n",
      f"Built from the report website as of {d.get('updated')} (build {d.get('built')}). "
      f"{len(set(n for _, n in order))} source notes, {len(rows)} source entries, {len(docs)} distinct documents.\n",
      "Each numbered note is the source marker in the text. Entries marked *Our own research* or *A conclusion we drew* "
-     "are Project 240's own work; the data and method behind them are in `data/`.\n"]
+     "are Project 240's own work; the data and method behind them are in `data/`. An *Explanatory note* is our comment on the "
+     "sources beside it.\n"]
 cur = None
 for c, n in order:
     if c is not cur:
@@ -73,7 +108,7 @@ for c, n in order:
     if not note: continue
     L.append(f"**Note {n}**\n")
     for s in note.get("s", []):
-        line = f"- {KIND.get(s.get('k'), s.get('k'))}: {esc(s.get('c') or s.get('t'))}"
+        line = f"- {kind(s)}: {esc(s.get('c') or s.get('t'))}"
         if s.get("pin"): line += f", {esc(s['pin'])}"
         if s.get("u") and not s["u"].startswith("#"): line += f". <{s['u']}>"
         L.append(line)
